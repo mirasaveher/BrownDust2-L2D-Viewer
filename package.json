@@ -6,19 +6,7 @@
   "scripts": {
     "dev": "vite --config vite.config.mjs --host 0.0.0.0 --port 5173 --strictPort",
     "build": "vite build --config vite.config.mjs",
-    "preview": "vite preview --host 0.0.0.0",
-    "install:full-ultimate": "node scripts/install-full-ultimate.mjs",
-    "validate:full-ultimate": "node scripts/validate-full-ultimate.mjs",
-    "prepare:full-ultimate": "npm run check:local-assets && npm run install:full-ultimate && npm run validate:full-ultimate",
-    "install:fated-guest": "node scripts/install-fated-guest.mjs",
-    "validate:fated-guest": "node scripts/validate-fated-guest.mjs",
-    "prepare:fated-guest": "npm run check:local-assets && npm run install:fated-guest && npm run validate:fated-guest",
-    "check:local-assets": "node scripts/check-local-assets.mjs",
-    "install:cutscenes": "node scripts/install-cutscenes.mjs",
-    "validate:cutscenes": "npm run validate:characters && npm run validate:full-ultimate && npm run validate:fated-guest",
-    "prepare:cutscenes": "npm run check:local-assets && npm run install:cutscenes && npm run validate:cutscenes",
-    "validate:characters": "node scripts/validate-character-assets.mjs",
-    "sync:public": "node scripts/sync-public.mjs"
+    "preview": "vite preview --host 0.0.0.0"
   },
   "dependencies": {
     "lucide-vue-next": "^0.468.0",

@@ -1,36 +1,20 @@
 const appBaseUrl = new URL(import.meta.env?.BASE_URL || '/', document.baseURI)
 const appBasePath = appBaseUrl.pathname
 const appBasePrefix = appBasePath.endsWith('/') ? appBasePath : appBasePath + '/'
-const configuredAssetBase = import.meta.env?.VITE_ASSET_BASE_URL || ''
-const configuredAssetUrl = configuredAssetBase
-  ? new URL(configuredAssetBase, document.baseURI)
-  : null
+const externalAssetBase = import.meta.env?.VITE_ASSET_BASE_URL || ''
 
-/**
- * Resolve a public_final asset from the local Vite public directory in
- * development, or from the commit-pinned raw GitHub asset directory in
- * production. No other external host or path is accepted.
- */
-export function resolvePublicFinalUrl(value, base = configuredAssetBase || document.baseURI) {
+function validateRelativeAssetPath(value) {
   if (typeof value !== 'string' || !value.trim()) {
     throw new Error('A public_final asset path is required.')
   }
-  if (value.startsWith('//') || value.includes('\\') || value.includes('?') || value.includes('#')) {
+  if (/^[a-z][a-z\d+.-]*:/i.test(value) || value.startsWith('//') ||
+      value.includes('\\') || value.includes('?') || value.includes('#')) {
     throw new Error('External or unsafe asset URL blocked: ' + value)
-  }
-
-  let rawPath = value
-  if (/^[a-z][a-z\d+.-]*:/i.test(value)) {
-    try {
-      rawPath = new URL(value).pathname
-    } catch {
-      throw new Error('Invalid public_final asset URL: ' + value)
-    }
   }
 
   let decodedPath
   try {
-    decodedPath = decodeURIComponent(rawPath).split(/[?#]/, 1)[0]
+    decodedPath = decodeURIComponent(value)
   } catch {
     throw new Error('Invalid encoded public_final asset path: ' + value)
   }
@@ -38,28 +22,54 @@ export function resolvePublicFinalUrl(value, base = configuredAssetBase || docum
     throw new Error('Path traversal blocked for public_final asset: ' + value)
   }
 
-  let resolved
-  try {
-    resolved = new URL(value, new URL(base, document.baseURI))
-  } catch {
-    throw new Error('Invalid public_final asset URL: ' + value)
+  let relativePath = value.replace(/^\/+/, '')
+  const deploymentPrefix = appBasePath.replace(/^\/+|\/+$/g, '')
+  if (deploymentPrefix &&
+      (relativePath === deploymentPrefix || relativePath.startsWith(deploymentPrefix + '/'))) {
+    relativePath = relativePath.slice(deploymentPrefix.length).replace(/^\/+/, '')
+  }
+  return relativePath
+}
+
+/**
+ * Resolve public_final assets locally in development, or from the exact
+ * GitHub Raw revision during the Public Pages build.
+ */
+export function resolvePublicFinalUrl(value, base = document.baseURI) {
+  const relativePath = validateRelativeAssetPath(value)
+
+  if (externalAssetBase) {
+    const assetRoot = new URL(externalAssetBase.endsWith('/') ? externalAssetBase : externalAssetBase + '/')
+    if (assetRoot.origin !== 'https://raw.githubusercontent.com' ||
+        !assetRoot.pathname.startsWith('/mirasaveher/BrownDust2-L2D-Viewer/') ||
+        !assetRoot.pathname.includes('/public_final/')) {
+      throw new Error('Untrusted external asset base blocked: ' + assetRoot.href)
+    }
+
+    const resolved = new URL(relativePath, assetRoot)
+    if (resolved.origin !== assetRoot.origin || !resolved.pathname.startsWith(assetRoot.pathname)) {
+      throw new Error('Asset URL escaped the configured GitHub Raw directory: ' + value)
+    }
+    return resolved.href
   }
 
+  const resolved = new URL(value, base)
+  if (resolved.origin !== window.location.origin ||
+      (resolved.protocol !== 'http:' && resolved.protocol !== 'https:')) {
+    throw new Error('External asset URL blocked; resources must come from this site: ' + value)
+  }
+
+  let resolvedPath
+  try {
+    resolvedPath = decodeURIComponent(resolved.pathname)
+  } catch {
+    throw new Error('Invalid encoded public_final asset URL: ' + value)
+  }
   const insideApplicationBase = appBasePath === '/'
-    ? resolved.pathname.startsWith('/')
-    : resolved.pathname === appBasePath.replace(/\/$/, '') || resolved.pathname.startsWith(appBasePrefix)
-  const isLocalAsset = resolved.origin === window.location.origin &&
-    (resolved.protocol === 'http:' || resolved.protocol === 'https:') &&
-    insideApplicationBase
-
-  const externalBasePath = configuredAssetUrl?.pathname || ''
-  const isConfiguredExternalAsset = Boolean(configuredAssetUrl) &&
-    resolved.protocol === 'https:' &&
-    resolved.origin === configuredAssetUrl.origin &&
-    (resolved.pathname === externalBasePath.replace(/\/$/, '') || resolved.pathname.startsWith(externalBasePath))
-
-  if (!isLocalAsset && !isConfiguredExternalAsset) {
-    throw new Error('Asset URL is outside the configured public_final directory: ' + value)
+    ? resolvedPath.startsWith('/')
+    : resolvedPath === appBasePath.replace(/\/$/, '') || resolvedPath.startsWith(appBasePrefix)
+  if (!insideApplicationBase || resolvedPath.split('/').some(segment => segment === '..' || segment === '.')) {
+    throw new Error('Asset URL is outside the application public_final directory: ' + value)
   }
   return resolved.href
 }

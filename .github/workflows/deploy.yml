@@ -18,23 +18,15 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout source without game assets
-        env:
-          REPOSITORY: ${{ github.repository }}
-          COMMIT_SHA: ${{ github.sha }}
-        run: |
-          git init .
-          git remote add origin "https://github.com/${REPOSITORY}.git"
-          git config core.sparseCheckout true
-          git config core.sparseCheckoutCone false
-          cat > .git/info/sparse-checkout <<'EOF'
-          /*
-          !/public_final/
-          EOF
-          git -c protocol.version=2 fetch --depth=1 --no-tags --filter=blob:none origin "${COMMIT_SHA}"
-          git checkout --detach FETCH_HEAD
-          test "$(git rev-parse HEAD)" = "${COMMIT_SHA}"
-          test ! -e public_final
+      - name: Checkout application source only
+        uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            .github
+            components
+            src
+          sparse-checkout-cone-mode: true
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -42,12 +34,14 @@ jobs:
           node-version: 20
 
       - name: Install dependencies
-        run: npm install --no-package-lock
+        run: npm install
 
       - name: Build site
         run: npm run build
         env:
           VITE_BASE_PATH: /BrownDust2-L2D-Viewer/
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_SHA: ${{ github.sha }}
 
       - name: Configure SPA fallback
         run: cp dist/index.html dist/404.html

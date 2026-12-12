@@ -3984,3 +3984,30 @@ body{min-width:320px;overscroll-behavior:none}
   color: #fff;
   stroke: currentColor;
 }
+
+
+/* Keep top-bar actions evenly spaced and mark the latest changelog entry. */
+.top-actions { gap: 8px !important; }
+.desktop-topbar-tools { display: flex; align-items: center; gap: 8px; }
+.desktop-topbar-tools > .language-menu-wrap { display: flex; align-items: center; }
+.top-actions > .topbar-action,
+.desktop-topbar-tools .topbar-action { box-sizing: border-box; flex: 0 0 34px; width: 34px; min-width: 34px; height: 34px; }
+.changelog-new-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 18px;
+  margin-left: 9px;
+  padding: 0 7px;
+  border: 1px solid #6f5793;
+  border-radius: 5px;
+  background: #30263e;
+  color: #d9c4ff;
+  font: 700 9px/1 'IBM Plex Mono', monospace;
+  letter-spacing: .7px;
+  vertical-align: middle;
+}
+@media (max-width: 820px) {
+  .top-actions { gap: 6px !important; }
+  .mobile-topbar-tools { gap: 6px !important; }
+}

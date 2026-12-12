@@ -2,6 +2,7 @@
 import { computed, onBeforeUnmount, onMounted, provide, ref, watch } from 'vue'
 import SpinePreview from './components/SpinePreview.vue'
 import FullUltimatePreview from './components/FullUltimatePreview.vue'
+import { resolvePublicFinalUrl } from './src/utils/public-final-url.js'
 import characterRegistry from './src/data/character-list.json'
 import characterIcons from './src/utils/charIcons.js'
 import cutsceneMappings from './src/data/cutscene-mappings.json'
@@ -25,8 +26,17 @@ const uiRu = {
 'Import assets':'Импортировать ассеты','Filters':'Фильтры','Filters & sorting':'Фильтры и сортировка','Fated Guest':'Судьбоносный гость','Animation Set':'НАБОР АНИМАЦИЙ','Ultimate':'Ультимейт','Full Ultimate':'Полная кат-сцена','Playable Characters':'Игровые персонажи','NPCs':'NPC','Special Illustrations':'Специальные иллюстрации','Accessories':'Аксессуары','Accessory':'Accessory','Accessories · Spine animation':'Аксессуары · Spine-анимация','ACCESSORIES':'АКСЕССУАРЫ','ACCESSORY LAB':'ЛАБОРАТОРИЯ АКСЕССУАРОВ','CATALOG':'КАТАЛОГ','No accessories found.':'Аксессуары не найдены.','No matching items.':'Подходящие элементы не найдены.','Reset':'Сбросить','Apply filters':'Применить фильтры','CHARACTER LIST':'СПИСОК ПЕРСОНАЖЕЙ','ANIMATION SET':'НАБОР АНИМАЦИЙ','LAYERS':'СЛОИ','Standard':'Стандарт','SKINS':'СКИНЫ','Select skin':'Выбрать скин','Loading animations…':'Загрузка анимаций…','Search layers...':'Поиск слоёв...','Show all':'Показать все','Hide all':'Скрыть все','Undo':'Назад','Redo':'Вперёд','Undo layer change':'Отменить изменение слоёв','Redo layer change':'Повторить изменение слоёв','No characters found.':'Персонажи не найдены.','No illustrations found.':'Иллюстрации не найдены.','No matching layers.':'Подходящие слои не найдены.','Layers appear after the Spine model loads.':'Слои появятся после загрузки Spine-модели.','Select layer':'Выбрать слой','Click a part to hide it; click again to restore.':'Наведите курсор для подсветки и нажмите, чтобы скрыть или вернуть слой.','Layer selection mode':'Режим выбора слоёв',
 'CHARACTER PREVIEW':'ПРЕДПРОСМОТР ПЕРСОНАЖА','Animation preview will appear here':'Здесь будет отображаться анимация','when a compatible asset is loaded.':'после загрузки совместимых ассетов.','Add character files':'Добавить файлы персонажа','Previous animation':'Предыдущая анимация','Play or pause':'Воспроизвести или приостановить','Next animation':'Следующая анимация','No animation selected':'Анимация не выбрана','Seek animation':'Перемотка анимации','Voice language':'Язык озвучки','Selected':'Выбрано','Playback speed':'Скорость воспроизведения','Save screenshot':'Сохранить скриншот','Screenshot settings':'Настройки скриншота','Screenshot':'Скриншот','Close screenshot':'Закрыть скриншот','Increase width':'Увеличить ширину','Decrease width':'Уменьшить ширину','Increase height':'Увеличить высоту','Decrease height':'Уменьшить высоту','PREVIEW':'ПРЕДПРОСМОТР','OUTPUT RESOLUTION':'РАЗРЕШЕНИЕ','Width':'Ширина','Height':'Высота','Enter the exact output dimensions in pixels.':'Введите точные размеры итогового изображения в пикселях.','SCREENSHOT SETTINGS':'НАСТРОЙКИ СКРИНШОТА','Preparing preview…':'Подготовка предпросмотра…','Preview unavailable':'Предпросмотр недоступен','Screenshot preview':'Предпросмотр скриншота','Drag across the preview to select the area to capture.':'Выделите мышью область на изображении, чтобы выбрать область скриншота.','Saving…':'Сохранение…','Loading...':'Загрузка...','Transparent background':'Прозрачный фон','On':'Вкл.','Off':'Выкл.','Use current camera':'Использовать текущее положение камеры','Export animation':'Экспортировать анимацию','Export frames (ZIP)':'Экспорт кадров (ZIP)','Export WebM':'Экспорт WebM','Export GIF':'Экспорт GIF','Full Screen':'Полноэкранный режим','Exit Full Screen':'Выйти из полноэкранного режима','Asset library':'Библиотека ассетов','Collections':'Коллекции','Import character files':'Импорт файлов персонажа','Choose files to import':'Выбрать файлы для импорта','Drop files here or browse your device':'Перетащите файлы сюда или выберите их на устройстве','Done':'Готово','Close changelog':'Закрыть список изменений','Search...':'Поиск...','Search illustrations...':'Поиск иллюстраций...','Search characters':'Поиск персонажей','Search illustrations':'Поиск иллюстраций','Open filters':'Открыть фильтры','NPCs':'Неигровые персонажи','ITEMS':'ЭЛЕМЕНТОВ','ANIMATIONS':'АНИМАЦИЙ','NEW':'НОВОЕ','Layers':'Слои','Characters':'Персонажи','Animations':'Анимации','Clear search':'Очистить поиск','Search layers...':'Поиск слоёв...','Search layers':'Поиск слоёв','Clear layer search':'Очистить поиск слоёв','Choose model skin':'Выбрать скин модели','Available skins':'Доступные скины','Add character files':'Добавить файлы персонажа','Transparent background':'Прозрачный фон','Use current camera':'Использовать текущее положение камеры','Reset position and zoom':'Сбросить положение и масштаб','Exporting animation':'Экспорт анимации…','ILLUSTRATION LAB':'ЛАБОРАТОРИЯ ИЛЛЮСТРАЦИЙ','CHARACTER LAB':'ЛАБОРАТОРИЯ ПЕРСОНАЖЕЙ','Special illustrations · Spine animation':'Специальные иллюстрации · Spine-анимация','Standard animations':'Стандартные анимации','Ultimate animation':'Анимация ультимейта','ILLUSTRATIONS':'ИЛЛЮСТРАЦИЙ','CHARACTERS':'ПЕРСОНАЖЕЙ','ASSET MANAGER':'УПРАВЛЕНИЕ АССЕТАМИ','Select the .atlas, .skel/.json file and all associated .png/.webp textures.':'Выберите .atlas, .skel/.json и все связанные текстуры .png/.webp.','Files are ready to preview':'Файлы готовы к просмотру','Select a complete set of Spine files':'Выберите полный комплект Spine-файлов','All special illustrations have been added and are now available under the Filters section.':'Добавлены все специальные иллюстрации — теперь они доступны в разделе «Фильтры».','Added animations and cutscenes for Night of Betrayal Valze.':'Добавлены анимации и кат-сцены Night of Betrayal Valze.','Added animations and cutscenes for Liatris Sweet Temptation special skin.':'Добавлены анимации и кат-сцены специального костюма Liatris Sweet Temptation.','Various UI improvements and minor bug fixes.':'Улучшения интерфейса и небольшие исправления.','Added Cheers to Victory Venaka, including animations, cutscenes, and JP/KR voice lines.':'Добавлены анимации, кат-сцены и озвучка JP/KR для Venaka — Cheers to Victory.',
 'Add new costume: Pure Santa Sacred Justia, Miracle Santa Mamonir, Override Santa Luvencia, Magical Winter Olivier.':'Добавлены новые костюмы: Pure Santa Sacred Justia, Miracle Santa Mamonir, Override Santa Luvencia и Magical Winter Olivier.',
+'Added voice lines for Sacred Justia, Miracle Santa Mamonir, Override Santa Luvencia, Forever Mascot Yuri, Stranger Bunny Zenith, and Magical Winter Olivier, with JP/KR options and additional Japanese voice support for eligible costumes.':'Добавлена озвучка для Sacred Justia, Miracle Santa Mamonir, Override Santa Luvencia, Forever Mascot Yuri, Stranger Bunny Zenith и Magical Winter Olivier: доступны JP/KR, а для поддерживаемых костюмов — дополнительная японская озвучка.',
+'Added a shared volume control for Standard, Ultimate, and Fated Guest, with saved volume and mute settings.':'Добавлено общее управление громкостью для Standard, Ultimate и Fated Guest с сохранением уровня громкости и состояния отключения звука.',
+'Improved screenshot capture with high-resolution rendering and a cropping feature for animations and cutscenes, including Ultimate and Fated Guest scenes.':'Улучшено создание скриншотов: рендеринг в высоком разрешении и кадрирование анимаций и кат-сцен, включая Ultimate и Fated Guest.',
+'Added a Justia loading animation and accurate, localized asset-loading progress.':'Добавлена анимация загрузки с Justia и точное отображение прогресса загрузки ассетов с локализованными статусами.',
+'Improved fullscreen controls, mobile navigation, and direct links to characters, animations, layers, and screenshots.':'Улучшены элементы управления в полноэкранном режиме и мобильная навигация; добавлены прямые ссылки на персонажей, анимации, слои и скриншоты.',
+'Updated layer removal with mouse-hover interaction, Ctrl + Z undo support, and Wireframe visualization of the 3D model\'s polygon mesh over its texture.':'Обновлено снятие слоёв наведением курсора мыши, поддержка отмены последнего действия через Ctrl + Z и каркасное отображение (Wireframe) полигональной сетки 3D-модели поверх её текстуры.',
+'Fixed Full Ultimate scene rendering, colors, overlays, screenshot capture, and audio switching.':'Исправлены рендеринг сцен Full Ultimate, цвета, наложения, создание скриншотов и переключение аудио.',
+'Refined the top bar, voice-language selector, and overall interface details.':'Доработаны верхняя панель, выбор языка озвучки и другие элементы интерфейса.',
 'Added support for accessory animations and a dedicated Accessories category.':'Добавлена поддержка анимаций аксессуаров и отдельная категория Accessories.','Completely redesigned layer display and visibility controls.':'Полностью переработана система отображения слоёв и управления их видимостью.','Introduced a fully responsive mobile version with touch gestures, streamlined navigation, and a dedicated fullscreen mode.':'Добавлена полноценная мобильная версия с адаптированным интерфейсом, управлением жестами, удобной навигацией и полноэкранным режимом.','Added a coupon center for redeeming available codes, including one-click activation of all listed coupons.':'Добавлен центр активации промокодов с возможностью активировать все доступные коды одним нажатием.','Added Russian interface localization.':'Добавлена русская локализация интерфейса.','Improved the interface, filters, navigation, and animation browsing experience.':'Улучшены интерфейс, фильтры, навигация и просмотр анимаций.','Show':'Показать','Hide':'Скрыть','This workspace is ready for your character and animation assets.':'Здесь будут храниться ассеты персонажей и анимаций.','Your library starts here':'Ваша библиотека начинается здесь','Your collections starts here':'Ваши коллекции начинаются здесь','Import compatible files and they will appear in this workspace.':'Импортируйте совместимые файлы — они появятся здесь.'
 };
+uiRu['Improved client-side routing for more reliable navigation between viewer sections.'] = 'Улучшена клиентская маршрутизация для более стабильной навигации между разделами просмотрщика.';
 const locale = ref((() => { try { return window.localStorage.getItem('browndust2-l2d-viewer-locale') === 'ru' ? 'ru' : 'en' } catch { return 'en' } })());
 const t = (key) => key === 'Interface language' ? (locale.value === 'ru' ? (uiRu[key] || 'ЯЗЫК ИНТЕРФЕЙСА') : 'INTERFACE LANGUAGE') : locale.value === 'ru' ? (uiRu[key] || key) : key;
 const russianCountForms = {
@@ -333,7 +343,8 @@ async function claimAllCoupons() {
     couponClaiming.value = false
   }
 }
-const assetBaseUrl = import.meta.env.VITE_ASSET_BASE_URL || import.meta.env.BASE_URL
+const assetBaseUrl = import.meta.env.BASE_URL
+const siteLogoUrl = resolvePublicFinalUrl('site-logo.jpg')
 function getCharacterFolderName(character, id) {
   if (id === 'ellin') return 'Ellin'
   if (character.assetFolder) return character.assetFolder
@@ -1337,7 +1348,7 @@ onBeforeUnmount(() => {
   <div class="app-shell">
     <main class="main-content">
       <header class="topbar">
-        <a class="topbar-brand" :href="appBasePath" :aria-label="t('Return to start')" @click.prevent="returnToStart"><img class="topbar-brand-avatar" :src="`${assetBaseUrl}justia-logo.webp`" alt="" /><span class="topbar-brand-copy"><span class="topbar-brand-game">BROWN DUST 2</span><span class="topbar-brand-viewer">L2D VIEWER</span></span></a>
+        <a class="topbar-brand" :href="appBasePath" :aria-label="t('Return to start')" @click.prevent="returnToStart"><img class="topbar-brand-avatar" :src="siteLogoUrl" alt="" /><span class="topbar-brand-copy"><span class="topbar-brand-game">BROWN DUST 2</span><span class="topbar-brand-viewer">L2D VIEWER</span></span></a>
         <nav class="top-actions" :aria-label="locale === 'ru' ? 'Сообщество' : 'Community'">
           <a class="topbar-action topbar-action-telegram" href="https://t.me/browndust_2" target="_blank" rel="noopener noreferrer"  :data-tooltip="t('Open Telegram channel')" :aria-label="t('Open Brown Dust 2 Telegram channel')"><img class="topbar-brand-icon topbar-brand-icon-telegram" src="https://telegram.org/img/t_logo.png" alt="" /></a>
           <a class="topbar-action" href="https://github.com/mirasaveher/BrownDust2-L2D-Viewer" target="_blank" rel="noopener noreferrer"  :data-tooltip="t('Open GitHub repository')" :aria-label="t('Open GitHub repository')"><img class="topbar-brand-icon topbar-brand-icon-github" src="https://cdn.simpleicons.org/github/FFFFFF" alt="" /></a>
@@ -1550,20 +1561,32 @@ onBeforeUnmount(() => {
         <div class="changelog-content">
           <div class="changelog-scroll-area">
             <article class="changelog-entry">
-              <div class="changelog-entry-meta"><time datetime="2026-12-03">03/12/2026</time><span class="changelog-tag tag-new">{{ t('NEW') }}</span></div>
+              <div class="changelog-entry-meta"><time datetime="2026-12-12">12/12/2026</time><span class="changelog-new-badge">NEW</span></div>
+              <div class="changelog-entry-copy">
+                <p>{{ t('Added voice lines for Sacred Justia, Miracle Santa Mamonir, Override Santa Luvencia, Forever Mascot Yuri, Stranger Bunny Zenith, and Magical Winter Olivier, with JP/KR options and additional Japanese voice support for eligible costumes.') }}</p>
+                <p>{{ t('Fixed Full Ultimate scene rendering, colors, overlays, screenshot capture, and audio switching.') }}</p>
+                <p>{{ t('Added a shared volume control for Standard, Ultimate, and Fated Guest, with saved volume and mute settings.') }}</p>
+                <p>{{ t('Improved screenshot capture with high-resolution rendering and a cropping feature for animations and cutscenes, including Ultimate and Fated Guest scenes.') }}</p>
+                <p>{{ t('Updated layer removal with mouse-hover interaction, Ctrl + Z undo support, and Wireframe visualization of the 3D model\'s polygon mesh over its texture.') }}</p>
+                <p>{{ t('Improved fullscreen controls and mobile navigation, and added direct links to characters, animations, layers, and screenshots.') }}</p>
+                <p>{{ t('Improved client-side routing for more reliable navigation between viewer sections.') }}</p>
+              </div>
+            </article>
+            <article class="changelog-entry">
+              <div class="changelog-entry-meta"><time datetime="2026-12-03">03/12/2026</time></div>
               <div class="changelog-entry-copy">
                 <p>{{ t('Add new costume: Pure Santa Sacred Justia, Miracle Santa Mamonir, Override Santa Luvencia, Magical Winter Olivier.') }}</p>
                 <p>{{ t('Update/Add prestige skin: Stranger Bunny Zenith, Forever Mascot Yuri, Override Santa Luvencia') }}</p>
               </div>
             </article>
             <article class="changelog-entry">
-              <div class="changelog-entry-meta"><time datetime="2026-11-19">19/11/2026</time><span class="changelog-tag tag-new">{{ t('NEW') }}</span></div>
+              <div class="changelog-entry-meta"><time datetime="2026-11-19">19/11/2026</time></div>
               <div class="changelog-entry-copy">
                 <p>{{ t('Added Cheers to Victory Venaka, including animations, cutscenes, and JP/KR voice lines.') }}</p>
               </div>
             </article>
             <article class="changelog-entry">
-              <div class="changelog-entry-meta"><time datetime="2026-11-18">18/11/2026</time><span class="changelog-tag tag-new">{{ t('NEW') }}</span></div>
+              <div class="changelog-entry-meta"><time datetime="2026-11-18">18/11/2026</time></div>
               <div class="changelog-entry-copy">
                 <p>{{ t('Added support for accessory animations and a dedicated Accessories category.') }}</p>
                 <p>{{ t('Completely redesigned layer display and visibility controls.') }}</p>

@@ -427,8 +427,8 @@ onBeforeUnmount(() => {
       <svg v-if="hoveredLayer?.polygons?.length && props.layerPickMode" class="fu-layer-hover" :viewBox="`0 0 ${hoveredLayer.width} ${hoveredLayer.height}`" preserveAspectRatio="none" aria-hidden="true"><polygon v-for="(points, index) in hoveredLayer.polygons" :key="index" :points="points" fill="#a98ae8" fill-opacity=".16" stroke="#d4c2ff" stroke-width="1.5" stroke-linejoin="round" vector-effect="non-scaling-stroke" /></svg>
       <div v-if="hoveredLayer && props.layerPickMode" class="layer-hover-tooltip" :style="{ left: hoveredLayer.x + 'px', top: hoveredLayer.y + 'px' }">{{ hoveredLayer.name }}</div>
       
-      <div v-else-if="error" class="fu-overlay fu-message"><strong>Scene data not available</strong><span>{{ error }}</span><small>The local scene JSON and all referenced character-folder assets must be present.</small></div>
-      <div v-else-if="!catalog.length" class="fu-overlay fu-message"><strong>No scene data installed</strong><span>{{ props.sceneLabel || 'Scene preview' }} data is not available.</span></div>
+      <div v-else-if="error && !props.fatedGuestMode" class="fu-overlay fu-message"><strong>Scene data not available</strong><span>{{ error }}</span><small>The local scene JSON and all referenced character-folder assets must be present.</small></div>
+      <div v-else-if="!loading && !catalog.length && !props.fatedGuestMode" class="fu-overlay fu-message"><strong>No scene data installed</strong><span>{{ props.sceneLabel || 'Scene preview' }} data is not available.</span></div>
       <div v-if="missing.length" class="fu-missing" :title="missingDetails">{{ missing.length }} unavailable visual asset(s)</div>
     </div>
     <div class="player-bar">
