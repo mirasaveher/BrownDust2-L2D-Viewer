@@ -531,9 +531,9 @@ export async function createNativeFatedGuestRuntime(host, scene, options = {}) {
     )
     const audioCues = options.audioEnabled === false ? [] :
       (completeAudioRecord?.audioCues || scene.timeline?.audioCues || [])
-    const indexedAudioBaseUrl = options.audioIndexBaseUrl
-      ? resolveUrl(options.audioIndexBaseUrl, baseUrl)
-      : baseUrl
+    // The index stores paths relative to its own directory (versions/assets/audio).
+    // Prefix that directory before resolving against the Public public_final asset root.
+    const indexedAudioBasePath = String(options.audioIndexBaseUrl || '').replace(/^\/+|\/+$/g, '')
     const audioBufferLoads = new Map()
     let activeAudioRecord = completeAudioRecord
     let activeAudioCues = audioCues
@@ -550,7 +550,10 @@ export async function createNativeFatedGuestRuntime(host, scene, options = {}) {
       await Promise.all(selectedFiles.map(async file => {
         const bufferKey = indexedAudioBufferKey(record, file)
         if (audioBuffers.has(bufferKey)) return
-        const url = resolveUrl(file.file, indexedAudioBaseUrl)
+        const audioPath = indexedAudioBasePath
+          ? `${indexedAudioBasePath}/${String(file.file || '').replace(/^\/+/, '')}`
+          : file.file
+        const url = resolveUrl(audioPath, baseUrl)
         if (audioBufferLoads.has(url)) {
           try {
             const buffer = await audioBufferLoads.get(url)
