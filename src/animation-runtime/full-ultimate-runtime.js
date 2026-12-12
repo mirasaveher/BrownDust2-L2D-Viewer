@@ -550,6 +550,7 @@ export async function createNativeFullUltimateRuntime(host, scene, options = {})
     if (imageTextureCache.has(cacheKey)) return imageTextureCache.get(cacheKey)
     const task = (async () => {
       const image = new Image()
+      image.crossOrigin = 'anonymous'
       image.src = url
       await image.decode()
       if (!image.naturalWidth || !image.naturalHeight) throw new Error('Invalid image texture: ' + file.url)
@@ -666,6 +667,7 @@ export async function createNativeFullUltimateRuntime(host, scene, options = {})
                 : (options.resolveAssetUrl ? options.resolveAssetUrl(page.name, media) : '')
               if (!pageUrl) throw new Error(`Spine atlas page is not declared or resolvable: ${page.name}`)
               const image = new Image()
+              image.crossOrigin = 'anonymous'
               image.src = pageUrl
               await image.decode()
               if (!image.naturalWidth || !image.naturalHeight) throw new Error(`Invalid Spine atlas page: ${page.name}`)

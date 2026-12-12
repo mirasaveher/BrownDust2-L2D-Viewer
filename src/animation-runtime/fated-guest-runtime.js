@@ -463,6 +463,7 @@ export async function createNativeFatedGuestRuntime(host, scene, options = {}) {
                 : (options.resolveAssetUrl ? options.resolveAssetUrl(page.name, media) : '')
               if (!pageUrl) throw new Error(`Spine atlas page is not declared or resolvable: ${page.name}`)
               const image = new Image()
+              image.crossOrigin = 'anonymous'
               image.src = pageUrl
               await image.decode()
               if (!image.naturalWidth || !image.naturalHeight) throw new Error(`Invalid Spine atlas page: ${page.name}`)
