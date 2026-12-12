@@ -128,12 +128,19 @@ export async function createNativeFatedGuestRuntime(host, scene, options = {}) {
   const activeClipData = new Map()
   const activeLayouts = new Map()
   let activeLayoutProfileId = null
+  let activeLayoutOrientation = null
 
-  function refreshActiveLayouts() {
-    const orientation = app.renderer.width >= app.renderer.height ? 'landscape' : 'portrait'
+  function refreshActiveLayouts(orientationOverride = null) {
+    // A square export has no meaningful orientation. Keep the scene's current
+    // profile instead of silently switching portrait scenes to landscape.
+    const orientation = orientationOverride ||
+      (app.renderer.width === app.renderer.height && activeLayoutOrientation
+        ? activeLayoutOrientation
+        : app.renderer.width > app.renderer.height ? 'landscape' : 'portrait')
     const profile = scene.layoutProfiles?.find(item => item.orientation === orientation)
     const profileId = profile?.id || orientation + '-default'
     if (profileId === activeLayoutProfileId) return
+    activeLayoutOrientation = orientation
     activeLayoutProfileId = profileId
     activeLayouts.clear()
     const overrides = profile?.nodeLayouts || {}
@@ -784,6 +791,27 @@ export async function createNativeFatedGuestRuntime(host, scene, options = {}) {
       }
     }
 
+    // A standalone Fated Guest animation is rendered over the scene state at
+    // its source Stage clip, not at the animation's local playback time (which
+    // starts at zero). Reapplying timeline properties at currentTime here would
+    // reset Stage visibility, opacity and layout and can produce a blank export.
+    function applyAnimationOverrideSceneState() {
+      const override = animationOverride
+      if (!override) return false
+      applyProperties(override.sceneTime)
+      evaluateActivation(override.sceneTime)
+      for (const candidate of rendered) {
+        if (candidate.component.kind !== 'spine') continue
+        candidate.component.enabled = candidate === override.item
+        candidate.node.active = candidate === override.item
+      }
+      override.entry.trackTime = currentTime
+      if (override.baseEntry) override.baseEntry.trackTime = currentTime
+      override.item.display.update(0)
+      applyHiddenLayers(override.item)
+      return true
+    }
+
     for (const record of nodes.values()) record.initialActive = record.raw.active !== false
     for (const item of rendered) item.initialEnabled = item.component.enabled !== false
 
@@ -925,9 +953,19 @@ export async function createNativeFatedGuestRuntime(host, scene, options = {}) {
       if (!disposed) frame = requestAnimationFrame(tick)
     }
 
-    updateLayout()
-    app.render()
-    const resize = () => { if (!disposed) { app.renderer.resize(Math.max(1,runtimeHost.clientWidth), Math.max(1,runtimeHost.clientHeight)); refreshActiveLayouts(); applyProperties(currentTime); updateLayout(); app.render() } }
+    // Initialize every timeline-driven node and Spine track at t=0 before
+    // the first visible frame. Merely laying out the scene leaves activation
+    // and Spine tracks in their authored setup state.
+    seek(0)
+    const resize = () => {
+      if (disposed) return
+      app.renderer.resize(Math.max(1, runtimeHost.clientWidth), Math.max(1, runtimeHost.clientHeight))
+      refreshActiveLayouts()
+      if (animationOverride) applyAnimationOverrideSceneState()
+      else applyProperties(currentTime)
+      updateLayout()
+      app.render()
+    }
     if (typeof ResizeObserver !== 'undefined') { observer = new ResizeObserver(resize); observer.observe(runtimeHost) }
     else window.addEventListener('resize', resize)
     frame = requestAnimationFrame(tick)
@@ -953,12 +991,27 @@ export async function createNativeFatedGuestRuntime(host, scene, options = {}) {
             outputWidth * outputHeight > 40000000) {
           throw new Error('Screenshot resolution must not exceed 12000 px per side or 40 megapixels.')
         }
-        const previous = { width: renderer.width, height: renderer.height, zoom, panX, panY }
+        const previousOrientation = activeLayoutOrientation ||
+          (renderer.width >= renderer.height ? 'landscape' : 'portrait')
+        const captureOrientation = outputWidth === outputHeight
+          ? previousOrientation
+          : outputWidth > outputHeight ? 'landscape' : 'portrait'
+        const previous = { width: renderer.width, height: renderer.height, zoom, panX, panY, orientation: previousOrientation }
         let target
         try {
           renderer.resize(outputWidth, outputHeight)
-          refreshActiveLayouts()
-          applyProperties(currentTime)
+          refreshActiveLayouts(captureOrientation)
+          if (animationOverride) {
+            applyAnimationOverrideSceneState()
+          } else {
+            applyProperties(currentTime)
+            evaluateActivation(currentTime)
+            evaluateSpine(currentTime)
+            for (const item of rendered) if (item.component.kind === 'spine') {
+              item.display.update(0)
+              applyHiddenLayers(item)
+            }
+          }
           updateLayout()
           if (!useCurrentCamera) { zoom = 1; panX = 0; panY = 0 }
           updateCamera()
@@ -973,8 +1026,9 @@ export async function createNativeFatedGuestRuntime(host, scene, options = {}) {
           target?.destroy(true)
           renderer.resize(previous.width, previous.height)
           zoom = previous.zoom; panX = previous.panX; panY = previous.panY
-          refreshActiveLayouts()
-          applyProperties(currentTime)
+          refreshActiveLayouts(previous.orientation)
+          if (animationOverride) applyAnimationOverrideSceneState()
+          else applyProperties(currentTime)
           updateLayout()
           updateCamera()
           app.render()
@@ -1041,10 +1095,10 @@ export async function createNativeFatedGuestRuntime(host, scene, options = {}) {
           item.display.state.setAnimation(0, idleName, true)
           const baseEntry = item.display.state.getCurrent(0)
           const entry = item.display.state.setAnimation(1, name, true)
-          animationOverride = { item, entry, baseEntry, name, componentId, audioCues: layerAudioCues, audioLoad }
+          animationOverride = { item, entry, baseEntry, name, componentId, audioCues: layerAudioCues, audioLoad, sceneTime: stageTime }
         } else {
           const entry = item.display.state.setAnimation(0, name, true)
-          animationOverride = { item, entry, name, componentId, audioCues: layerAudioCues, audioLoad }
+          animationOverride = { item, entry, name, componentId, audioCues: layerAudioCues, audioLoad, sceneTime: stageTime }
         }
         duration = Math.max(0.001, Number(animation.duration) || 0.001)
         currentTime = 0
