@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "revision": "172ac61ee3b6aead",
+  "id": "FG1001197_complete:cutscene:prototype",
+  "variant": "cutscene-prototype",
+  "layout": {
+    "rootMode": "stretch-to-host",
+    "referenceSize": {
+      "x": 720,
+      "y": 1600
+    },
+    "landscapeReferenceSize": {
+      "x": 1600,
+      "y": 720
+    },
+    "referencePixelsPerUnit": 100,
+    "scaleMode": "scale-with-screen-size",
+    "screenMatch": {
+      "mode": "expand"
+    },
+    "presentation": {
+      "mode": "height",
+      "referenceSize": {
+        "x": 720,
+        "y": 1600
+      },
+      "landscapeReferenceSize": {
+        "x": 1920,
+        "y": 1080
+      }
+    }
+  },
+  "media": {
+    "spine-0": {
+      "kind": "spine",
+      "version": "4.2.43",
+      "skeleton": {
+        "url": "001197/Teresse_Milky_Bikini/dating/versions/assets/spine/spine-0/skeleton.skel",
+        "sha256": "736f0faffa38db676ad3f76d23ce0d1c34b95dd70070d4481b359581a1337df7",
+        "bytes": 7250751
+      },
+      "atlas": {
+        "url": "001197/Teresse_Milky_Bikini/dating/versions/assets/spine/spine-0/atlas.txt",
+        "sha256": "8f70267f835ead8a9221d493d7774db04c7fd145f70d47b167492e13f2829ea7",
+        "bytes": 49649
+      },
+      "pages": {
+        "illust_dating9.png": {
+          "url": "001197/Teresse_Milky_Bikini/dating/versions/assets/spine/spine-0/illust_dating9.png",
+          "sha256": "825e335eeae209397401acf75a43ca25fe16eae91f394ee98acb626f9616e30e",
+          "bytes": 2926243
+        },
+        "illust_dating9_2.png": {
+          "url": "001197/Teresse_Milky_Bikini/dating/versions/assets/spine/spine-0/illust_dating9_2.png",
+          "sha256": "229fee409a6c1a29c7f9a7f14230bb338b65f12b67275b021882e234075240cd",
+          "bytes": 2703164
+        },
+        "illust_dating9_3.png": {
+          "url": "001197/Teresse_Milky_Bikini/dating/versions/assets/spine/spine-0/illust_dating9_3.png",
+          "sha256": "34e3fbdc3c5de78a3efe4caa40293bd06e0bcc9ecf473a10ebb5563bf939cc61",
+          "bytes": 2747337
+        },
+        "illust_dating9_4.png": {
+          "url": "001197/Teresse_Milky_Bikini/dating/versions/assets/spine/spine-0/illust_dating9_4.png",
+          "sha256": "b62d588066ba9f5e2113336af002d6739c4280d343785b16a53ad5c7c4fed8e4",
+          "bytes": 2695777
+        },
+        "illust_dating9_5.png": {
+          "url": "001197/Teresse_Milky_Bikini/dating/versions/assets/spine/spine-0/illust_dating9_5.png",
+          "sha256": "37f81688509ea3a38aa514e894ed4cc2251297559466b0e0a40239c92e54f0c4",
+          "bytes": 3166921
+        },
+        "illust_dating9_6.png": {
+          "url": "001197/Teresse_Milky_Bikini/dating/versions/assets/spine/spine-0/illust_dating9_6.png",
+          "sha256": "42d08443be6069dd17c602022540aaf849ef5045fa40d1c67e86c9519fb91770",
+          "bytes": 2998408
+        },
+        "illust_dating9_7.png": {
+          "url": "001197/Teresse_Milky_Bikini/dating/versions/assets/spine/spine-0/illust_dating9_7.png",
+          "sha256": "3d5b3a0f1d9b98186d81a545611c7f623af705d1c0e197f8b986cf333e33807a",
+          "bytes": 2912837
+        },
+        "illust_dating9_8.png": {
+          "url": "001197/Teresse_Milky_Bikini/dating/versions/assets/spine/spine-0/illust_dating9_8.png",
+          "sha256": "30720c52bc309af953cffa9beae80351e31a5231ed682f00703dba1b7654f4ae",
+          "bytes": 2968804
+        },
+        "illust_dating9_9.png": {
+          "url": "001197/Teresse_Milky_Bikini/dating/versions/assets/spine/spine-0/illust_dating9_9.png",
+          "sha256": "386fb02739cd28443727009365a09cd11d4fc95de6c279ba72195e25f5420a84",
+          "bytes": 3099066
+        },
+        "illust_dating9_10.png": {
+          "url": "001197/Teresse_Milky_Bikini/dating/versions/assets/spine/spine-0/illust_dating9_10.png",
+          "sha256": "5114a2adeeed2108728ed26a17e1525e1213fa41ab70aa40ac9315fd187c1ec2",
+          "bytes": 3151517
+        },
+        "illust_dating9_11.png": {
+          "url": "001197/Teresse_Milky_Bikini/dating/versions/assets/spine/spine-0/illust_dating9_11.png",
+          "sha256": "0ba3f5ba3e46aec43c49fd0579c58e88846fca0e5343eab53cd26e730ac09e3f",
+          "bytes": 1332804
+        }
+      },
+      "parseScale": 0.009999999776482582,
+      "defaultMixSeconds": 0,
+      "mixes": []
+    },
+    "fg-audio:default:8a9df86f-e920-4bb1-afa7-dcdb4b96106d": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "001197/Teresse_Milky_Bikini/dating/versions/assets/audio/shared/fbe56fbb80bd18e6f415c378993407c0c59b9e2573ee1955263160038b96cdd0.wav",
+            "sha256": "fbe56fbb80bd18e6f415c378993407c0c59b9e2573ee1955263160038b96cdd0",
+            "bytes": 1525252
+          },
+          "durationSeconds": 7.943791666666667
+        }
+      }
+    }
+  },
+  "nodes": [
+    {
+      "id": "node-0",
+      "parentId": null,
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0
+      },
+      "components": []
+    },
+    {
+      "id": "node-1",
+      "parentId": "node-0",
+      "order": 1,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 2850,
+          "y": 3500
+        },
+        "scale": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "rotationDegrees": 0
+      },
+      "components": []
+    },
+    {
+      "id": "node-2",
+      "parentId": "node-1",
+      "order": 2,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0
+      },
+      "components": [
+        {
+          "id": "spine-0",
+          "kind": "spine",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "mediaId": "spine-0",
+          "skin": "default",
+          "flipX": false,
+          "flipY": false,
+          "renderScale": 1,
+          "initialAnimation": null,
+          "initialLoop": false
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "durationSeconds": 15.166666984558105,
+    "spineTracks": [
+      {
+        "targetComponentId": "spine-0",
+        "trackIndex": 0,
+        "clips": [
+          {
+            "id": "clip-0-spine-0-0",
+            "animation": "idle1",
+            "start": 0,
+            "duration": 4,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-1",
+            "animation": "motion1_37",
+            "start": 4,
+            "duration": 7.1666669845581055,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-2",
+            "animation": "idle2",
+            "start": 11.166666984558105,
+            "duration": 4,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          }
+        ]
+      }
+    ],
+    "activationTracks": [],
+    "propertyTracks": [
+      {
+        "kind": "boolean",
+        "target": {
+          "kind": "node",
+          "id": "node-2",
+          "property": "active"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": true
+          }
+        ]
+      }
+    ],
+    "audioCues": [
+      {
+        "id": "fg-cue:KR:0",
+        "mediaId": "fg-audio:default:8a9df86f-e920-4bb1-afa7-dcdb4b96106d",
+        "start": 4,
+        "sourceWindowSeconds": 7.943791666666666,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      }
+    ]
+  },
+  "coverage": {
+    "excluded": [
+      "interactive progression",
+      "Unity effects",
+      "audio pending preparation"
+    ],
+    "unresolved": []
+  }
+}

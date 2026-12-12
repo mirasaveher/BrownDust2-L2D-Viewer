@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 1,
+  "revision": "706adcda299e2df2",
+  "id": "FG14_complete:cutscene:prototype",
+  "variant": "cutscene-prototype",
+  "layout": {
+    "rootMode": "stretch-to-host",
+    "referenceSize": {
+      "x": 720,
+      "y": 1600
+    },
+    "landscapeReferenceSize": {
+      "x": 1600,
+      "y": 720
+    },
+    "referencePixelsPerUnit": 100,
+    "scaleMode": "scale-with-screen-size",
+    "screenMatch": {
+      "mode": "expand"
+    },
+    "presentation": {
+      "mode": "height",
+      "referenceSize": {
+        "x": 720,
+        "y": 1600
+      },
+      "landscapeReferenceSize": {
+        "x": 1920,
+        "y": 1080
+      }
+    }
+  },
+  "media": {
+    "spine-0": {
+      "kind": "spine",
+      "version": "4.2.43",
+      "skeleton": {
+        "url": "067104/Granhildr_Combat_Medic/dating/versions/assets/spine/spine-0/skeleton.skel",
+        "sha256": "6dd79d6f56a9361ef791ce541eeb2b680a06f240743832b1312dacaf1059ada5",
+        "bytes": 4324030
+      },
+      "atlas": {
+        "url": "067104/Granhildr_Combat_Medic/dating/versions/assets/spine/spine-0/atlas.txt",
+        "sha256": "2a921f4eeb96cb3fa57aa8a8f1afb75c131a22957511c7f40e8fab40eaf02069",
+        "bytes": 35829
+      },
+      "pages": {
+        "illust_dating19.png": {
+          "url": "067104/Granhildr_Combat_Medic/dating/versions/assets/spine/spine-0/illust_dating19.png",
+          "sha256": "31ae62ff1710847d6062be73335f1272fbcc813f3d4bd62deab34395b5150412",
+          "bytes": 2822350
+        },
+        "illust_dating19_2.png": {
+          "url": "067104/Granhildr_Combat_Medic/dating/versions/assets/spine/spine-0/illust_dating19_2.png",
+          "sha256": "72f86dd54b1d68f7dd1e698f00d04ca87047f4bcb8167d40aa53baf412c276f8",
+          "bytes": 2917050
+        },
+        "illust_dating19_3.png": {
+          "url": "067104/Granhildr_Combat_Medic/dating/versions/assets/spine/spine-0/illust_dating19_3.png",
+          "sha256": "1df737e5456e9142e03e03971878cae10eca9dea84c3d2441a2ec1e49ba62a02",
+          "bytes": 3204203
+        },
+        "illust_dating19_4.png": {
+          "url": "067104/Granhildr_Combat_Medic/dating/versions/assets/spine/spine-0/illust_dating19_4.png",
+          "sha256": "6e231e4788913b9522f91a609dbbd03155d4062eba9cf3823a005fc0f092d15e",
+          "bytes": 3112458
+        },
+        "illust_dating19_5.png": {
+          "url": "067104/Granhildr_Combat_Medic/dating/versions/assets/spine/spine-0/illust_dating19_5.png",
+          "sha256": "0d10e50685852e5b3d7488165a250833173acd84fe0868309cb8dc6afe5a5247",
+          "bytes": 3438269
+        },
+        "illust_dating19_6.png": {
+          "url": "067104/Granhildr_Combat_Medic/dating/versions/assets/spine/spine-0/illust_dating19_6.png",
+          "sha256": "9d0e78b7437e3ed3e4280d8f13c21c33b7dbe0f9313b47a29001df9b77e75225",
+          "bytes": 3191969
+        },
+        "illust_dating19_7.png": {
+          "url": "067104/Granhildr_Combat_Medic/dating/versions/assets/spine/spine-0/illust_dating19_7.png",
+          "sha256": "773367cce54c43865692d760c5c3578fb8b0aedbb890981aff17c4502e4d6166",
+          "bytes": 763532
+        }
+      },
+      "parseScale": 0.009999999776482582,
+      "defaultMixSeconds": 0,
+      "mixes": []
+    },
+    "fg-audio:KR:690dd4ad-c682-4b36-984a-04a8098aa096": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "JP_R18": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "KR": {
+          "state": "ready",
+          "file": {
+            "url": "067104/Granhildr_Combat_Medic/dating/versions/assets/audio/shared/ee9f26695834ee0bed3c3cc5c30a33e53b187a8377abc9d42bb7dd405112c352.wav",
+            "sha256": "ee9f26695834ee0bed3c3cc5c30a33e53b187a8377abc9d42bb7dd405112c352",
+            "bytes": 504044
+          },
+          "durationSeconds": 2.625
+        }
+      }
+    },
+    "fg-audio:default:966a06e9-7493-4869-bd82-719535d2f064": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "067104/Granhildr_Combat_Medic/dating/versions/assets/audio/shared/e42d7de0e5507be9a573a44e05782bd5ab3a7287f8fd2e594fae79e7a1bf51a6.wav",
+            "sha256": "e42d7de0e5507be9a573a44e05782bd5ab3a7287f8fd2e594fae79e7a1bf51a6",
+            "bytes": 658988
+          },
+          "durationSeconds": 3.432
+        }
+      }
+    }
+  },
+  "nodes": [
+    {
+      "id": "node-0",
+      "parentId": null,
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0
+      },
+      "components": []
+    },
+    {
+      "id": "node-1",
+      "parentId": "node-0",
+      "order": 1,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 4000,
+          "y": 4000
+        },
+        "scale": {
+          "x": 0.30000001192092896,
+          "y": 0.30000001192092896
+        },
+        "rotationDegrees": 0
+      },
+      "components": []
+    },
+    {
+      "id": "node-2",
+      "parentId": "node-1",
+      "order": 2,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0
+      },
+      "components": [
+        {
+          "id": "spine-0",
+          "kind": "spine",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "mediaId": "spine-0",
+          "skin": "default",
+          "flipX": false,
+          "flipY": false,
+          "renderScale": 1,
+          "initialAnimation": null,
+          "initialLoop": false
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "durationSeconds": 7.066666841506958,
+    "spineTracks": [
+      {
+        "targetComponentId": "spine-0",
+        "trackIndex": 0,
+        "clips": [
+          {
+            "id": "clip-0-spine-0-0",
+            "animation": "idle1",
+            "start": 0,
+            "duration": 2,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-1",
+            "animation": "motion1_18",
+            "start": 2,
+            "duration": 3.066666841506958,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-2",
+            "animation": "idle2",
+            "start": 5.066666841506958,
+            "duration": 2,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          }
+        ]
+      }
+    ],
+    "activationTracks": [],
+    "propertyTracks": [
+      {
+        "kind": "boolean",
+        "target": {
+          "kind": "node",
+          "id": "node-2",
+          "property": "active"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": true
+          }
+        ]
+      }
+    ],
+    "audioCues": [
+      {
+        "id": "fg-cue:KR:0",
+        "mediaId": "fg-audio:KR:690dd4ad-c682-4b36-984a-04a8098aa096",
+        "start": 2,
+        "sourceWindowSeconds": 2.625,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:1",
+        "mediaId": "fg-audio:default:966a06e9-7493-4869-bd82-719535d2f064",
+        "start": 2,
+        "sourceWindowSeconds": 3.4320000000000004,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      }
+    ]
+  },
+  "coverage": {
+    "excluded": [
+      "interactive progression",
+      "Unity effects",
+      "audio pending preparation"
+    ],
+    "unresolved": []
+  }
+}

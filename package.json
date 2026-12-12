@@ -5,8 +5,20 @@
   "type": "module",
   "scripts": {
     "dev": "vite --config vite.config.mjs --host 0.0.0.0 --port 5173 --strictPort",
-    "build": "vite build --config vite.config.mjs",
-    "preview": "vite preview --host 0.0.0.0"
+    "build": "npm run check:local-assets && npm run validate:characters && npm run validate:fated-guest && vite build --config vite.config.mjs",
+    "preview": "vite preview --host 0.0.0.0",
+    "install:full-ultimate": "node scripts/install-full-ultimate.mjs",
+    "validate:full-ultimate": "node scripts/validate-full-ultimate.mjs",
+    "prepare:full-ultimate": "npm run check:local-assets && npm run install:full-ultimate && npm run validate:full-ultimate",
+    "install:fated-guest": "node scripts/install-fated-guest.mjs",
+    "validate:fated-guest": "node scripts/validate-fated-guest.mjs",
+    "prepare:fated-guest": "npm run check:local-assets && npm run install:fated-guest && npm run validate:fated-guest",
+    "check:local-assets": "node scripts/check-local-assets.mjs",
+    "install:cutscenes": "node scripts/install-cutscenes.mjs",
+    "validate:cutscenes": "npm run validate:characters && npm run validate:full-ultimate && npm run validate:fated-guest",
+    "prepare:cutscenes": "npm run check:local-assets && npm run install:cutscenes && npm run validate:cutscenes",
+    "validate:characters": "node scripts/validate-character-assets.mjs",
+    "sync:public": "node scripts/sync-public.mjs"
   },
   "dependencies": {
     "lucide-vue-next": "^0.468.0",
@@ -15,7 +27,15 @@
     "jszip": "^3.10.1",
     "mediabunny": "^1.56.1",
     "gifenc": "^1.0.3",
-    "@esotericsoftware/spine-player-4-2": "npm:@esotericsoftware/spine-player@4.2.120"
+    "@esotericsoftware/spine-player-4-2": "npm:@esotericsoftware/spine-player@4.2.120",
+    "pixi.js": "7.4.3",
+    "@esotericsoftware/spine-pixi-v7": "4.2.120",
+    "@esotericsoftware/spine-core": "4.1.55",
+    "@esotericsoftware/spine-webgl": "4.1.55",
+    "@fontsource/ibm-plex-mono": "^5.0.12",
+    "@fontsource/dm-sans": "^5.0.12",
+    "@fontsource/dm-mono": "^5.0.12",
+    "@fontsource/manrope": "^5.0.12"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.2.1",

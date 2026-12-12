@@ -1,0 +1,988 @@
+{
+  "schemaVersion": 1,
+  "revision": "cf35303fdd13e6a6",
+  "id": "FG6_complete:cutscene:prototype",
+  "variant": "cutscene-prototype",
+  "layout": {
+    "rootMode": "stretch-to-host",
+    "referenceSize": {
+      "x": 720,
+      "y": 1600
+    },
+    "landscapeReferenceSize": {
+      "x": 1600,
+      "y": 720
+    },
+    "referencePixelsPerUnit": 100,
+    "scaleMode": "scale-with-screen-size",
+    "screenMatch": {
+      "mode": "expand"
+    },
+    "presentation": {
+      "mode": "height",
+      "referenceSize": {
+        "x": 720,
+        "y": 1600
+      },
+      "landscapeReferenceSize": {
+        "x": 1920,
+        "y": 1080
+      }
+    }
+  },
+  "media": {
+    "spine-0": {
+      "kind": "spine",
+      "version": "4.2.43",
+      "skeleton": {
+        "url": "067603/Wilhelmina_Water_Park_Queen/dating/versions/assets/spine/spine-0/skeleton.skel",
+        "sha256": "ace40f8637d89fe7151975250125ee8970b7e3993a2e95583c6e7248867f0020",
+        "bytes": 3837475
+      },
+      "atlas": {
+        "url": "067603/Wilhelmina_Water_Park_Queen/dating/versions/assets/spine/spine-0/atlas.txt",
+        "sha256": "f6847ca3eead87c287afed7bffd36d2d0088a999ac44257988ca922f3ce03e99",
+        "bytes": 22326
+      },
+      "pages": {
+        "illust_dating6.png": {
+          "url": "067603/Wilhelmina_Water_Park_Queen/dating/versions/assets/spine/spine-0/illust_dating6.png",
+          "sha256": "189ff8215940c5988cd39968f6a7a5335fb04e6d188d66c0b87792cfd2548920",
+          "bytes": 3076462
+        },
+        "illust_dating6_2.png": {
+          "url": "067603/Wilhelmina_Water_Park_Queen/dating/versions/assets/spine/spine-0/illust_dating6_2.png",
+          "sha256": "f10e00bf5c64c54122b06295f594d0a2a8394d774380a7264292cc66c0baa5bc",
+          "bytes": 2136271
+        },
+        "illust_dating6_3.png": {
+          "url": "067603/Wilhelmina_Water_Park_Queen/dating/versions/assets/spine/spine-0/illust_dating6_3.png",
+          "sha256": "7e24b9dd08ba672f927047705184d618687fb5fe97c9c84ded544de9718f30a5",
+          "bytes": 3053996
+        },
+        "illust_dating6_4.png": {
+          "url": "067603/Wilhelmina_Water_Park_Queen/dating/versions/assets/spine/spine-0/illust_dating6_4.png",
+          "sha256": "553c6e2911abe909a1619c24eaf24cd211128dbe5b791e1808f604fba87b2602",
+          "bytes": 2686124
+        },
+        "illust_dating6_5.png": {
+          "url": "067603/Wilhelmina_Water_Park_Queen/dating/versions/assets/spine/spine-0/illust_dating6_5.png",
+          "sha256": "3c44d3cd25797506ffd2de045339b223f44088f953b5edfb6693142e9eb14f68",
+          "bytes": 2989470
+        },
+        "illust_dating6_6.png": {
+          "url": "067603/Wilhelmina_Water_Park_Queen/dating/versions/assets/spine/spine-0/illust_dating6_6.png",
+          "sha256": "71209e33eb7efbaca2c57f765c5339ad831e778b42cfd88e46b0bbd5daf3bf90",
+          "bytes": 2558763
+        }
+      },
+      "parseScale": 0.009999999776482582,
+      "defaultMixSeconds": 0,
+      "mixes": []
+    },
+    "fg-audio:default:fe7d1d4a-f6f6-43fd-a7e8-c410064c8245": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "067603/Wilhelmina_Water_Park_Queen/dating/versions/assets/audio/shared/3fb6b342d0074bc923ccb0288b8bf2fedef6d24af9ec1402bfb957510426d75c.wav",
+            "sha256": "3fb6b342d0074bc923ccb0288b8bf2fedef6d24af9ec1402bfb957510426d75c",
+            "bytes": 190480
+          },
+          "durationSeconds": 0.9918541666666667
+        }
+      }
+    },
+    "fg-audio:KR:d5159e5e-877d-4456-b564-9193807e40be": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "JP_R18": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "KR": {
+          "state": "ready",
+          "file": {
+            "url": "067603/Wilhelmina_Water_Park_Queen/dating/versions/assets/audio/shared/0ffecfbc0a7018f8cf2dfa681ff2f404ea1d5a42a390c35dfcda7e68a8bab1c3.wav",
+            "sha256": "0ffecfbc0a7018f8cf2dfa681ff2f404ea1d5a42a390c35dfcda7e68a8bab1c3",
+            "bytes": 384044
+          },
+          "durationSeconds": 2
+        }
+      }
+    },
+    "fg-audio:default:547b280a-4250-45e7-b987-6b6ebb7d197b": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "067603/Wilhelmina_Water_Park_Queen/dating/versions/assets/audio/shared/2542552afb4e8390d6b419be410664ed5a3dd1618c16dae0e74795e01b1df2fe.wav",
+            "sha256": "2542552afb4e8390d6b419be410664ed5a3dd1618c16dae0e74795e01b1df2fe",
+            "bytes": 224924
+          },
+          "durationSeconds": 1.17125
+        }
+      }
+    },
+    "fg-audio:KR:803ad8f3-95e5-473d-ab7b-c3e641ab4cac": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "JP_R18": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "KR": {
+          "state": "ready",
+          "file": {
+            "url": "067603/Wilhelmina_Water_Park_Queen/dating/versions/assets/audio/shared/92c0125ece03ee45f55f601308d769c8064efd53380fa58f6459254fef9e75aa.wav",
+            "sha256": "92c0125ece03ee45f55f601308d769c8064efd53380fa58f6459254fef9e75aa",
+            "bytes": 384044
+          },
+          "durationSeconds": 2
+        }
+      }
+    },
+    "fg-audio:default:16958651-5ab4-47fe-9cb9-c8b68fe6bb69": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "067603/Wilhelmina_Water_Park_Queen/dating/versions/assets/audio/shared/4e2a0f6cfbd60da0a690dabd028d3daa92c32fb3f7a94b9fcde72336631411b8.wav",
+            "sha256": "4e2a0f6cfbd60da0a690dabd028d3daa92c32fb3f7a94b9fcde72336631411b8",
+            "bytes": 288236
+          },
+          "durationSeconds": 1.501
+        }
+      }
+    },
+    "fg-audio:KR:8072c9d9-bb26-4e37-8caa-8371036ae815": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "JP_R18": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "KR": {
+          "state": "ready",
+          "file": {
+            "url": "067603/Wilhelmina_Water_Park_Queen/dating/versions/assets/audio/shared/7eca51cd32bb73f7c46fb223b16814b99ffb2135eeb42e4fea967c6e5e6e2395.wav",
+            "sha256": "7eca51cd32bb73f7c46fb223b16814b99ffb2135eeb42e4fea967c6e5e6e2395",
+            "bytes": 384044
+          },
+          "durationSeconds": 2
+        }
+      }
+    },
+    "fg-audio:default:197375dd-dfaf-415f-a578-8ba2b7506334": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "067603/Wilhelmina_Water_Park_Queen/dating/versions/assets/audio/shared/16e3b8b317efdd1c3fa5c3dc4093e0b74d9e8d9fd164364fcedece8740b77c70.wav",
+            "sha256": "16e3b8b317efdd1c3fa5c3dc4093e0b74d9e8d9fd164364fcedece8740b77c70",
+            "bytes": 170732
+          },
+          "durationSeconds": 0.889
+        }
+      }
+    },
+    "fg-audio:default:6fdb278e-94ad-46b3-8669-41b6fe6af54b": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "067603/Wilhelmina_Water_Park_Queen/dating/versions/assets/audio/shared/f7132c4980ea71fb005e623ecb213ce3eb09ac149e3861c75eff45eada6274f5.wav",
+            "sha256": "f7132c4980ea71fb005e623ecb213ce3eb09ac149e3861c75eff45eada6274f5",
+            "bytes": 195884
+          },
+          "durationSeconds": 1.02
+        }
+      }
+    },
+    "fg-audio:KR:1b8a420c-609c-4157-8dbf-988b10420dd6": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "JP_R18": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "KR": {
+          "state": "ready",
+          "file": {
+            "url": "067603/Wilhelmina_Water_Park_Queen/dating/versions/assets/audio/shared/a23a4fa6d06e6c40441a8a30b63410f2455ab69697f030ce9e5d2cc3b9c8979a.wav",
+            "sha256": "a23a4fa6d06e6c40441a8a30b63410f2455ab69697f030ce9e5d2cc3b9c8979a",
+            "bytes": 384044
+          },
+          "durationSeconds": 2
+        }
+      }
+    },
+    "fg-audio:default:eb88b314-be91-4800-8216-ce23758722e0": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "067603/Wilhelmina_Water_Park_Queen/dating/versions/assets/audio/shared/c4e5ebe8d3a81888c0ffd12ee2986b6037c6d05b90464b775be90cfac4431b3c.wav",
+            "sha256": "c4e5ebe8d3a81888c0ffd12ee2986b6037c6d05b90464b775be90cfac4431b3c",
+            "bytes": 253868
+          },
+          "durationSeconds": 1.322
+        }
+      }
+    },
+    "fg-audio:KR:7cfba116-7719-49d2-a06b-5e88594b9a59": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "JP_R18": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "KR": {
+          "state": "ready",
+          "file": {
+            "url": "067603/Wilhelmina_Water_Park_Queen/dating/versions/assets/audio/shared/d6d33a5d1a8ba19be403d724f7c2f601615837525fe2a91b449c5d57dbfb4b26.wav",
+            "sha256": "d6d33a5d1a8ba19be403d724f7c2f601615837525fe2a91b449c5d57dbfb4b26",
+            "bytes": 384044
+          },
+          "durationSeconds": 2
+        }
+      }
+    },
+    "fg-audio:default:a705a8e0-2e3e-43c3-a7ff-5052af31ba3a": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "067603/Wilhelmina_Water_Park_Queen/dating/versions/assets/audio/shared/db749b0ef1ba40ba65972d5cb073774cdeef7e4d0b9ca13d7d2400f8e804683a.wav",
+            "sha256": "db749b0ef1ba40ba65972d5cb073774cdeef7e4d0b9ca13d7d2400f8e804683a",
+            "bytes": 207404
+          },
+          "durationSeconds": 1.08
+        }
+      }
+    }
+  },
+  "nodes": [
+    {
+      "id": "node-0",
+      "parentId": null,
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0
+      },
+      "components": []
+    },
+    {
+      "id": "node-1",
+      "parentId": "node-0",
+      "order": 1,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": -50,
+          "y": -300
+        },
+        "sizeDelta": {
+          "x": 3500,
+          "y": 5000
+        },
+        "scale": {
+          "x": 0.4000000059604645,
+          "y": 0.4000000059604645
+        },
+        "rotationDegrees": 0
+      },
+      "components": []
+    },
+    {
+      "id": "node-2",
+      "parentId": "node-1",
+      "order": 2,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 4576,
+          "y": 6193
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0
+      },
+      "components": [
+        {
+          "id": "spine-0",
+          "kind": "spine",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "mediaId": "spine-0",
+          "skin": "default",
+          "flipX": false,
+          "flipY": false,
+          "renderScale": 1,
+          "initialAnimation": null,
+          "initialLoop": false
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "durationSeconds": 22.200000643730164,
+    "spineTracks": [
+      {
+        "targetComponentId": "spine-0",
+        "trackIndex": 0,
+        "clips": [
+          {
+            "id": "clip-0-spine-0-0",
+            "animation": "idle1",
+            "start": 0,
+            "duration": 2.6666666865348816,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-1",
+            "animation": "motion1_6",
+            "start": 2.6666666865348816,
+            "duration": 1.7333334684371948,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-2",
+            "animation": "idle2",
+            "start": 4.400000154972076,
+            "duration": 2.333333343267441,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-3",
+            "animation": "motion2_3",
+            "start": 6.733333498239517,
+            "duration": 1.4000000953674316,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-4",
+            "animation": "idle3",
+            "start": 8.133333593606949,
+            "duration": 2.333333343267441,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-5",
+            "animation": "motion3_3",
+            "start": 10.46666693687439,
+            "duration": 1.6000001430511475,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-6",
+            "animation": "idle4",
+            "start": 12.066667079925537,
+            "duration": 2.9666666984558105,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-7",
+            "animation": "motion4_2",
+            "start": 15.033333778381348,
+            "duration": 1.7333334684371948,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-8",
+            "animation": "idle5",
+            "start": 16.766667246818542,
+            "duration": 2,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-9",
+            "animation": "motion5_2",
+            "start": 18.766667246818542,
+            "duration": 1.433333396911621,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-10",
+            "animation": "idle6",
+            "start": 20.200000643730164,
+            "duration": 2,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          }
+        ]
+      },
+      {
+        "targetComponentId": "spine-0",
+        "trackIndex": 1,
+        "clips": [
+          {
+            "id": "clip-1-spine-0-0",
+            "animation": "mix1_6_1",
+            "start": 2,
+            "duration": 0.6666666865348816,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "mix-out",
+              "seconds": 0
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-1-spine-0-1",
+            "animation": "mix2_3_1",
+            "start": 6.400000154972076,
+            "duration": 0.3333333432674408,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "mix-out",
+              "seconds": 0
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-1-spine-0-2",
+            "animation": "mix3_3_1",
+            "start": 10.133333593606949,
+            "duration": 0.3333333432674408,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "mix-out",
+              "seconds": 0
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-1-spine-0-3",
+            "animation": "mix4_2_1",
+            "start": 14.066667079925537,
+            "duration": 0.9666666984558105,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "mix-out",
+              "seconds": 0
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          }
+        ]
+      }
+    ],
+    "activationTracks": [],
+    "propertyTracks": [
+      {
+        "kind": "boolean",
+        "target": {
+          "kind": "node",
+          "id": "node-2",
+          "property": "active"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": true
+          }
+        ]
+      }
+    ],
+    "audioCues": [
+      {
+        "id": "fg-cue:KR:0",
+        "mediaId": "fg-audio:default:fe7d1d4a-f6f6-43fd-a7e8-c410064c8245",
+        "start": 2,
+        "sourceWindowSeconds": 0.6666666865348816,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "stop"
+        }
+      },
+      {
+        "id": "fg-cue:KR:1",
+        "mediaId": "fg-audio:KR:d5159e5e-877d-4456-b564-9193807e40be",
+        "start": 2.6666666865348816,
+        "sourceWindowSeconds": 2,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:2",
+        "mediaId": "fg-audio:default:547b280a-4250-45e7-b987-6b6ebb7d197b",
+        "start": 2.6666666865348816,
+        "sourceWindowSeconds": 1.1712499999999997,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:3",
+        "mediaId": "fg-audio:KR:803ad8f3-95e5-473d-ab7b-c3e641ab4cac",
+        "start": 6.733333498239517,
+        "sourceWindowSeconds": 2,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:4",
+        "mediaId": "fg-audio:default:16958651-5ab4-47fe-9cb9-c8b68fe6bb69",
+        "start": 6.733333498239517,
+        "sourceWindowSeconds": 1.5009999999999994,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:5",
+        "mediaId": "fg-audio:KR:8072c9d9-bb26-4e37-8caa-8371036ae815",
+        "start": 10.46666693687439,
+        "sourceWindowSeconds": 2,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:6",
+        "mediaId": "fg-audio:default:197375dd-dfaf-415f-a578-8ba2b7506334",
+        "start": 10.46666693687439,
+        "sourceWindowSeconds": 0.8889999999999993,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:7",
+        "mediaId": "fg-audio:default:6fdb278e-94ad-46b3-8669-41b6fe6af54b",
+        "start": 14.066667079925537,
+        "sourceWindowSeconds": 0.9666666984558105,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "stop"
+        }
+      },
+      {
+        "id": "fg-cue:KR:8",
+        "mediaId": "fg-audio:KR:1b8a420c-609c-4157-8dbf-988b10420dd6",
+        "start": 15.033333778381348,
+        "sourceWindowSeconds": 2,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:9",
+        "mediaId": "fg-audio:default:eb88b314-be91-4800-8216-ce23758722e0",
+        "start": 15.033333778381348,
+        "sourceWindowSeconds": 1.3219999999999992,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:10",
+        "mediaId": "fg-audio:KR:7cfba116-7719-49d2-a06b-5e88594b9a59",
+        "start": 18.766667246818542,
+        "sourceWindowSeconds": 2,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:11",
+        "mediaId": "fg-audio:default:a705a8e0-2e3e-43c3-a7ff-5052af31ba3a",
+        "start": 18.766667246818542,
+        "sourceWindowSeconds": 1.0799999999999983,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      }
+    ]
+  },
+  "coverage": {
+    "excluded": [
+      "interactive progression",
+      "Unity effects",
+      "audio pending preparation"
+    ],
+    "unresolved": []
+  }
+}

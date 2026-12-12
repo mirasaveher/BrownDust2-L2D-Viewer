@@ -1,0 +1,626 @@
+{
+  "schemaVersion": 1,
+  "revision": "c2072a9502da74e1",
+  "id": "FG1065193_complete:cutscene:prototype",
+  "variant": "cutscene-prototype",
+  "layout": {
+    "rootMode": "stretch-to-host",
+    "referenceSize": {
+      "x": 720,
+      "y": 1600
+    },
+    "landscapeReferenceSize": {
+      "x": 1600,
+      "y": 720
+    },
+    "referencePixelsPerUnit": 100,
+    "scaleMode": "scale-with-screen-size",
+    "screenMatch": {
+      "mode": "expand"
+    },
+    "presentation": {
+      "mode": "height",
+      "referenceSize": {
+        "x": 720,
+        "y": 1600
+      },
+      "landscapeReferenceSize": {
+        "x": 1920,
+        "y": 1080
+      }
+    }
+  },
+  "media": {
+    "spine-0": {
+      "kind": "spine",
+      "version": "4.2.43",
+      "skeleton": {
+        "url": "065193/Yuri_Forever_Mascot/dating/versions/assets/spine/spine-0/skeleton.skel",
+        "sha256": "57da1120bd334a01ec2a316bda4baee0767b1ae1e24558dd54d2366d3abdb361",
+        "bytes": 11542401
+      },
+      "atlas": {
+        "url": "065193/Yuri_Forever_Mascot/dating/versions/assets/spine/spine-0/atlas.txt",
+        "sha256": "faa7b49ece19ee966450cb5b9d526d1fc0df275165026bb168fc3619a6cf15aa",
+        "bytes": 56928
+      },
+      "pages": {
+        "illust_dating21.png": {
+          "url": "065193/Yuri_Forever_Mascot/dating/versions/assets/spine/spine-0/illust_dating21.png",
+          "sha256": "7db62a93090c10eddbaee02bb52532886189715f33604b7ddfa8231b40032b93",
+          "bytes": 2881432
+        },
+        "illust_dating21_2.png": {
+          "url": "065193/Yuri_Forever_Mascot/dating/versions/assets/spine/spine-0/illust_dating21_2.png",
+          "sha256": "eac56fbdce89ff38b0d9f7c91464887791089dc9721fe57523f60b9a72f8beaa",
+          "bytes": 2910219
+        },
+        "illust_dating21_3.png": {
+          "url": "065193/Yuri_Forever_Mascot/dating/versions/assets/spine/spine-0/illust_dating21_3.png",
+          "sha256": "b87553ba082bb3d6edbca45008a747754650a96a58a3c838b84f52579672f373",
+          "bytes": 3379969
+        },
+        "illust_dating21_4.png": {
+          "url": "065193/Yuri_Forever_Mascot/dating/versions/assets/spine/spine-0/illust_dating21_4.png",
+          "sha256": "408f3ed5678e03335887205ddb87c980ebb7753c6ce0e6afb7390646fa59f6a7",
+          "bytes": 3404251
+        },
+        "illust_dating21_5.png": {
+          "url": "065193/Yuri_Forever_Mascot/dating/versions/assets/spine/spine-0/illust_dating21_5.png",
+          "sha256": "0736998b352d6d8e89c394c7406b938df28645d1b62d62b3892169c0071a39b6",
+          "bytes": 3191209
+        },
+        "illust_dating21_6.png": {
+          "url": "065193/Yuri_Forever_Mascot/dating/versions/assets/spine/spine-0/illust_dating21_6.png",
+          "sha256": "695f6020be807c519a69f9f3fb02ccccfbc13c2d0f8418e0cefc261f0524263b",
+          "bytes": 3285691
+        },
+        "illust_dating21_7.png": {
+          "url": "065193/Yuri_Forever_Mascot/dating/versions/assets/spine/spine-0/illust_dating21_7.png",
+          "sha256": "8c400475225f5698330e301dcffea505e1c380d091a39fab1ce18a6464efc0c9",
+          "bytes": 3537366
+        },
+        "illust_dating21_8.png": {
+          "url": "065193/Yuri_Forever_Mascot/dating/versions/assets/spine/spine-0/illust_dating21_8.png",
+          "sha256": "7e2bb07fccf13c41148d80aca0f492f8f516ecc11fce8d496e3ed6fef8cfc62a",
+          "bytes": 3443622
+        },
+        "illust_dating21_9.png": {
+          "url": "065193/Yuri_Forever_Mascot/dating/versions/assets/spine/spine-0/illust_dating21_9.png",
+          "sha256": "5474184c3d54396b5037067e0bf5e109b893b325d863dac163a74b40e9624711",
+          "bytes": 3303012
+        },
+        "illust_dating21_10.png": {
+          "url": "065193/Yuri_Forever_Mascot/dating/versions/assets/spine/spine-0/illust_dating21_10.png",
+          "sha256": "6f9445077928e95a364de386ad807a99cb1c811d47125fc3bdc873d383d324d1",
+          "bytes": 3351039
+        }
+      },
+      "parseScale": 0.009999999776482582,
+      "defaultMixSeconds": 0,
+      "mixes": []
+    },
+    "fg-audio:JP:21b3eff4-28da-4ef9-811b-4a0059bfbb9b": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "ready",
+          "file": {
+            "url": "065193/Yuri_Forever_Mascot/dating/versions/assets/audio/shared/a195688eba08af0d7596f28c128dca6d83d793573f1d6ee18fc6e656e7eebdc3.wav",
+            "sha256": "a195688eba08af0d7596f28c128dca6d83d793573f1d6ee18fc6e656e7eebdc3",
+            "bytes": 1478444
+          },
+          "durationSeconds": 7.7
+        },
+        "JP_R18": {
+          "state": "ready",
+          "file": {
+            "url": "065193/Yuri_Forever_Mascot/dating/versions/assets/audio/shared/a195688eba08af0d7596f28c128dca6d83d793573f1d6ee18fc6e656e7eebdc3.wav",
+            "sha256": "a195688eba08af0d7596f28c128dca6d83d793573f1d6ee18fc6e656e7eebdc3",
+            "bytes": 1478444
+          },
+          "durationSeconds": 7.7
+        },
+        "KR": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        }
+      }
+    },
+    "fg-audio:JP:ca71b260-3c23-449a-a5ed-dd6e7721ff43": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "ready",
+          "file": {
+            "url": "065193/Yuri_Forever_Mascot/dating/versions/assets/audio/shared/49ee7baf4da5efe28afcba4d835330c18c6184d194ce3a92032cac7e41e810cc.wav",
+            "sha256": "49ee7baf4da5efe28afcba4d835330c18c6184d194ce3a92032cac7e41e810cc",
+            "bytes": 230636
+          },
+          "durationSeconds": 1.201
+        },
+        "JP_R18": {
+          "state": "ready",
+          "file": {
+            "url": "065193/Yuri_Forever_Mascot/dating/versions/assets/audio/shared/49ee7baf4da5efe28afcba4d835330c18c6184d194ce3a92032cac7e41e810cc.wav",
+            "sha256": "49ee7baf4da5efe28afcba4d835330c18c6184d194ce3a92032cac7e41e810cc",
+            "bytes": 230636
+          },
+          "durationSeconds": 1.201
+        },
+        "KR": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        }
+      }
+    },
+    "fg-audio:KR:294e5445-3014-423a-9026-dc8687720b1b": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "JP_R18": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "KR": {
+          "state": "ready",
+          "file": {
+            "url": "065193/Yuri_Forever_Mascot/dating/versions/assets/audio/shared/e94c57e26051b4d30308d8c6b5951e0427f6f3ffe1b57ee6ff8d31d2c67d7899.wav",
+            "sha256": "e94c57e26051b4d30308d8c6b5951e0427f6f3ffe1b57ee6ff8d31d2c67d7899",
+            "bytes": 1478444
+          },
+          "durationSeconds": 7.7
+        }
+      }
+    },
+    "fg-audio:default:7f473544-b235-4aa9-8b44-89cdf5ca9b56": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "065193/Yuri_Forever_Mascot/dating/versions/assets/audio/shared/00bb2ebff4eced3f6b905752fd62660221a21d997a090cb9ff3b2e7b377312d4.wav",
+            "sha256": "00bb2ebff4eced3f6b905752fd62660221a21d997a090cb9ff3b2e7b377312d4",
+            "bytes": 1286728
+          },
+          "durationSeconds": 6.701479166666667
+        }
+      }
+    },
+    "fg-audio:KR:aee3536b-ea41-4c15-995e-302d7346effa": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "JP_R18": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "KR": {
+          "state": "ready",
+          "file": {
+            "url": "065193/Yuri_Forever_Mascot/dating/versions/assets/audio/shared/7b2cd22f7958b61644c128b653d02690f3a35691e2464a4e8f346925d35c0b16.wav",
+            "sha256": "7b2cd22f7958b61644c128b653d02690f3a35691e2464a4e8f346925d35c0b16",
+            "bytes": 230636
+          },
+          "durationSeconds": 1.201
+        }
+      }
+    },
+    "fg-audio:default:35e590b9-5f90-4601-a7a1-4a607eddc3af": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "065193/Yuri_Forever_Mascot/dating/versions/assets/audio/shared/78834f642f706e7d0a1877a55aa7b18421a0f46d4e2bf6910629e2060672de65.wav",
+            "sha256": "78834f642f706e7d0a1877a55aa7b18421a0f46d4e2bf6910629e2060672de65",
+            "bytes": 182644
+          },
+          "durationSeconds": 0.9510416666666667
+        }
+      }
+    }
+  },
+  "nodes": [
+    {
+      "id": "node-0",
+      "parentId": null,
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0
+      },
+      "components": []
+    },
+    {
+      "id": "node-1",
+      "parentId": "node-0",
+      "order": 1,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 4000,
+          "y": 3500
+        },
+        "scale": {
+          "x": 0.44999998807907104,
+          "y": 0.44999998807907104
+        },
+        "rotationDegrees": 0
+      },
+      "components": []
+    },
+    {
+      "id": "node-2",
+      "parentId": "node-1",
+      "order": 2,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 250
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0
+      },
+      "components": [
+        {
+          "id": "spine-0",
+          "kind": "spine",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "mediaId": "spine-0",
+          "skin": "default",
+          "flipX": false,
+          "flipY": false,
+          "renderScale": 1,
+          "initialAnimation": null,
+          "initialLoop": false
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "durationSeconds": 23.200000405311584,
+    "spineTracks": [
+      {
+        "targetComponentId": "spine-0",
+        "trackIndex": 0,
+        "clips": [
+          {
+            "id": "clip-0-spine-0-0",
+            "animation": "idle1",
+            "start": 0,
+            "duration": 4,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-1",
+            "animation": "motion1_11",
+            "start": 4,
+            "duration": 6.266666889190674,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-2",
+            "animation": "idle2",
+            "start": 10.266666889190674,
+            "duration": 5.266666769981384,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-3",
+            "animation": "motion2_14",
+            "start": 15.533333659172058,
+            "duration": 3.6666667461395264,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-4",
+            "animation": "idle3",
+            "start": 19.200000405311584,
+            "duration": 4,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "1",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          }
+        ]
+      },
+      {
+        "targetComponentId": "spine-0",
+        "trackIndex": 1,
+        "clips": [
+          {
+            "id": "clip-1-spine-0-0",
+            "animation": "mix2_13_1",
+            "start": 14.266666889190674,
+            "duration": 1.2666667699813843,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "mix-out",
+              "seconds": 0
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          }
+        ]
+      }
+    ],
+    "activationTracks": [],
+    "propertyTracks": [
+      {
+        "kind": "boolean",
+        "target": {
+          "kind": "node",
+          "id": "node-2",
+          "property": "active"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": true
+          }
+        ]
+      }
+    ],
+    "audioCues": [
+      {
+        "id": "fg-cue:JP:0",
+        "mediaId": "fg-audio:JP:21b3eff4-28da-4ef9-811b-4a0059bfbb9b",
+        "start": 4,
+        "sourceWindowSeconds": 7.699999999999999,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:2",
+        "mediaId": "fg-audio:KR:294e5445-3014-423a-9026-dc8687720b1b",
+        "start": 4,
+        "sourceWindowSeconds": 7.699999999999999,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:3",
+        "mediaId": "fg-audio:default:7f473544-b235-4aa9-8b44-89cdf5ca9b56",
+        "start": 4,
+        "sourceWindowSeconds": 6.701479166666667,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:JP:1",
+        "mediaId": "fg-audio:JP:ca71b260-3c23-449a-a5ed-dd6e7721ff43",
+        "start": 14.266666889190674,
+        "sourceWindowSeconds": 1.2010000000000005,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:4",
+        "mediaId": "fg-audio:KR:aee3536b-ea41-4c15-995e-302d7346effa",
+        "start": 14.266666889190674,
+        "sourceWindowSeconds": 1.2010000000000005,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:5",
+        "mediaId": "fg-audio:default:35e590b9-5f90-4601-a7a1-4a607eddc3af",
+        "start": 14.266666889190674,
+        "sourceWindowSeconds": 0.9510416666666668,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      }
+    ]
+  },
+  "coverage": {
+    "excluded": [
+      "interactive progression",
+      "Unity effects",
+      "audio pending preparation"
+    ],
+    "unresolved": []
+  }
+}

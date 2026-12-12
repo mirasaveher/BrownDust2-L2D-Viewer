@@ -1,0 +1,1072 @@
+{
+  "schemaVersion": 1,
+  "revision": "54f8942725815d73",
+  "id": "FG1067592_complete:cutscene:prototype",
+  "variant": "cutscene-prototype",
+  "layout": {
+    "rootMode": "stretch-to-host",
+    "referenceSize": {
+      "x": 720,
+      "y": 1600
+    },
+    "landscapeReferenceSize": {
+      "x": 1600,
+      "y": 720
+    },
+    "referencePixelsPerUnit": 100,
+    "scaleMode": "scale-with-screen-size",
+    "screenMatch": {
+      "mode": "expand"
+    },
+    "presentation": {
+      "mode": "height",
+      "referenceSize": {
+        "x": 720,
+        "y": 1600
+      },
+      "landscapeReferenceSize": {
+        "x": 1920,
+        "y": 1080
+      }
+    }
+  },
+  "media": {
+    "spine-0": {
+      "kind": "spine",
+      "version": "4.2.43",
+      "skeleton": {
+        "url": "067592/Luvencia_Override_Santa/dating/versions/assets/spine/scene-phase-01/scene-phase-01-skeleton.skel",
+        "sha256": "776d6bf40f14969f865066b5a467de4dda7213cf2b08f05a7ef4bb3e89b288dc",
+        "bytes": 1950485
+      },
+      "atlas": {
+        "url": "067592/Luvencia_Override_Santa/dating/versions/assets/spine/scene-phase-01/scene-phase-01-atlas.atlas.txt",
+        "sha256": "4c4b624c30e4e18515ff165535dce8ff351c07003551bc53dbe20546cf4ca535",
+        "bytes": 24548
+      },
+      "pages": {
+        "illust_dating23_1.png": {
+          "url": "067592/Luvencia_Override_Santa/dating/versions/assets/spine/scene-phase-01/scene-phase-01-texture-01.png",
+          "sha256": "02cc3bd1157bae7656ae9d5eb4b5a565502d4f046add2c0407f1379692afa029",
+          "bytes": 5498598
+        },
+        "illust_dating23_1_2.png": {
+          "url": "067592/Luvencia_Override_Santa/dating/versions/assets/spine/scene-phase-01/scene-phase-01-texture-02.png",
+          "sha256": "eb30655d84e7733c819423622385485b0fe8c8f0c72b5aa788a68d4404d39ced",
+          "bytes": 5648543
+        },
+        "illust_dating23_1_3.png": {
+          "url": "067592/Luvencia_Override_Santa/dating/versions/assets/spine/scene-phase-01/scene-phase-01-texture-03.png",
+          "sha256": "a61bb8c6c51251f765840ad85ba48b1726208845c727a5ac5c42e2dd8e43377b",
+          "bytes": 5019873
+        }
+      },
+      "parseScale": 0.009999999776482582,
+      "defaultMixSeconds": 0,
+      "mixes": []
+    },
+    "spine-1": {
+      "kind": "spine",
+      "version": "4.2.43",
+      "skeleton": {
+        "url": "067592/Luvencia_Override_Santa/dating/versions/assets/spine/scene-phase-02/scene-phase-02-skeleton.skel",
+        "sha256": "40f8e29333f42c6ca84ab55d4353b23562b3301f60a35554a8b816b475223da9",
+        "bytes": 9340407
+      },
+      "atlas": {
+        "url": "067592/Luvencia_Override_Santa/dating/versions/assets/spine/scene-phase-02/scene-phase-02-atlas.atlas.txt",
+        "sha256": "0cd0da473bbcec869397a245841015f20699d9cfcb683623d6c0927fa1c355df",
+        "bytes": 54791
+      },
+      "pages": {
+        "illust_dating23_2.png": {
+          "url": "067592/Luvencia_Override_Santa/dating/versions/assets/spine/scene-phase-02/scene-phase-02-texture-01.png",
+          "sha256": "576fa91254e5570bdcfa25b6869bc94428f70d31963371461e39fa85b615282f",
+          "bytes": 5286974
+        },
+        "illust_dating23_2_2.png": {
+          "url": "067592/Luvencia_Override_Santa/dating/versions/assets/spine/scene-phase-02/scene-phase-02-texture-02.png",
+          "sha256": "f692b23ce0b1d526d55d7e5be9a0da6d099b1a2372971e5910fdf55ae09be889",
+          "bytes": 6560812
+        },
+        "illust_dating23_2_3.png": {
+          "url": "067592/Luvencia_Override_Santa/dating/versions/assets/spine/scene-phase-02/scene-phase-02-texture-03.png",
+          "sha256": "f3fc8098e4ef719f8199da3ee04334f1e0bc86fc17c0a6afd5e1648d2820953a",
+          "bytes": 5947490
+        },
+        "illust_dating23_2_4.png": {
+          "url": "067592/Luvencia_Override_Santa/dating/versions/assets/spine/scene-phase-02/scene-phase-02-texture-04.png",
+          "sha256": "3ef9205f7fdb3a58fda14a090eb047dc1e0f872e5aa40c777fc577f47cd5b5ab",
+          "bytes": 5523874
+        },
+        "illust_dating23_2_5.png": {
+          "url": "067592/Luvencia_Override_Santa/dating/versions/assets/spine/scene-phase-02/scene-phase-02-texture-05.png",
+          "sha256": "a0f8a342ce6a1de4c76a3169c3af399101cacf2138386aa7748107f14f938203",
+          "bytes": 5097734
+        },
+        "illust_dating23_2_6.png": {
+          "url": "067592/Luvencia_Override_Santa/dating/versions/assets/spine/scene-phase-02/scene-phase-02-texture-06.png",
+          "sha256": "da441c9b7bf875a3153eaf76ebddab15a4810ded3d4d8b559a1906e2f3db7cd4",
+          "bytes": 4478314
+        }
+      },
+      "parseScale": 0.009999999776482582,
+      "defaultMixSeconds": 0,
+      "mixes": []
+    },
+    "fg-audio:JP:65a4e01b-a271-416e-8842-23cedc9ff040": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "ready",
+          "file": {
+            "url": "067592/Luvencia_Override_Santa/dating/versions/assets/audio/voice-jp-01.wav",
+            "sha256": "ef98e6906ede1567ca737af04395bb546e870c2fc20fe791731fa99fc019bc71",
+            "bytes": 259820
+          },
+          "durationSeconds": 1.353
+        },
+        "JP_R18": {
+          "state": "ready",
+          "file": {
+            "url": "067592/Luvencia_Override_Santa/dating/versions/assets/audio/voice-jp-01.wav",
+            "sha256": "ef98e6906ede1567ca737af04395bb546e870c2fc20fe791731fa99fc019bc71",
+            "bytes": 259820
+          },
+          "durationSeconds": 1.353
+        },
+        "KR": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        }
+      }
+    },
+    "fg-audio:JP:1b7e54b1-b2ea-4c15-b346-1760e24c3529": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "ready",
+          "file": {
+            "url": "067592/Luvencia_Override_Santa/dating/versions/assets/audio/voice-jp-02.wav",
+            "sha256": "b3aa02c82663b268760819f4acdbbd0bbc194a089552534d46ac3bfd81ababbb",
+            "bytes": 1025596
+          },
+          "durationSeconds": 5.3414166666666665
+        },
+        "JP_R18": {
+          "state": "ready",
+          "file": {
+            "url": "067592/Luvencia_Override_Santa/dating/versions/assets/audio/voice-jp-02.wav",
+            "sha256": "b3aa02c82663b268760819f4acdbbd0bbc194a089552534d46ac3bfd81ababbb",
+            "bytes": 1025596
+          },
+          "durationSeconds": 5.3414166666666665
+        },
+        "KR": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        }
+      }
+    },
+    "fg-audio:JP:4c3a6e44-ed39-433d-bd6f-8c95ff05e161": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "ready",
+          "file": {
+            "url": "067592/Luvencia_Override_Santa/dating/versions/assets/audio/voice-jp-03.wav",
+            "sha256": "597bde807a0ee96b31082347d51610f30be7c387723c74cbbd3aec2d50226dcb",
+            "bytes": 322412
+          },
+          "durationSeconds": 1.679
+        },
+        "JP_R18": {
+          "state": "ready",
+          "file": {
+            "url": "067592/Luvencia_Override_Santa/dating/versions/assets/audio/voice-jp-03.wav",
+            "sha256": "597bde807a0ee96b31082347d51610f30be7c387723c74cbbd3aec2d50226dcb",
+            "bytes": 322412
+          },
+          "durationSeconds": 1.679
+        },
+        "KR": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        }
+      }
+    },
+    "fg-audio:JP:3877fa8d-5b14-43a7-a079-2c999441c5e2": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "ready",
+          "file": {
+            "url": "067592/Luvencia_Override_Santa/dating/versions/assets/audio/voice-jp-04.wav",
+            "sha256": "e68616755db552f6b5c56c39354275ba57b0e6cd27bc549290a5173bb6936632",
+            "bytes": 267884
+          },
+          "durationSeconds": 1.395
+        },
+        "JP_R18": {
+          "state": "ready",
+          "file": {
+            "url": "067592/Luvencia_Override_Santa/dating/versions/assets/audio/voice-jp-04.wav",
+            "sha256": "e68616755db552f6b5c56c39354275ba57b0e6cd27bc549290a5173bb6936632",
+            "bytes": 267884
+          },
+          "durationSeconds": 1.395
+        },
+        "KR": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        }
+      }
+    },
+    "fg-audio:KR:eee65088-8c4b-4707-b9db-47ceb186ec79": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "JP_R18": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "KR": {
+          "state": "ready",
+          "file": {
+            "url": "067592/Luvencia_Override_Santa/dating/versions/assets/audio/voice-kr-01.wav",
+            "sha256": "08f23f8a8533600422f2d437231aa05585b8cc0713446fe28a5c35f673c7b11f",
+            "bytes": 198956
+          },
+          "durationSeconds": 1.036
+        }
+      }
+    },
+    "fg-audio:default:1086c480-b80e-44d5-9ed8-27f9364fb14c": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "067592/Luvencia_Override_Santa/dating/versions/assets/audio/sound-effect-01.wav",
+            "sha256": "98b8428b28f836c52c275d7f60ebe1b344d5a4f7d25d476be9f208ea882e055b",
+            "bytes": 149768
+          },
+          "durationSeconds": 0.7798125
+        }
+      }
+    },
+    "fg-audio:default:f776b3aa-4f84-40c4-8d42-72228beefbd9": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "067592/Luvencia_Override_Santa/dating/versions/assets/audio/sound-effect-02.wav",
+            "sha256": "523bb2af3a92b7601500f4984763b7154e9a119699e8147075f84dfbacfb6887",
+            "bytes": 125340
+          },
+          "durationSeconds": 0.6525833333333333
+        }
+      }
+    },
+    "fg-audio:KR:d94bdff9-7a1a-4089-8ded-7107930ddd7a": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "JP_R18": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "KR": {
+          "state": "ready",
+          "file": {
+            "url": "067592/Luvencia_Override_Santa/dating/versions/assets/audio/voice-kr-02.wav",
+            "sha256": "5ed4358b63af28d0c63b65510e96815b2c2aad5b7a71fda5a7096a66e5f3a00d",
+            "bytes": 1029144
+          },
+          "durationSeconds": 5.359895833333334
+        }
+      }
+    },
+    "fg-audio:default:185317c0-f1bd-47d1-82aa-a7ee73ad9777": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "067592/Luvencia_Override_Santa/dating/versions/assets/audio/sound-effect-03.wav",
+            "sha256": "5631204739b9d12dc6bbf8228ef3714d311110dec3abb8b97aa826d06432f765",
+            "bytes": 916844
+          },
+          "durationSeconds": 4.775
+        }
+      }
+    },
+    "fg-audio:KR:03aeee03-c4f8-4fea-9a34-b5e384a77f02": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "JP_R18": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "KR": {
+          "state": "ready",
+          "file": {
+            "url": "067592/Luvencia_Override_Santa/dating/versions/assets/audio/voice-kr-03.wav",
+            "sha256": "d06baba9830ebddd142743242617024e9d7c13162f6449cc6c746dda3dd02cb0",
+            "bytes": 322412
+          },
+          "durationSeconds": 1.679
+        }
+      }
+    },
+    "fg-audio:default:7eabdfcf-0ee3-497f-bcc5-8a0ba2f1b2ba": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "067592/Luvencia_Override_Santa/dating/versions/assets/audio/sound-effect-04.wav",
+            "sha256": "dba6db7bc7155ac49f2f2a0f28577a85dee09ec59dad6d9b0b1028e0b9bc786f",
+            "bytes": 251636
+          },
+          "durationSeconds": 1.310375
+        }
+      }
+    },
+    "fg-audio:KR:3495cc25-d6e7-4eb7-bd72-b2720dfefe33": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "JP_R18": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "KR": {
+          "state": "ready",
+          "file": {
+            "url": "067592/Luvencia_Override_Santa/dating/versions/assets/audio/voice-kr-04.wav",
+            "sha256": "11c71ec90f0654aed25cf940d707a9878a13cdd5660076162bd8fb62822a1aee",
+            "bytes": 207212
+          },
+          "durationSeconds": 1.079
+        }
+      }
+    },
+    "fg-audio:default:45c7e027-a270-40f5-be6d-62684ac07a4e": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "067592/Luvencia_Override_Santa/dating/versions/assets/audio/sound-effect-05.wav",
+            "sha256": "2e19b4b8ffde1c515f677137c7533d660bd0e84b129d0b6a917939190dcae9cb",
+            "bytes": 169276
+          },
+          "durationSeconds": 0.8814166666666666
+        }
+      }
+    }
+  },
+  "nodes": [
+    {
+      "id": "node-0",
+      "parentId": null,
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0
+      },
+      "components": []
+    },
+    {
+      "id": "node-1",
+      "parentId": "node-0",
+      "order": 1,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 3000,
+          "y": 3000
+        },
+        "scale": {
+          "x": 0.44999998807907104,
+          "y": 0.44999998807907104
+        },
+        "rotationDegrees": 0
+      },
+      "components": []
+    },
+    {
+      "id": "node-2",
+      "parentId": "node-1",
+      "order": 2,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0
+      },
+      "components": [
+        {
+          "id": "spine-0",
+          "kind": "spine",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "mediaId": "spine-0",
+          "skin": "default",
+          "flipX": false,
+          "flipY": false,
+          "renderScale": 1,
+          "initialAnimation": null,
+          "initialLoop": false
+        }
+      ]
+    },
+    {
+      "id": "node-3",
+      "parentId": "node-1",
+      "order": 3,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0
+      },
+      "components": [
+        {
+          "id": "spine-1",
+          "kind": "spine",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "mediaId": "spine-1",
+          "skin": "default",
+          "flipX": false,
+          "flipY": false,
+          "renderScale": 1,
+          "initialAnimation": null,
+          "initialLoop": false
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "durationSeconds": 32.3666672706604,
+    "spineTracks": [
+      {
+        "targetComponentId": "spine-0",
+        "trackIndex": 0,
+        "clips": [
+          {
+            "id": "clip-0-spine-0-0",
+            "animation": "idle1_v2",
+            "start": 0,
+            "duration": 4.933333396911621,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-1",
+            "animation": "motion1_3",
+            "start": 4.933333396911621,
+            "duration": 0.8333333730697632,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-2",
+            "animation": "idle2_v2",
+            "start": 5.766666769981384,
+            "duration": 4,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-3",
+            "animation": "motion2_20",
+            "start": 9.766666769981384,
+            "duration": 5.600000381469727,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          }
+        ]
+      },
+      {
+        "targetComponentId": "spine-1",
+        "trackIndex": 0,
+        "clips": [
+          {
+            "id": "clip-0-spine-1-0",
+            "animation": "motion2_0",
+            "start": 15.36666715145111,
+            "duration": 2,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-1-1",
+            "animation": "idle3",
+            "start": 17.36666715145111,
+            "duration": 4,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-1-2",
+            "animation": "motion3_27",
+            "start": 21.36666715145111,
+            "duration": 1.6666667461395264,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-1-3",
+            "animation": "idle4",
+            "start": 23.033333897590637,
+            "duration": 4,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-1-4",
+            "animation": "motion4_25",
+            "start": 27.033333897590637,
+            "duration": 1.3333333730697632,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-1-5",
+            "animation": "idle3",
+            "start": 28.3666672706604,
+            "duration": 4,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          }
+        ]
+      },
+      {
+        "targetComponentId": "spine-0",
+        "trackIndex": 1,
+        "clips": [
+          {
+            "id": "clip-1-spine-0-0",
+            "animation": "mix1_2_1",
+            "start": 4,
+            "duration": 0.9333333969116211,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "mix-out",
+              "seconds": 0
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          }
+        ]
+      }
+    ],
+    "activationTracks": [],
+    "propertyTracks": [
+      {
+        "kind": "boolean",
+        "target": {
+          "kind": "node",
+          "id": "node-2",
+          "property": "active"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": true
+          },
+          {
+            "time": 15.36666715145111,
+            "value": false
+          }
+        ]
+      },
+      {
+        "kind": "boolean",
+        "target": {
+          "kind": "node",
+          "id": "node-3",
+          "property": "active"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": false
+          },
+          {
+            "time": 15.36666715145111,
+            "value": true
+          }
+        ]
+      }
+    ],
+    "audioCues": [
+      {
+        "id": "fg-cue:JP:0",
+        "mediaId": "fg-audio:JP:65a4e01b-a271-416e-8842-23cedc9ff040",
+        "start": 4,
+        "sourceWindowSeconds": 0.9333333969116211,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "stop"
+        }
+      },
+      {
+        "id": "fg-cue:KR:4",
+        "mediaId": "fg-audio:KR:eee65088-8c4b-4707-b9db-47ceb186ec79",
+        "start": 4,
+        "sourceWindowSeconds": 0.9333333969116211,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "stop"
+        }
+      },
+      {
+        "id": "fg-cue:KR:5",
+        "mediaId": "fg-audio:default:1086c480-b80e-44d5-9ed8-27f9364fb14c",
+        "start": 4,
+        "sourceWindowSeconds": 0.7798125000000002,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:6",
+        "mediaId": "fg-audio:default:f776b3aa-4f84-40c4-8d42-72228beefbd9",
+        "start": 4.933333396911621,
+        "sourceWindowSeconds": 0.6525833333333333,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:JP:1",
+        "mediaId": "fg-audio:JP:1b7e54b1-b2ea-4c15-b346-1760e24c3529",
+        "start": 9.766666769981384,
+        "sourceWindowSeconds": 5.341416666666667,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:7",
+        "mediaId": "fg-audio:KR:d94bdff9-7a1a-4089-8ded-7107930ddd7a",
+        "start": 9.766666769981384,
+        "sourceWindowSeconds": 5.359895833333333,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:8",
+        "mediaId": "fg-audio:default:185317c0-f1bd-47d1-82aa-a7ee73ad9777",
+        "start": 9.766666769981384,
+        "sourceWindowSeconds": 4.775,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:JP:2",
+        "mediaId": "fg-audio:JP:4c3a6e44-ed39-433d-bd6f-8c95ff05e161",
+        "start": 21.36666715145111,
+        "sourceWindowSeconds": 1.6789999999999985,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:10",
+        "mediaId": "fg-audio:default:7eabdfcf-0ee3-497f-bcc5-8a0ba2f1b2ba",
+        "start": 21.36666715145111,
+        "sourceWindowSeconds": 1.3103750000000005,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:9",
+        "mediaId": "fg-audio:KR:03aeee03-c4f8-4fea-9a34-b5e384a77f02",
+        "start": 21.36666715145111,
+        "sourceWindowSeconds": 1.6789999999999985,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:JP:3",
+        "mediaId": "fg-audio:JP:3877fa8d-5b14-43a7-a079-2c999441c5e2",
+        "start": 27.033333897590637,
+        "sourceWindowSeconds": 1.3949999999999996,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:11",
+        "mediaId": "fg-audio:KR:3495cc25-d6e7-4eb7-bd72-b2720dfefe33",
+        "start": 27.033333897590637,
+        "sourceWindowSeconds": 1.0790000000000006,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:12",
+        "mediaId": "fg-audio:default:45c7e027-a270-40f5-be6d-62684ac07a4e",
+        "start": 27.033333897590637,
+        "sourceWindowSeconds": 0.8814166666666665,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      }
+    ]
+  },
+  "coverage": {
+    "excluded": [
+      "interactive progression",
+      "Unity effects",
+      "audio pending preparation"
+    ],
+    "unresolved": []
+  }
+}

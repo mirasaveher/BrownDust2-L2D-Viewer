@@ -1,0 +1,430 @@
+{
+  "schemaVersion": 1,
+  "revision": "0d673d3991a29054",
+  "id": "FG12_complete:cutscene:prototype",
+  "variant": "cutscene-prototype",
+  "layout": {
+    "rootMode": "stretch-to-host",
+    "referenceSize": {
+      "x": 720,
+      "y": 1600
+    },
+    "landscapeReferenceSize": {
+      "x": 1600,
+      "y": 720
+    },
+    "referencePixelsPerUnit": 100,
+    "scaleMode": "scale-with-screen-size",
+    "screenMatch": {
+      "mode": "expand"
+    },
+    "presentation": {
+      "mode": "height",
+      "referenceSize": {
+        "x": 720,
+        "y": 1600
+      },
+      "landscapeReferenceSize": {
+        "x": 1920,
+        "y": 1080
+      }
+    }
+  },
+  "media": {
+    "spine-0": {
+      "kind": "spine",
+      "version": "4.2.43",
+      "skeleton": {
+        "url": "003604/Olivier_Retired_Legend/dating/versions/assets/spine/spine-0/skeleton.skel",
+        "sha256": "9c842d7eef57339814f8ecc0ce59ad6fcac38428bf40595c6f2dfe3ef6f4c054",
+        "bytes": 4001071
+      },
+      "atlas": {
+        "url": "003604/Olivier_Retired_Legend/dating/versions/assets/spine/spine-0/atlas.txt",
+        "sha256": "4eccbfadb1a8a8beebe2e03b6dd2b4368556739925c953d4c6fe116c45ea369c",
+        "bytes": 36163
+      },
+      "pages": {
+        "illust_dating16.png": {
+          "url": "003604/Olivier_Retired_Legend/dating/versions/assets/spine/spine-0/illust_dating16.png",
+          "sha256": "6ca593ada70fc9ac2f0fabc09b33ea04841c2622113b9e2fca24d37692954586",
+          "bytes": 3204862
+        },
+        "illust_dating16_2.png": {
+          "url": "003604/Olivier_Retired_Legend/dating/versions/assets/spine/spine-0/illust_dating16_2.png",
+          "sha256": "be8295735cf691a043e27a166ae2ad47da73120cb6de0728482370abaa5a0422",
+          "bytes": 1225795
+        },
+        "illust_dating16_3.png": {
+          "url": "003604/Olivier_Retired_Legend/dating/versions/assets/spine/spine-0/illust_dating16_3.png",
+          "sha256": "0bbca528e3fef24020389de0b111a516c116a6ffd61adcbf013472688698e98f",
+          "bytes": 2677453
+        },
+        "illust_dating16_4.png": {
+          "url": "003604/Olivier_Retired_Legend/dating/versions/assets/spine/spine-0/illust_dating16_4.png",
+          "sha256": "8a60e70127d588e920c0b53035b5a111913e96696eeaa34a93168dfa5f122445",
+          "bytes": 2624576
+        },
+        "illust_dating16_5.png": {
+          "url": "003604/Olivier_Retired_Legend/dating/versions/assets/spine/spine-0/illust_dating16_5.png",
+          "sha256": "e2810eacc8a97a24d8cf8e9b7d1710da5eb3f9bd15055ffc20282b3cbce66a41",
+          "bytes": 3254627
+        },
+        "illust_dating16_6.png": {
+          "url": "003604/Olivier_Retired_Legend/dating/versions/assets/spine/spine-0/illust_dating16_6.png",
+          "sha256": "c846038b603539a6e74589a14b7e6c07248e50de4f94350f0f89eac7ec53ee6e",
+          "bytes": 3862536
+        },
+        "illust_dating16_7.png": {
+          "url": "003604/Olivier_Retired_Legend/dating/versions/assets/spine/spine-0/illust_dating16_7.png",
+          "sha256": "e470608b06df258bbe43df59f5142c14dac19ceb2aee5be814cd473fe0c64caf",
+          "bytes": 1069073
+        }
+      },
+      "parseScale": 0.009999999776482582,
+      "defaultMixSeconds": 0,
+      "mixes": []
+    },
+    "fg-audio:JP:50f0f1b3-cd66-4e7b-a212-79f81cb33e89": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "ready",
+          "file": {
+            "url": "003604/Olivier_Retired_Legend/dating/versions/assets/audio/shared/f8f3e7c279c40edeeb37b1edb6ed7e25147c71fa53e704bb98c337971e852133.wav",
+            "sha256": "f8f3e7c279c40edeeb37b1edb6ed7e25147c71fa53e704bb98c337971e852133",
+            "bytes": 576044
+          },
+          "durationSeconds": 3
+        },
+        "JP_R18": {
+          "state": "ready",
+          "file": {
+            "url": "003604/Olivier_Retired_Legend/dating/versions/assets/audio/shared/f8f3e7c279c40edeeb37b1edb6ed7e25147c71fa53e704bb98c337971e852133.wav",
+            "sha256": "f8f3e7c279c40edeeb37b1edb6ed7e25147c71fa53e704bb98c337971e852133",
+            "bytes": 576044
+          },
+          "durationSeconds": 3
+        },
+        "KR": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        }
+      }
+    },
+    "fg-audio:KR:18c6d73c-7fbb-4396-a4df-d50687c1f387": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "JP_R18": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "KR": {
+          "state": "ready",
+          "file": {
+            "url": "003604/Olivier_Retired_Legend/dating/versions/assets/audio/shared/e5ed1fb4848f0bf383e8e7ac1bd36f634109ba9785a6868feac9a66fb7d8803d.wav",
+            "sha256": "e5ed1fb4848f0bf383e8e7ac1bd36f634109ba9785a6868feac9a66fb7d8803d",
+            "bytes": 576044
+          },
+          "durationSeconds": 3
+        }
+      }
+    },
+    "fg-audio:default:08b4a6d7-737e-4dfe-aacb-73fa6ae11bba": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "003604/Olivier_Retired_Legend/dating/versions/assets/audio/shared/04685c0c825a52c4a2e310f0a47ad476846dcdd3fb4a8c1116057df1a65b50e0.wav",
+            "sha256": "04685c0c825a52c4a2e310f0a47ad476846dcdd3fb4a8c1116057df1a65b50e0",
+            "bytes": 594092
+          },
+          "durationSeconds": 3.094
+        }
+      }
+    }
+  },
+  "nodes": [
+    {
+      "id": "node-0",
+      "parentId": null,
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0
+      },
+      "components": []
+    },
+    {
+      "id": "node-1",
+      "parentId": "node-0",
+      "order": 1,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 50
+        },
+        "sizeDelta": {
+          "x": 3000,
+          "y": 3000
+        },
+        "scale": {
+          "x": 0.4099999964237213,
+          "y": 0.4099999964237213
+        },
+        "rotationDegrees": 0
+      },
+      "components": []
+    },
+    {
+      "id": "node-2",
+      "parentId": "node-1",
+      "order": 2,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0
+      },
+      "components": [
+        {
+          "id": "spine-0",
+          "kind": "spine",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "mediaId": "spine-0",
+          "skin": "skin_0",
+          "flipX": false,
+          "flipY": false,
+          "renderScale": 1,
+          "initialAnimation": null,
+          "initialLoop": false
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "durationSeconds": 9.000000238418579,
+    "spineTracks": [
+      {
+        "targetComponentId": "spine-0",
+        "trackIndex": 0,
+        "clips": [
+          {
+            "id": "clip-0-spine-0-0",
+            "animation": "idle1",
+            "start": 0,
+            "duration": 2,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "skin_0",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-1",
+            "animation": "motion1_15",
+            "start": 2,
+            "duration": 3.000000238418579,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "skin_0",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-2",
+            "animation": "idle2",
+            "start": 5.000000238418579,
+            "duration": 4,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "skin_0",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          }
+        ]
+      }
+    ],
+    "activationTracks": [],
+    "propertyTracks": [
+      {
+        "kind": "boolean",
+        "target": {
+          "kind": "node",
+          "id": "node-2",
+          "property": "active"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": true
+          }
+        ]
+      }
+    ],
+    "audioCues": [
+      {
+        "id": "fg-cue:JP:0",
+        "mediaId": "fg-audio:JP:50f0f1b3-cd66-4e7b-a212-79f81cb33e89",
+        "start": 2,
+        "sourceWindowSeconds": 3,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:1",
+        "mediaId": "fg-audio:KR:18c6d73c-7fbb-4396-a4df-d50687c1f387",
+        "start": 2,
+        "sourceWindowSeconds": 3,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:2",
+        "mediaId": "fg-audio:default:08b4a6d7-737e-4dfe-aacb-73fa6ae11bba",
+        "start": 2,
+        "sourceWindowSeconds": 3.0939999999999994,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      }
+    ]
+  },
+  "coverage": {
+    "excluded": [
+      "interactive progression",
+      "Unity effects",
+      "audio pending preparation"
+    ],
+    "unresolved": []
+  }
+}

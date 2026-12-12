@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 1,
+  "revision": "623e3a7d5b3d2262",
+  "id": "FG10_complete:cutscene:prototype",
+  "variant": "cutscene-prototype",
+  "layout": {
+    "rootMode": "stretch-to-host",
+    "referenceSize": {
+      "x": 720,
+      "y": 1600
+    },
+    "landscapeReferenceSize": {
+      "x": 1600,
+      "y": 720
+    },
+    "referencePixelsPerUnit": 100,
+    "scaleMode": "scale-with-screen-size",
+    "screenMatch": {
+      "mode": "expand"
+    },
+    "presentation": {
+      "mode": "height",
+      "referenceSize": {
+        "x": 720,
+        "y": 1600
+      },
+      "landscapeReferenceSize": {
+        "x": 1920,
+        "y": 1080
+      }
+    }
+  },
+  "media": {
+    "spine-0": {
+      "kind": "spine",
+      "version": "4.2.43",
+      "skeleton": {
+        "url": "004102/Tyr_Innocent_Bunny/dating/versions/assets/spine/spine-0/skeleton.skel",
+        "sha256": "d1f701e204f03244a9bdc41a68f4c1ad2baeeba8d06926c930b9da55cf234453",
+        "bytes": 3490751
+      },
+      "atlas": {
+        "url": "004102/Tyr_Innocent_Bunny/dating/versions/assets/spine/spine-0/atlas.txt",
+        "sha256": "4bdada222922b617f26d3a791fb8fa392b8adda5d1e1032b83826936daaf6b29",
+        "bytes": 31024
+      },
+      "pages": {
+        "illust_dating13.png": {
+          "url": "004102/Tyr_Innocent_Bunny/dating/versions/assets/spine/spine-0/illust_dating13.png",
+          "sha256": "1e269c28acf6718a657822894226f3c6cb2019241212c07e5f579af3af85351c",
+          "bytes": 2551879
+        },
+        "illust_dating13_2.png": {
+          "url": "004102/Tyr_Innocent_Bunny/dating/versions/assets/spine/spine-0/illust_dating13_2.png",
+          "sha256": "2b80f782083b8f9572a4ed0de6221c130b8a851e79d1229785c3492cf5d9f616",
+          "bytes": 3077543
+        },
+        "illust_dating13_3.png": {
+          "url": "004102/Tyr_Innocent_Bunny/dating/versions/assets/spine/spine-0/illust_dating13_3.png",
+          "sha256": "25c04bede93d200114c519e2f3a9055354559e8bf945eae441bdb9620f7b2506",
+          "bytes": 2991049
+        },
+        "illust_dating13_4.png": {
+          "url": "004102/Tyr_Innocent_Bunny/dating/versions/assets/spine/spine-0/illust_dating13_4.png",
+          "sha256": "1a6c0d9a97c0cf7687446597b8ea3aef87ea8bc18d3725a4519793d766e10b4d",
+          "bytes": 2713756
+        },
+        "illust_dating13_5.png": {
+          "url": "004102/Tyr_Innocent_Bunny/dating/versions/assets/spine/spine-0/illust_dating13_5.png",
+          "sha256": "26c5fa3ae83ef5a6e6de67e6495b35fedf1b61c7fc942a7aec80e009442db758",
+          "bytes": 2785153
+        }
+      },
+      "parseScale": 0.009999999776482582,
+      "defaultMixSeconds": 0,
+      "mixes": []
+    },
+    "fg-audio:KR:37c8adfe-aaf4-48c9-9016-f1e9218c2603": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "JP_R18": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "KR": {
+          "state": "ready",
+          "file": {
+            "url": "004102/Tyr_Innocent_Bunny/dating/versions/assets/audio/shared/b291e4725a27d14ae4ce7db59a339a0cbf561b0fbd47f71291fdd9b631531016.wav",
+            "sha256": "b291e4725a27d14ae4ce7db59a339a0cbf561b0fbd47f71291fdd9b631531016",
+            "bytes": 768044
+          },
+          "durationSeconds": 4
+        }
+      }
+    },
+    "fg-audio:default:0c69e2a5-89d0-4bbf-8743-c54ac904a120": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "004102/Tyr_Innocent_Bunny/dating/versions/assets/audio/shared/0eca4343b944b33b7e7403fd9ef04128a8fa240fed859eb2570a0eab1a89233e.wav",
+            "sha256": "0eca4343b944b33b7e7403fd9ef04128a8fa240fed859eb2570a0eab1a89233e",
+            "bytes": 617708
+          },
+          "durationSeconds": 3.217
+        }
+      }
+    },
+    "fg-audio:KR:8d560256-aebc-4a6d-ac8f-e5aae9057796": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "JP_R18": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "KR": {
+          "state": "ready",
+          "file": {
+            "url": "004102/Tyr_Innocent_Bunny/dating/versions/assets/audio/shared/be4a8c4185a3540fe7be9291c1201e3142b937423327bd9bfc327ec48be6257a.wav",
+            "sha256": "be4a8c4185a3540fe7be9291c1201e3142b937423327bd9bfc327ec48be6257a",
+            "bytes": 960044
+          },
+          "durationSeconds": 5
+        }
+      }
+    },
+    "fg-audio:default:d57a56ba-a634-41f2-9dec-a28a4b60e0f4": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "004102/Tyr_Innocent_Bunny/dating/versions/assets/audio/shared/0c2a70a41a9ab82d6666a451549d4ecf233a4f54b14c9fa1c9cba0e275fe1739.wav",
+            "sha256": "0c2a70a41a9ab82d6666a451549d4ecf233a4f54b14c9fa1c9cba0e275fe1739",
+            "bytes": 809132
+          },
+          "durationSeconds": 4.214
+        }
+      }
+    }
+  },
+  "nodes": [
+    {
+      "id": "node-0",
+      "parentId": null,
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0
+      },
+      "components": []
+    },
+    {
+      "id": "node-1",
+      "parentId": "node-0",
+      "order": 1,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 4000,
+          "y": 3000
+        },
+        "scale": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "rotationDegrees": 0
+      },
+      "components": []
+    },
+    {
+      "id": "node-2",
+      "parentId": "node-1",
+      "order": 2,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0
+      },
+      "components": [
+        {
+          "id": "spine-0",
+          "kind": "spine",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "mediaId": "spine-0",
+          "skin": "default",
+          "flipX": false,
+          "flipY": false,
+          "renderScale": 1,
+          "initialAnimation": null,
+          "initialLoop": false
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "durationSeconds": 25.366668701171875,
+    "spineTracks": [
+      {
+        "targetComponentId": "spine-0",
+        "trackIndex": 0,
+        "clips": [
+          {
+            "id": "clip-0-spine-0-0",
+            "animation": "idle1",
+            "start": 0,
+            "duration": 6.000000476837158,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-1",
+            "animation": "motion1_10",
+            "start": 6.000000476837158,
+            "duration": 3.3333334922790527,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-2",
+            "animation": "idle2",
+            "start": 9.333333969116211,
+            "duration": 6.000000476837158,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-3",
+            "animation": "motion2_9",
+            "start": 15.33333444595337,
+            "duration": 4.033333778381348,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-4",
+            "animation": "idle3",
+            "start": 19.366668224334717,
+            "duration": 6.000000476837158,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          }
+        ]
+      }
+    ],
+    "activationTracks": [],
+    "propertyTracks": [
+      {
+        "kind": "boolean",
+        "target": {
+          "kind": "node",
+          "id": "node-2",
+          "property": "active"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": true
+          }
+        ]
+      }
+    ],
+    "audioCues": [
+      {
+        "id": "fg-cue:KR:0",
+        "mediaId": "fg-audio:KR:37c8adfe-aaf4-48c9-9016-f1e9218c2603",
+        "start": 6.000000476837158,
+        "sourceWindowSeconds": 4,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:1",
+        "mediaId": "fg-audio:default:0c69e2a5-89d0-4bbf-8743-c54ac904a120",
+        "start": 6.000000476837158,
+        "sourceWindowSeconds": 3.2170000000000005,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:2",
+        "mediaId": "fg-audio:KR:8d560256-aebc-4a6d-ac8f-e5aae9057796",
+        "start": 15.33333444595337,
+        "sourceWindowSeconds": 5,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:3",
+        "mediaId": "fg-audio:default:d57a56ba-a634-41f2-9dec-a28a4b60e0f4",
+        "start": 15.33333444595337,
+        "sourceWindowSeconds": 4.213999999999999,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      }
+    ]
+  },
+  "coverage": {
+    "excluded": [
+      "interactive progression",
+      "Unity effects",
+      "audio pending preparation"
+    ],
+    "unresolved": []
+  }
+}

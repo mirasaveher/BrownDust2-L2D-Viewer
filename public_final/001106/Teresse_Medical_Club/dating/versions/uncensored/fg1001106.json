@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "revision": "a7873ad886540749",
+  "id": "FG4_complete:cutscene:prototype",
+  "variant": "cutscene-prototype",
+  "layout": {
+    "rootMode": "stretch-to-host",
+    "referenceSize": {
+      "x": 720,
+      "y": 1600
+    },
+    "landscapeReferenceSize": {
+      "x": 1600,
+      "y": 720
+    },
+    "referencePixelsPerUnit": 100,
+    "scaleMode": "scale-with-screen-size",
+    "screenMatch": {
+      "mode": "expand"
+    },
+    "presentation": {
+      "mode": "height",
+      "referenceSize": {
+        "x": 720,
+        "y": 1600
+      },
+      "landscapeReferenceSize": {
+        "x": 1920,
+        "y": 1080
+      }
+    }
+  },
+  "media": {
+    "spine-0": {
+      "kind": "spine",
+      "version": "4.2.43",
+      "skeleton": {
+        "url": "001106/Teresse_Medical_Club/dating/versions/assets/spine/spine-0/skeleton.skel",
+        "sha256": "996e981ad832cec33e7b67310657476ad379ef63bfb316ce3bbb52bea802e146",
+        "bytes": 3063665
+      },
+      "atlas": {
+        "url": "001106/Teresse_Medical_Club/dating/versions/assets/spine/spine-0/atlas.txt",
+        "sha256": "692ef9e58d8993fa26ab29dc022704d483f1a0c360d6e00adea9e6b7352aa2f9",
+        "bytes": 18207
+      },
+      "pages": {
+        "illust_dating4.png": {
+          "url": "001106/Teresse_Medical_Club/dating/versions/assets/spine/spine-0/illust_dating4.png",
+          "sha256": "03c098d3e730d1491918938bec6dd93a8e8d3e81b1568b76f4e6cff6108d76db",
+          "bytes": 2870558
+        },
+        "illust_dating4_2.png": {
+          "url": "001106/Teresse_Medical_Club/dating/versions/assets/spine/spine-0/illust_dating4_2.png",
+          "sha256": "b3dafd137c30215edcd1c4219a37cb2928405fb7e7771909b9e01a25b96333ef",
+          "bytes": 2953236
+        },
+        "illust_dating4_3.png": {
+          "url": "001106/Teresse_Medical_Club/dating/versions/assets/spine/spine-0/illust_dating4_3.png",
+          "sha256": "dff296272e91b233195eabbacbaa5ec7970ae2f7a1161e8405f6955b3e5524b5",
+          "bytes": 3264531
+        },
+        "illust_dating4_4.png": {
+          "url": "001106/Teresse_Medical_Club/dating/versions/assets/spine/spine-0/illust_dating4_4.png",
+          "sha256": "0430889408bf6caebbff90107692376d060bdb6cd99cacc954428deedba50b55",
+          "bytes": 3209539
+        }
+      },
+      "parseScale": 0.009999999776482582,
+      "defaultMixSeconds": 0,
+      "mixes": []
+    },
+    "fg-audio:KR:0c9b9e19-e6bb-4e8c-b498-b10575bae414": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "JP_R18": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "KR": {
+          "state": "ready",
+          "file": {
+            "url": "001106/Teresse_Medical_Club/dating/versions/assets/audio/shared/47ccd22db2688de81ad89f8a522968f810794fda26bbe0e0d80ec9a491924620.wav",
+            "sha256": "47ccd22db2688de81ad89f8a522968f810794fda26bbe0e0d80ec9a491924620",
+            "bytes": 576044
+          },
+          "durationSeconds": 3
+        }
+      }
+    },
+    "fg-audio:default:133ec7cb-65a4-4263-bafb-17ea7f0cde05": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "001106/Teresse_Medical_Club/dating/versions/assets/audio/shared/c874ca83eb6f718e7cf9fec5a37522d8c9c7c0883bac36bfa396cd4b5107c3c3.wav",
+            "sha256": "c874ca83eb6f718e7cf9fec5a37522d8c9c7c0883bac36bfa396cd4b5107c3c3",
+            "bytes": 742208
+          },
+          "durationSeconds": 3.8654375
+        }
+      }
+    }
+  },
+  "nodes": [
+    {
+      "id": "node-0",
+      "parentId": null,
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0
+      },
+      "components": []
+    },
+    {
+      "id": "node-1",
+      "parentId": "node-0",
+      "order": 1,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 3050,
+          "y": 3100
+        },
+        "scale": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "rotationDegrees": 0
+      },
+      "components": []
+    },
+    {
+      "id": "node-2",
+      "parentId": "node-1",
+      "order": 2,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 3076.000244140625,
+          "y": 3107
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0
+      },
+      "components": [
+        {
+          "id": "spine-0",
+          "kind": "spine",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "mediaId": "spine-0",
+          "skin": "default",
+          "flipX": false,
+          "flipY": false,
+          "renderScale": 1,
+          "initialAnimation": null,
+          "initialLoop": false
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "durationSeconds": 7.46666693687439,
+    "spineTracks": [
+      {
+        "targetComponentId": "spine-0",
+        "trackIndex": 0,
+        "clips": [
+          {
+            "id": "clip-0-spine-0-0",
+            "animation": "idle1",
+            "start": 0,
+            "duration": 2,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-1",
+            "animation": "motion1_28",
+            "start": 2,
+            "duration": 3.4666669368743896,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-2",
+            "animation": "idle2",
+            "start": 5.46666693687439,
+            "duration": 2,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          }
+        ]
+      }
+    ],
+    "activationTracks": [],
+    "propertyTracks": [
+      {
+        "kind": "boolean",
+        "target": {
+          "kind": "node",
+          "id": "node-2",
+          "property": "active"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": true
+          }
+        ]
+      }
+    ],
+    "audioCues": [
+      {
+        "id": "fg-cue:KR:0",
+        "mediaId": "fg-audio:KR:0c9b9e19-e6bb-4e8c-b498-b10575bae414",
+        "start": 2,
+        "sourceWindowSeconds": 3,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:1",
+        "mediaId": "fg-audio:default:133ec7cb-65a4-4263-bafb-17ea7f0cde05",
+        "start": 2,
+        "sourceWindowSeconds": 3.8654375000000005,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      }
+    ]
+  },
+  "coverage": {
+    "excluded": [
+      "interactive progression",
+      "Unity effects",
+      "audio pending preparation"
+    ],
+    "unresolved": []
+  }
+}

@@ -1,11 +1,14 @@
 <script setup>
 import { inject, onBeforeUnmount, onMounted, ref, watch } from 'vue'
-import { SpinePlayer, Vector2, OrthoCamera } from '@esotericsoftware/spine-player'
+import { SpinePlayer } from '@esotericsoftware/spine-player'
+import { Vector2 } from '@esotericsoftware/spine-core'
+import { OrthoCamera } from '@esotericsoftware/spine-webgl'
 import '@esotericsoftware/spine-player/dist/spine-player.css'
 import '@esotericsoftware/spine-player-4-2/dist/spine-player.css'
 import { Output, WebMOutputFormat, BufferTarget, CanvasSource, Quality, canEncodeVideo } from 'mediabunny'
 import JSZip from 'jszip'
 import { GIFEncoder, quantize } from 'gifenc'
+import { resolvePublicFinalUrl } from '../src/utils/public-final-url.js'
 
 const locale = inject('appLocale', ref('en'))
 const uiRu = {
@@ -66,9 +69,16 @@ const props = defineProps({
   speed: { type: Number, default: 1 },
   useCurrentCamera: { type: Boolean, default: false },
   audioBase: { type: String, default: '' },
+  volume: { type: Number, default: 1 },
   runtimeVersion: { type: String, default: '4.1' },
+  layerPickMode: { type: Boolean, default: false },
+  showLoading: { type: Boolean, default: true },
 })
-const emit = defineEmits(['animations', 'skins', 'layers', 'error', 'ready', 'progress', 'duration', 'zoom'])
+const emit = defineEmits(['animations', 'skins', 'layers', 'pick-layer', 'layer-hover', 'loading', 'loading-progress', 'error', 'ready', 'progress', 'duration', 'zoom'])
+
+function resolveLocalAssetUrl(value) {
+  return resolvePublicFinalUrl(value)
+}
 
 let player = null
 let spineRuntime = { SpinePlayer, Vector2, OrthoCamera, Physics: null }
@@ -86,7 +96,11 @@ function updateSkeletonWorldTransform(skeleton, physicsMode = 'none') {
 }
 let objectUrls = []
 const hostEl = ref(null)
+const layerHover = ref(null)
+let layerPickPointer = null
+let layerHoverPointer = null
 let host = null
+let assetStatusObserver = null
 let loaded = false
 let exportingAnimation = false
 let loadToken = 0
@@ -114,10 +128,12 @@ let pinchState = null
 const hiddenLayers = new Set()
 let voiceBank = null
 let currentVoice = null
+let voicePlaybackToken = 0
 let clickTracker = null
 const CLICK_MOVE_LIMIT = 8
 
 function haltVoice() {
+  ++voicePlaybackToken
   if (!currentVoice) return
   const audio = currentVoice
   currentVoice = null
@@ -137,7 +153,11 @@ function destroyVoiceBank() {
 }
 
 function ensureVoiceBank() {
-  const base = props.audioBase
+  if (!props.audioBase.trim()) {
+    destroyVoiceBank()
+    return
+  }
+  const base = resolveLocalAssetUrl(props.audioBase)
   if (!base) {
     destroyVoiceBank()
     return
@@ -148,6 +168,7 @@ function ensureVoiceBank() {
   const list = []
   for (let i = 1; i <= 3; i++) {
     const a = new Audio()
+    a.volume = Math.max(0, Math.min(1, props.volume))
     a.preload = 'auto'
     a.src = `${base}_${i}.webm`
     a.addEventListener('ended', () => {
@@ -159,20 +180,30 @@ function ensureVoiceBank() {
   voiceBank = { key: base, list, index: 0 }
 }
 
-function playVoiceLine() {
-  if (!props.audioBase) return
+async function playVoiceLine() {
+  if (!props.audioBase || !props.playing) return
   ensureVoiceBank()
-  if (!voiceBank?.list.length) return
+  if (!voiceBank?.list.length || !props.playing) return
 
   haltVoice()
+  const token = voicePlaybackToken
   const audio = voiceBank.list[voiceBank.index]
   voiceBank.index = (voiceBank.index + 1) % voiceBank.list.length
   currentVoice = audio
 
-  try { audio.currentTime = 0 } catch {}
-  audio.play().catch(() => {
+  try {
+    audio.currentTime = 0
+    await audio.play()
+    // A pause, animation change, or unmount may happen while the browser is
+    // resolving play(). Never allow that stale request to start audio later.
+    if (token !== voicePlaybackToken || !props.playing || currentVoice !== audio) {
+      audio.pause()
+      try { audio.currentTime = 0 } catch {}
+      if (currentVoice === audio) currentVoice = null
+    }
+  } catch {
     if (currentVoice === audio) currentVoice = null
-  })
+  }
 }
 
 function getVoiceMotionAnimations() {
@@ -264,6 +295,7 @@ function onCharacterPointerDown(e) {
 
 function release() {
   dropClickTracker()
+  hiddenLayers.clear()
   destroyVoiceBank()
   loaded = false
   exportingAnimation = false
@@ -302,20 +334,213 @@ function release() {
   if (host) host.innerHTML = ''
 }
 
+
 function getAnimationNames(instance) {
   return instance.skeleton?.data?.animations?.map((item) => item.name)
     || instance.animationState?.data?.skeletonData?.animations?.map((item) => item.name)
     || []
 }
 
+function pointInLayerTriangle(px, py, ax, ay, bx, by, cx, cy) {
+  const v0x = cx - ax, v0y = cy - ay
+  const v1x = bx - ax, v1y = by - ay
+  const v2x = px - ax, v2y = py - ay
+  const dot00 = v0x * v0x + v0y * v0y
+  const dot01 = v0x * v1x + v0y * v1y
+  const dot02 = v0x * v2x + v0y * v2y
+  const dot11 = v1x * v1x + v1y * v1y
+  const dot12 = v1x * v2x + v1y * v2y
+  const denominator = dot00 * dot11 - dot01 * dot01
+  if (Math.abs(denominator) < 1e-8) return false
+  const inverse = 1 / denominator
+  const u = (dot11 * dot02 - dot01 * dot12) * inverse
+  const v = (dot00 * dot12 - dot01 * dot02) * inverse
+  return u >= -1e-5 && v >= -1e-5 && u + v <= 1.00001
+}
+
+
+const layerAlphaCache = new WeakMap()
+function getLayerAlphaMask(attachment) {
+  const image = attachment?.region?.texture?.getImage?.()
+  if (!image) return null
+  const cached = layerAlphaCache.get(image)
+  if (cached) return cached
+  try {
+    const width = image.naturalWidth || image.videoWidth || image.width
+    const height = image.naturalHeight || image.videoHeight || image.height
+    if (!width || !height) return null
+    const canvas = document.createElement('canvas')
+    canvas.width = width
+    canvas.height = height
+    const context = canvas.getContext('2d', { willReadFrequently: true })
+    if (!context) return null
+    context.drawImage(image, 0, 0, width, height)
+    const mask = { width, height, data: context.getImageData(0, 0, width, height).data }
+    layerAlphaCache.set(image, mask)
+    return mask
+  } catch { return null }
+}
+function getTriangleWeights(px, py, ax, ay, bx, by, cx, cy) {
+  const denominator = (by - cy) * (ax - cx) + (cx - bx) * (ay - cy)
+  if (Math.abs(denominator) < 1e-8) return null
+  const a = ((by - cy) * (px - cx) + (cx - bx) * (py - cy)) / denominator
+  const b = ((cy - ay) * (px - cx) + (ax - cx) * (py - cy)) / denominator
+  const c = 1 - a - b
+  return a >= -1e-5 && b >= -1e-5 && c >= -1e-5 ? [a, b, c] : null
+}
+function isLayerTexturePixelVisible(geometry, indices, weights) {
+  const mask = geometry.alphaMask
+  const uvs = geometry.uvs
+  if (!mask || !uvs || indices.some(index => index * 2 + 1 >= uvs.length)) return true
+  const u = indices.reduce((sum, index, i) => sum + uvs[index * 2] * weights[i], 0)
+  const v = indices.reduce((sum, index, i) => sum + uvs[index * 2 + 1] * weights[i], 0)
+  const x = Math.max(0, Math.min(mask.width - 1, Math.floor(u * mask.width)))
+  const y = Math.max(0, Math.min(mask.height - 1, Math.floor(v * mask.height)))
+  return mask.data[(y * mask.width + x) * 4 + 3] > 12
+}
+
+function getLayerGeometry(slot) {
+  const attachment = slot.getAttachment?.()
+  if (!attachment?.region || typeof attachment.computeWorldVertices !== 'function' || attachment.color?.a <= 0) return null
+  const isMesh = Number.isFinite(attachment.worldVerticesLength) && attachment.worldVerticesLength > 0
+  const vertices = new Float32Array(isMesh ? attachment.worldVerticesLength : 8)
+  try {
+    if (isMesh) attachment.computeWorldVertices(slot, 0, attachment.worldVerticesLength, vertices, 0, 2)
+    else attachment.computeWorldVertices(slot, vertices, 0, 2)
+  } catch { return null }
+  return { vertices, triangles: isMesh && attachment.triangles?.length ? attachment.triangles : [0, 1, 2, 0, 2, 3], uvs: attachment.uvs, alphaMask: getLayerAlphaMask(attachment) }
+}
+
+function layerGeometryContains(geometry, x, y) {
+  const { vertices, triangles } = geometry
+  for (let i = 0; i + 2 < triangles.length; i += 3) {
+    const indices = [triangles[i], triangles[i + 1], triangles[i + 2]]
+    const [a, b, c] = indices.map(index => index * 2)
+    if (c + 1 >= vertices.length) continue
+    const weights = getTriangleWeights(x, y, vertices[a], vertices[a + 1], vertices[b], vertices[b + 1], vertices[c], vertices[c + 1])
+    if (weights && isLayerTexturePixelVisible(geometry, indices, weights)) return true
+  }
+  return false
+}
+
+function getLayerSlotAtPoint(clientX, clientY) {
+  const skeleton = player?.skeleton
+  const renderCamera = player?.sceneRenderer?.camera
+  const rect = hostEl.value?.querySelector('canvas')?.getBoundingClientRect() || hostEl.value?.getBoundingClientRect()
+  if (!skeleton || !renderCamera || !rect?.width || !rect?.height) return null
+  const nx = (clientX - rect.left) / rect.width
+  const ny = (clientY - rect.top) / rect.height
+  const x = (nx * 2 - 1) * (renderCamera.viewportWidth / 2) * renderCamera.zoom + renderCamera.position.x
+  const y = (1 - ny * 2) * (renderCamera.viewportHeight / 2) * renderCamera.zoom + renderCamera.position.y
+  const slots = skeleton.drawOrder || skeleton.slots || []
+  for (let i = slots.length - 1; i >= 0; i--) {
+    const slot = slots[i]
+    const name = slot.data?.name
+    if (!name || !slot.bone?.active || hiddenLayers.has(name)) continue
+    if (slot.color?.a <= 0 || skeleton.color?.a <= 0) continue
+    const geometry = getLayerGeometry(slot)
+    if (!geometry) continue
+    if (layerGeometryContains(geometry, x, y)) return { slot, name, geometry }
+  }
+  return null
+}
+
+function updateLayerHover(event) {
+  if (!props.layerPickMode || event?.pointerType === 'touch') return
+  if (event) layerHoverPointer = { clientX: event.clientX, clientY: event.clientY }
+  const pointer = event || layerHoverPointer
+  if (!pointer) return
+  const hit = getLayerSlotAtPoint(pointer.clientX, pointer.clientY)
+  if (!hit) { layerHover.value = null; if (hostEl.value) hostEl.value.style.cursor = 'default'; emit('layer-hover', null); return }
+  if (hostEl.value) hostEl.value.style.cursor = 'default'
+  const canvasRect = hostEl.value?.querySelector('canvas')?.getBoundingClientRect() || hostEl.value?.getBoundingClientRect()
+  const overlayRect = hostEl.value?.closest('.spine-preview')?.getBoundingClientRect() || canvasRect
+  const cam = player?.sceneRenderer?.camera
+  if (!canvasRect || !overlayRect || !cam) return
+  const polygons = []
+  const { vertices, triangles } = hit.geometry
+  const toScreen = (x, y) => ({
+    x: canvasRect.left - overlayRect.left + (x - cam.position.x) / (cam.viewportWidth * cam.zoom) * canvasRect.width + canvasRect.width / 2,
+    y: canvasRect.top - overlayRect.top + canvasRect.height / 2 - (y - cam.position.y) / (cam.viewportHeight * cam.zoom) * canvasRect.height,
+  })
+  for (let i = 0; i + 2 < triangles.length; i += 3) {
+    const indices = [triangles[i], triangles[i + 1], triangles[i + 2]]
+    if (indices.some(index => index * 2 + 1 >= vertices.length)) continue
+    const points = indices.map(index => toScreen(vertices[index * 2], vertices[index * 2 + 1]))
+    polygons.push(points.map(point => `${point.x.toFixed(1)},${point.y.toFixed(1)}`).join(' '))
+  }
+  layerHover.value = { name: hit.name, x: pointer.clientX - overlayRect.left, y: pointer.clientY - overlayRect.top, width: overlayRect.width, height: overlayRect.height, polygons }
+  emit('layer-hover', hit.name)
+}
+
+function clearLayerHover() {
+  layerHoverPointer = null
+  layerHover.value = null
+  if (hostEl.value) hostEl.value.style.cursor = props.layerPickMode ? 'default' : ''
+  emit('layer-hover', null)
+}
+
+function setLayerPickMode(enabled) {
+  if (hostEl.value) hostEl.value.style.cursor = enabled ? 'default' : ''
+  hostEl.value?.classList.toggle('layer-pick-active', Boolean(enabled))
+  if (!enabled) {
+    layerPickPointer = null
+    clearLayerHover()
+  }
+}
+
+function onLayerPickPointerDown(event) {
+  if (!props.layerPickMode || event.pointerType === 'touch' || event.button !== 0 || !event.isPrimary) return
+  event.preventDefault()
+  event.stopImmediatePropagation()
+  try { hostEl.value?.setPointerCapture?.(event.pointerId) } catch {}
+  layerPickPointer = { id: event.pointerId, x: event.clientX, y: event.clientY, moved: false }
+}
+
+function onLayerPickPointerMove(event) {
+  if (!props.layerPickMode || event.pointerType === 'touch') return
+  if (layerPickPointer?.id === event.pointerId &&
+      Math.hypot(event.clientX - layerPickPointer.x, event.clientY - layerPickPointer.y) > CLICK_MOVE_LIMIT) {
+    layerPickPointer.moved = true
+  }
+  updateLayerHover(event)
+}
+
+function onLayerPickPointerUp(event) {
+  if (!props.layerPickMode || event.pointerType === 'touch') return
+  const pointer = layerPickPointer
+  if (!pointer || pointer.id !== event.pointerId) return
+  event.preventDefault()
+  event.stopImmediatePropagation()
+  layerPickPointer = null
+  if (pointer.moved) return
+  const hit = getLayerSlotAtPoint(event.clientX, event.clientY)
+  if (hit?.name) {
+    emit('pick-layer', hit.name)
+    updateLayerHover(event)
+  }
+}
+
+function onLayerPickContextMenu(event) {
+  if (props.layerPickMode) event.preventDefault()
+}
+
 function applyHiddenLayers(instance) {
-  const slots = instance.skeleton?.slots || []
-  slots.forEach((slot) => {
-    if (!slot.data?.name) return
-    if (!hiddenLayers.has(slot.data.name)) return
+  for (const slot of instance.skeleton?.slots || []) {
+    if (!slot.data?.name || !hiddenLayers.has(slot.data.name)) continue
     if (slot.color) slot.color.a = 0
     if (slot.darkColor) slot.darkColor.a = 0
-  })
+  }
+}
+function restoreCurrentAnimationPose(instance) {
+  const skeleton = instance?.skeleton
+  if (!skeleton) return
+  // Rebuild the current pose at the existing track times. This restores setup
+  // alpha when no color timeline exists and preserves animated alpha when one
+  // does, without guessing from slot.data defaults.
+  skeleton.setToSetupPose()
+  instance.animationState?.apply?.(skeleton)
+  updateSkeletonWorldTransform(skeleton)
 }
 
 function applyAnimation(instance, name, loop = true) {
@@ -662,7 +887,8 @@ function initializeCamera(instance) {
         }
         return
       }
-      if (event.button !== 0 || !event.isPrimary) return
+      const panButton = props.layerPickMode ? 2 : 0
+      if (event.button !== panButton || !event.isPrimary) return
       event.preventDefault()
       if (wheelAnimationFrame) cancelAnimationFrame(wheelAnimationFrame)
       wheelAnimationFrame = 0
@@ -764,15 +990,12 @@ function initializeCamera(instance) {
     if (renderCamera && (camera.viewportWidth !== renderCamera.viewportWidth || camera.viewportHeight !== renderCamera.viewportHeight)) {
       camera.setViewport(renderCamera.viewportWidth, renderCamera.viewportHeight)
     }
-    const pointerX = Math.min(1, Math.max(0, (event.clientX - rect.left) / rect.width))
-    const pointerY = Math.min(1, Math.max(0, (event.clientY - rect.top) / rect.height))
-    const normalizedX = pointerX * 2 - 1
-    const normalizedY = 1 - pointerY * 2
+    // Keep the camera center fixed while zooming; pointer position must not move the zoom anchor.
     wheelAnchor = {
-      x: camera.position.x + normalizedX * (camera.viewportWidth / 2) * camera.zoom,
-      y: camera.position.y + normalizedY * (camera.viewportHeight / 2) * camera.zoom,
-      normalizedX,
-      normalizedY,
+      x: camera.position.x,
+      y: camera.position.y,
+      normalizedX: 0,
+      normalizedY: 0,
     }
     const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? rect.height : 1
     const delta = Math.max(-180, Math.min(180, event.deltaY * unit))
@@ -812,11 +1035,13 @@ function handleSuccess(instance, token) {
   emit('skins', skinNames, initialSkin)
   emit('layers', (instance.skeleton?.slots || []).map((slot) => slot.data?.name).filter(Boolean))
 
-  const initial = props.firstAnimation
-    ? names[0]
-    : props.datingTracks
-      ? names.find((name) => /^mix\d+$/i.test(name)) || names.find((name) => name.toLowerCase() === 'idle') || names[0]
-      : names.find((name) => name.toLowerCase() === 'idle') || names[0]
+  const initial = props.animation && names.includes(props.animation)
+    ? props.animation
+    : props.firstAnimation
+      ? names[0]
+      : props.datingTracks
+        ? names.find((name) => /^mix\d+$/i.test(name)) || names.find((name) => name.toLowerCase() === 'idle') || names[0]
+        : names.find((name) => name.toLowerCase() === 'idle') || names[0]
   if (initial) applyAnimation(instance, initial, props.loop)
   restoreActiveSkin(instance)
   if (instance.animationState && instance.skeleton) {
@@ -844,7 +1069,7 @@ function handleError(token, reason) {
 function createPlayer(config, token) {
   player = new spineRuntime.SpinePlayer(host, {
     showControls: false,
-    showLoading: true,
+    showLoading: props.showLoading,
     backgroundColor: '00000000',
     preserveDrawingBuffer: true,
     premultipliedAlpha: false,
@@ -868,7 +1093,14 @@ function createPlayer(config, token) {
       updateSkeletonWorldTransform(instance?.skeleton)
       if (camera && cameraViewReady) syncCameraToRenderer()
     },
+    loading: (instance) => {
+      const manager = instance?.assetManager
+      const total = manager?.getToLoad?.() || 0
+      const loadedCount = manager?.getLoaded?.() || 0
+      if (total > 0) emit('loading-progress', Math.min(0.99, loadedCount / total))
+    },
     success: (instance) => {
+      emit('loading-progress', 1)
       handleSuccess(instance, token)
 
     },
@@ -881,6 +1113,7 @@ function createPlayer(config, token) {
 
 async function load() {
   if (!host || (!props.files?.length && !props.assetBase)) return
+  emit('loading')
   const token = ++loadToken
   release()
 
@@ -905,7 +1138,7 @@ async function load() {
   }
 
   if (!props.files?.length && props.assetBase) {
-    const base = props.assetBase.replace(/\/$/, '')
+    const base = resolveLocalAssetUrl(props.assetBase).replace(/\/$/, '')
     try {
       createPlayer({
         binaryUrl: `${base}.skel`,
@@ -998,10 +1231,16 @@ watch(() => props.playing, (value) => {
 })
 
 watch(() => props.loop, (value) => {
+  haltVoice()
   if (!loaded || !player || !props.animation) return
   applyAnimation(player, props.animation, value)
   restoreActiveSkin(player)
   applyHiddenLayers(player)
+})
+
+watch(() => props.volume, value => {
+  const volume = Math.max(0, Math.min(1, Number(value)))
+  voiceBank?.list.forEach(audio => { audio.volume = volume })
 })
 
 watch(() => props.audioBase, () => {
@@ -1014,6 +1253,7 @@ watch(() => props.speed, (value) => {
 })
 
 function updateProgress() {
+  if (props.layerPickMode && layerHoverPointer) updateLayerHover()
   if (!exportingAnimation && player?.animationState) {
     const state = player.animationState
     const entry = state.getCurrent(1) || state.getCurrent(0)
@@ -1051,8 +1291,6 @@ function setZoom(value) {
   emit('zoom', Math.round(defaultCameraZoom / cameraZoomValue * 100))
 }
 
-function zoomIn() { if (camera) setZoom(cameraZoomValue / 1.2) }
-function zoomOut() { if (camera) setZoom(cameraZoomValue * 1.2) }
 function resetView() {
   if (!camera || !defaultCameraPosition) return
   camera.position.x = defaultCameraPosition.x
@@ -1073,11 +1311,7 @@ function resetView() {
 function setLayerVisible(name, visible) {
   if (visible) hiddenLayers.delete(name)
   else hiddenLayers.add(name)
-  const slot = player?.skeleton?.slots?.find((item) => item.data?.name === name)
-  if (slot && visible) {
-    if (slot.color) slot.color.a = slot.data?.color?.a ?? 1
-    if (slot.darkColor) slot.darkColor.a = slot.data?.darkColor?.a ?? 1
-  }
+  if (player && visible) restoreCurrentAnimationPose(player)
   if (player) applyHiddenLayers(player)
   updateSkeletonWorldTransform(player?.skeleton)
   player?.drawFrame?.(false)
@@ -1087,35 +1321,38 @@ function setAllLayersVisible(visible, names = []) {
     if (visible) hiddenLayers.delete(name)
     else hiddenLayers.add(name)
   })
-  ;(player?.skeleton?.slots || []).forEach((slot) => {
+  for (const slot of player?.skeleton?.slots || []) {
     const name = slot.data?.name
-    if (!name) return
-    if (visible) hiddenLayers.delete(name)
-    else hiddenLayers.add(name)
-  })
-  if (visible) {
-    ;(player?.skeleton?.slots || []).forEach((slot) => {
-      if (slot.color) slot.color.a = slot.data?.color?.a ?? 1
-      if (slot.darkColor) slot.darkColor.a = slot.data?.darkColor?.a ?? 1
-    })
+    if (slot.data?.name && visible) hiddenLayers.delete(name)
+    else if (slot.data?.name && !visible) hiddenLayers.add(name)
   }
+  if (player && visible) restoreCurrentAnimationPose(player)
   if (player) applyHiddenLayers(player)
   updateSkeletonWorldTransform(player?.skeleton)
   player?.drawFrame?.(false)
 }
-function prepareScreenshotRenderSize(instance, canvas, renderer, targetSize, dpr) {
+function setLayerVisibilitySnapshot(snapshot, names = []) {
+  hiddenLayers.clear()
+  for (const name of names) if (snapshot[name] === false) hiddenLayers.add(name)
+  if (player) restoreCurrentAnimationPose(player)
+  if (player) applyHiddenLayers(player)
+  updateSkeletonWorldTransform(player?.skeleton)
+  player?.drawFrame?.(false)
+}
+function prepareScreenshotRenderSize(instance, canvas, renderer, targetWidth, targetHeight, dpr) {
   const previousWidth = canvas.width
   const previousHeight = canvas.height
   const elements = [host, instance.dom, canvas].filter(Boolean)
   const previousStyles = elements.map(element => element.getAttribute('style'))
-  const cssSize = `${targetSize / dpr}px`
+  const cssWidth = `${targetWidth / dpr}px`
+  const cssHeight = `${targetHeight / dpr}px`
   const setSize = element => {
-    element.style.setProperty('width', cssSize, 'important')
-    element.style.setProperty('height', cssSize, 'important')
-    element.style.setProperty('min-width', cssSize, 'important')
-    element.style.setProperty('min-height', cssSize, 'important')
-    element.style.setProperty('max-width', cssSize, 'important')
-    element.style.setProperty('max-height', cssSize, 'important')
+    element.style.setProperty('width', cssWidth, 'important')
+    element.style.setProperty('height', cssHeight, 'important')
+    element.style.setProperty('min-width', cssWidth, 'important')
+    element.style.setProperty('min-height', cssHeight, 'important')
+    element.style.setProperty('max-width', cssWidth, 'important')
+    element.style.setProperty('max-height', cssHeight, 'important')
   }
   const restore = () => {
     elements.forEach((element, index) => {
@@ -1127,6 +1364,7 @@ function prepareScreenshotRenderSize(instance, canvas, renderer, targetSize, dpr
     canvas.height = previousHeight
     renderer.resize(previousWidth, previousHeight)
   }
+
   try {
     if (host) {
       host.style.setProperty('position', 'fixed', 'important')
@@ -1140,155 +1378,162 @@ function prepareScreenshotRenderSize(instance, canvas, renderer, targetSize, dpr
     if (instance.dom) setSize(instance.dom)
     setSize(canvas)
     void host?.getBoundingClientRect()
-    canvas.width = targetSize
-    canvas.height = targetSize
-    renderer.resize(targetSize, targetSize)
+    canvas.width = targetWidth
+    canvas.height = targetHeight
+    renderer.resize(targetWidth, targetHeight)
     return restore
   } catch (error) {
     restore()
     throw error
   }
 }
-async function saveScreenshot(transparent = false) {
-  const instance = player
-  const canvas = instance?.canvas
-  const cam = camera
-  const gl = instance?.context?.gl
-  const renderer = instance?.sceneRenderer
-  if (!instance || !canvas || !cam || !renderer || !gl || !canvas.width || !canvas.height) {
-    throw new Error('Spine renderer is not ready for screenshot export.')
+
+async function saveScreenshot(options = {}) {
+  const settings = typeof options === 'boolean' ? { transparent: options } : (options || {})
+  const transparent = Boolean(settings.transparent)
+  const instance = player, canvas = instance?.canvas, cam = camera, gl = instance?.context?.gl, renderer = instance?.sceneRenderer
+  if (!instance || !canvas || !cam || !gl || !renderer || !canvas.width || !canvas.height) throw new Error('Spine renderer is not ready for screenshot export.')
+
+  const width = Math.round(Number(settings.width) || 3000)
+  const height = Math.round(Number(settings.height) || 3000)
+  if (width < 1 || height < 1 || width > 12000 || height > 12000 || width * height > 40000000) {
+    throw new Error('Screenshot resolution must not exceed 12000 px per side or 40 megapixels.')
   }
 
-  const prevPosX = cam.position.x
-  const prevPosY = cam.position.y
-  const prevZoom = cam.zoom
-  const prevWidth = canvas.width
-  const prevHeight = canvas.height
-  const dpr = window.devicePixelRatio || 1
+  const crop = settings.crop || { x: 0, y: 0, width: 1, height: 1 }
+  const cropX = Math.max(0, Math.min(1, Number(crop.x) || 0))
+  const cropY = Math.max(0, Math.min(1, Number(crop.y) || 0))
+  const cropW = Math.max(0.01, Math.min(1 - cropX, Number(crop.width) || 1))
+  const cropH = Math.max(0.01, Math.min(1 - cropY, Number(crop.height) || 1))
 
+  const previousX = cam.position.x
+  const previousY = cam.position.y
+  const previousZoom = cam.zoom
+  const dpr = window.devicePixelRatio || 1
   const maxTextureSize = gl.getParameter(gl.MAX_TEXTURE_SIZE) || 0
   const maxRenderbufferSize = gl.getParameter(gl.MAX_RENDERBUFFER_SIZE) || maxTextureSize
   const maxViewportDims = gl.getParameter(gl.MAX_VIEWPORT_DIMS) || [maxRenderbufferSize, maxRenderbufferSize]
-  const maxSupportedSize = Math.min(maxTextureSize, maxRenderbufferSize, maxViewportDims[0], maxViewportDims[1])
-  if (!maxSupportedSize || maxSupportedSize < 512) {
-    throw new Error(`This device does not support a usable screenshot size (maximum: ${maxSupportedSize}px).`)
+  const maxSupportedWidth = Math.min(maxTextureSize, maxRenderbufferSize, maxViewportDims[0])
+  const maxSupportedHeight = Math.min(maxTextureSize, maxRenderbufferSize, maxViewportDims[1])
+  if (width > maxSupportedWidth || height > maxSupportedHeight) {
+    throw new Error(`This device supports screenshots up to ${maxSupportedWidth} × ${maxSupportedHeight} pixels.`)
   }
-  const isMobileDevice = window.matchMedia('(max-width: 820px)').matches || /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
-  const targetSize = Math.min(3000, maxSupportedSize, isMobileDevice ? 2048 : 3000)
-  const scaleW = targetSize / prevWidth
-  const scaleH = targetSize / prevHeight
-  const scale = Math.max(scaleW, scaleH) || 1
+  // Render directly at the requested output dimensions, like the public viewer.
+  // Scale the camera by the largest axis ratio so the original framing is retained
+  // on the long axis while the newly available area on the other axis is revealed.
+  const targetScale = Math.max(width / canvas.width, height / canvas.height)
+  const targetWidth = width
+  const targetHeight = height
+  let restoreRenderSize = () => {}
+  const useCurrentCamera = settings.useCurrentCamera ?? props.useCurrentCamera
+  const syncRenderCamera = () => {
+    const renderCamera = renderer.camera
+    if (!renderCamera) return
+    renderCamera.position.x = cam.position.x
+    renderCamera.position.y = cam.position.y
+    renderCamera.zoom = cam.zoom
+    renderCamera.update()
+  }
   const previousBackground = instance.config?.backgroundColor || '#171720'
   const previousDomBackground = instance.dom?.style.backgroundColor || ''
   const previousCanvasBackground = canvas.style.backgroundColor || ''
   const previousBgColor = String(previousBackground).replace(/^#/, '')
-  const setTransparentBackground = (enabled) => {
+  const setTransparentBackground = enabled => {
     const color = enabled ? '00000000' : previousBgColor
     if (instance.config) instance.config.backgroundColor = enabled ? '00000000' : previousBackground
     instance.bg?.setFromString?.(color)
     if (instance.dom) instance.dom.style.backgroundColor = enabled ? 'transparent' : previousDomBackground
     canvas.style.backgroundColor = enabled ? 'transparent' : previousCanvasBackground
   }
-  const safeName = value => String(value || '').trim().replace(/[^a-z0-9_-]+/gi, '_').replace(/^_+|_+$/g, '')
-  const characterId = props.assetBase.match(/\/(\d{6})\//)?.[1] || 'character'
-  const animationName = safeName(props.animation) || 'preview'
-  const filename = `BD2_Studio_${characterId}_${animationName}.png`
 
-  let screenshotBlobPromise
-  let restoreRenderSize = () => {}
-
+  let source
   try {
-    if (!props.useCurrentCamera && defaultCameraPosition) {
+    if (!useCurrentCamera && defaultCameraPosition) {
       cam.position.x = defaultCameraPosition.x
       cam.position.y = defaultCameraPosition.y
+      cam.zoom = defaultCameraZoom
     }
-    cam.zoom = prevZoom / scale
+    cam.zoom = cam.zoom / targetScale
     cam.update()
+    restoreRenderSize = prepareScreenshotRenderSize(instance, canvas, renderer, targetWidth, targetHeight, dpr)
+    syncRenderCamera()
     setTransparentBackground(transparent)
-
-    restoreRenderSize = prepareScreenshotRenderSize(instance, canvas, renderer, targetSize, dpr)
-
-    if (canvas.width !== targetSize || canvas.height !== targetSize) {
-      throw new Error(`The renderer could not reach the requested screenshot size (${canvas.width}×${canvas.height}).`)
-    }
-
-    const renderCamera = renderer.camera
-    if (renderCamera) {
-      renderCamera.position.x = cam.position.x
-      renderCamera.position.y = cam.position.y
-      renderCamera.zoom = cam.zoom
-      renderCamera.update()
-    }
     applyHiddenLayers(instance)
     instance.drawFrame?.(false)
 
-    if (canvas.width !== targetSize || canvas.height !== targetSize) {
-      throw new Error(`Spine redraw changed the export size to ${canvas.width}×${canvas.height}; the image was not exported.`)
-    }
+    source = document.createElement('canvas')
+    source.width = canvas.width
+    source.height = canvas.height
+    const sourceContext = source.getContext('2d')
+    if (!sourceContext) throw new Error('Could not create a screenshot canvas.')
 
-    const screenshotCanvas = document.createElement('canvas')
-    screenshotCanvas.width = targetSize
-    screenshotCanvas.height = targetSize
-    const context = screenshotCanvas.getContext('2d')
-    if (!context) throw new Error('Could not create a screenshot canvas.')
     if (!transparent) {
-      context.fillStyle = backgroundColor.value
-      context.fillRect(0, 0, targetSize, targetSize)
-      const bgImage = backgroundImageElement.value
-      if (bgImage?.complete && bgImage.naturalWidth) {
+      sourceContext.fillStyle = backgroundColor.value
+      sourceContext.fillRect(0, 0, source.width, source.height)
+      const image = backgroundImageElement.value
+      if (image?.complete && image.naturalWidth) {
         const box = backgroundImageRect.value
-        const destX = box.x / 100 * targetSize
-        const destY = box.y / 100 * targetSize
-        const destWidth = box.width / 100 * targetSize
-        const destHeight = box.height / 100 * targetSize
-        const sourceAspect = bgImage.naturalWidth / bgImage.naturalHeight
-        const destAspect = destWidth / destHeight
-        if (sourceAspect > destAspect) {
-          const sourceWidth = bgImage.naturalHeight * destAspect
-          const sourceX = (bgImage.naturalWidth - sourceWidth) / 2
-          context.drawImage(bgImage, sourceX, 0, sourceWidth, bgImage.naturalHeight,
-            destX, destY, destWidth, destHeight)
-        } else {
-          const sourceHeight = bgImage.naturalWidth / destAspect
-          const sourceY = (bgImage.naturalHeight - sourceHeight) / 2
-          context.drawImage(bgImage, 0, sourceY, bgImage.naturalWidth, sourceHeight,
-            destX, destY, destWidth, destHeight)
+        const dx = box.x / 100 * source.width
+        const dy = box.y / 100 * source.height
+        const dw = box.width / 100 * source.width
+        const dh = box.height / 100 * source.height
+        if (dw > 0 && dh > 0) {
+          const sourceAspect = image.naturalWidth / image.naturalHeight
+          const destAspect = dw / dh
+          if (sourceAspect > destAspect) {
+            const sw = image.naturalHeight * destAspect
+            const sx = (image.naturalWidth - sw) / 2
+            sourceContext.drawImage(image, sx, 0, sw, image.naturalHeight, dx, dy, dw, dh)
+          } else {
+            const sh = image.naturalWidth / destAspect
+            const sy = (image.naturalHeight - sh) / 2
+            sourceContext.drawImage(image, 0, sy, image.naturalWidth, sh, dx, dy, dw, dh)
+          }
         }
       }
     }
-    context.drawImage(canvas, 0, 0, targetSize, targetSize)
-
-    screenshotBlobPromise = new Promise((resolve, reject) => {
-      screenshotCanvas.toBlob(value => value ? resolve(value) : reject(new Error('Could not encode the PNG screenshot.')), 'image/png')
-    })
+    sourceContext.drawImage(canvas, 0, 0, source.width, source.height)
   } finally {
-    cam.position.x = prevPosX
-    cam.position.y = prevPosY
-    cam.zoom = prevZoom
+    cam.position.x = previousX
+    cam.position.y = previousY
+    cam.zoom = previousZoom
     cam.update()
     setTransparentBackground(false)
     restoreRenderSize()
-    const renderCamera = renderer.camera
-    if (renderCamera) {
-      renderCamera.position.x = cam.position.x
-      renderCamera.position.y = cam.position.y
-      renderCamera.zoom = cam.zoom
-      renderCamera.update()
-    }
+    syncRenderCamera()
     applyHiddenLayers(instance)
     instance.drawFrame?.(false)
   }
 
-  const blob = await screenshotBlobPromise
-  const url = URL.createObjectURL(blob)
-  const link = document.createElement('a')
-  link.href = url
-  link.download = filename
-  link.style.display = 'none'
-  document.body.appendChild(link)
-  link.click()
-  link.remove()
-  window.setTimeout(() => URL.revokeObjectURL(url), 60000)
+  // The Spine renderer has already rendered at the exact requested dimensions.
+  // Do not fit or rescale it through another canvas: the public viewer renders
+  // directly into its output-sized render target as well.
+  const cropLeft = Math.max(0, Math.min(width - 1, Math.round(cropX * width)))
+  const cropTop = Math.max(0, Math.min(height - 1, Math.round(cropY * height)))
+  const cropRight = Math.max(cropLeft + 1, Math.min(width, Math.round((cropX + cropW) * width)))
+  const cropBottom = Math.max(cropTop + 1, Math.min(height, Math.round((cropY + cropH) * height)))
+  const cropWidth = cropRight - cropLeft
+  const cropHeight = cropBottom - cropTop
+
+  let output = source
+  if (cropLeft !== 0 || cropTop !== 0 || cropWidth !== width || cropHeight !== height) {
+    output = document.createElement('canvas')
+    output.width = cropWidth
+    output.height = cropHeight
+    const outputContext = output.getContext('2d')
+    if (!outputContext) throw new Error('Could not create the cropped screenshot canvas.')
+    outputContext.drawImage(source, cropLeft, cropTop, cropWidth, cropHeight, 0, 0, cropWidth, cropHeight)
+    source.width = 0
+    source.height = 0
+  }
+
+  return await new Promise((resolve, reject) => {
+    output.toBlob(blob => {
+      output.width = 0
+      output.height = 0
+      blob ? resolve(blob) : reject(new Error('Could not encode the PNG screenshot.'))
+    }, 'image/png')
+  })
 }
 
 function drawExportFrame(context, width, height, sourceCanvas, transparent) {
@@ -1751,17 +1996,47 @@ function endImageTransform() {
   window.removeEventListener('pointermove', moveImageTransform)
 }
 
-defineExpose({ seek, zoomIn, zoomOut, resetView, setLayerVisible, setAllLayersVisible, saveScreenshot, exportAnimation })
+defineExpose({ seek, resetView, setLayerVisible, setAllLayersVisible, setLayerVisibilitySnapshot, setLayerPickMode, saveScreenshot, exportAnimation })
+
+function suppressSpineAssetStatus() {
+  const root = hostEl.value
+  if (!root) return
+  const messagePattern = /no asset data installed/i
+  for (const element of root.querySelectorAll('*')) {
+    if (!messagePattern.test(element.textContent || '')) continue
+    const hasMatchingChild = [...element.children].some(child => messagePattern.test(child.textContent || ''))
+    if (hasMatchingChild) continue
+    element.style.setProperty('display', 'none', 'important')
+    element.setAttribute('aria-hidden', 'true')
+  }
+}
 
 onMounted(() => {
+  setLayerPickMode(props.layerPickMode)
   document.addEventListener('pointerdown', handlePreviewPointerDown, true)
+  assetStatusObserver = new MutationObserver(suppressSpineAssetStatus)
+  if (hostEl.value) assetStatusObserver.observe(hostEl.value, { childList: true, characterData: true, subtree: true })
+  suppressSpineAssetStatus()
+  hostEl.value?.addEventListener('pointerdown', onLayerPickPointerDown, true)
+  hostEl.value?.addEventListener('pointermove', onLayerPickPointerMove, true)
+  hostEl.value?.addEventListener('pointerup', onLayerPickPointerUp, true)
+  hostEl.value?.addEventListener('pointerleave', clearLayerHover)
+  hostEl.value?.addEventListener('contextmenu', onLayerPickContextMenu)
   hostEl.value?.addEventListener('pointerdown', onCharacterPointerDown, true)
   host = hostEl.value
   load()
   progressFrame = requestAnimationFrame(updateProgress)
 })
 watch(() => [props.files, props.assetBase], load)
+watch(() => props.layerPickMode, setLayerPickMode)
 onBeforeUnmount(() => {
+  assetStatusObserver?.disconnect()
+  assetStatusObserver = null
+  hostEl.value?.removeEventListener('pointerdown', onLayerPickPointerDown, true)
+  hostEl.value?.removeEventListener('pointermove', onLayerPickPointerMove, true)
+  hostEl.value?.removeEventListener('pointerup', onLayerPickPointerUp, true)
+  hostEl.value?.removeEventListener('pointerleave', clearLayerHover)
+  hostEl.value?.removeEventListener('contextmenu', onLayerPickContextMenu)
   hostEl.value?.removeEventListener('pointerdown', onCharacterPointerDown, true)
   dropClickTracker()
   destroyVoiceBank()
@@ -1774,6 +2049,7 @@ onBeforeUnmount(() => {
   cancelAnimationFrame(progressFrame)
   loadToken++
   release()
+  emit('ready')
 })
 </script>
 
@@ -1785,6 +2061,8 @@ onBeforeUnmount(() => {
         draggable="false" />
     </div>
     <div ref="hostEl" data-spine-preview-host class="spine-preview-host"></div>
+    <svg v-if="layerHover && props.layerPickMode" class="spine-layer-hover" :viewBox="`0 0 ${layerHover.width} ${layerHover.height}`" preserveAspectRatio="none" aria-hidden="true"><polygon v-for="(points, index) in layerHover.polygons" :key="index" :points="points" fill="#a98ae8" fill-opacity=".13" stroke="#c7adff" stroke-width="1.35" stroke-linejoin="round" vector-effect="non-scaling-stroke" /></svg>
+    <div v-if="layerHover && props.layerPickMode" class="layer-hover-tooltip" :style="{ left: layerHover.x + 'px', top: layerHover.y + 'px' }">{{ layerHover.name }}</div>
     <div v-if="backgroundImage && backgroundImageEditMode" class="preview-image-controls">
       <div class="preview-image-outline" :style="{ left: backgroundImageRect.x + '%', top: backgroundImageRect.y + '%', width: backgroundImageRect.width + '%', height: backgroundImageRect.height + '%' }" @pointerdown="beginImageTransform($event, 'move')" @wheel.prevent.stop="zoomBackgroundImage">
         <button v-for="handle in ['nw','ne','sw','se']" :key="handle" type="button" class="preview-image-handle" :class="handle" :aria-label="t('Resize background image from') + ' ' + handle" @pointerdown.stop="beginImageTransform($event, handle)" />
@@ -1837,6 +2115,8 @@ onBeforeUnmount(() => {
   overflow: hidden;
   touch-action: none;
 }
+ .spine-layer-hover { position:absolute; inset:0; z-index:4; width:100%; height:100%; pointer-events:none; overflow:visible; }
+
 .spine-preview-host {
   position: relative;
   width: 100%;
@@ -1844,6 +2124,7 @@ onBeforeUnmount(() => {
   transform-origin: center center;
 }
 
+.spine-preview-host.layer-pick-active canvas { cursor: default; }
 .spine-preview-host canvas:active { cursor: grabbing; }
 .spine-preview-host canvas {
   cursor: grab;

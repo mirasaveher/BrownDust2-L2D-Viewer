@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "revision": "df9aa339bb5a8627",
+  "id": "FG1000296_complete:cutscene:prototype",
+  "variant": "cutscene-prototype",
+  "layout": {
+    "rootMode": "stretch-to-host",
+    "referenceSize": {
+      "x": 720,
+      "y": 1600
+    },
+    "landscapeReferenceSize": {
+      "x": 1600,
+      "y": 720
+    },
+    "referencePixelsPerUnit": 100,
+    "scaleMode": "scale-with-screen-size",
+    "screenMatch": {
+      "mode": "expand"
+    },
+    "presentation": {
+      "mode": "height",
+      "referenceSize": {
+        "x": 720,
+        "y": 1600
+      },
+      "landscapeReferenceSize": {
+        "x": 1920,
+        "y": 1080
+      }
+    }
+  },
+  "media": {
+    "spine-0": {
+      "kind": "spine",
+      "version": "4.2.43",
+      "skeleton": {
+        "url": "000296/Justia_Hot_Summer_Dream/dating/versions/assets/spine/spine-0/skeleton.skel",
+        "sha256": "c34be5cdaf43ba8ea46ca2958bb185b5cb514de0412a169eb5278dbc730d75c1",
+        "bytes": 4659871
+      },
+      "atlas": {
+        "url": "000296/Justia_Hot_Summer_Dream/dating/versions/assets/spine/spine-0/atlas.txt",
+        "sha256": "5b486e22a917b8a924c5b260320aa32f36ac8aac4d58654a8e72357b8b4042f3",
+        "bytes": 39981
+      },
+      "pages": {
+        "illust_dating7.png": {
+          "url": "000296/Justia_Hot_Summer_Dream/dating/versions/assets/spine/spine-0/illust_dating7.png",
+          "sha256": "928eaab7c897e139c554184da982bc6e9c6278568092c74dabd1244dce172265",
+          "bytes": 2400232
+        },
+        "illust_dating7_2.png": {
+          "url": "000296/Justia_Hot_Summer_Dream/dating/versions/assets/spine/spine-0/illust_dating7_2.png",
+          "sha256": "5735d5aa06418f4ce124bebf8afa4029593eff1801a0b0a4bd5e30bc7d9b8f04",
+          "bytes": 1392430
+        },
+        "illust_dating7_3.png": {
+          "url": "000296/Justia_Hot_Summer_Dream/dating/versions/assets/spine/spine-0/illust_dating7_3.png",
+          "sha256": "1eb69b26c2325961c14764f0eb55e56919f2f56bf2fcf7bcce182fd47e192fc9",
+          "bytes": 2145921
+        },
+        "illust_dating7_4.png": {
+          "url": "000296/Justia_Hot_Summer_Dream/dating/versions/assets/spine/spine-0/illust_dating7_4.png",
+          "sha256": "9d561eb2c23fa9c4d55bb0ff000e93703701eb7ac67d8f78cf8b8b3c5881c969",
+          "bytes": 3061140
+        },
+        "illust_dating7_5.png": {
+          "url": "000296/Justia_Hot_Summer_Dream/dating/versions/assets/spine/spine-0/illust_dating7_5.png",
+          "sha256": "3869e39da1bf25b4278478803a6b45a80c230d9bc68bcea71f20d15f9498f7d2",
+          "bytes": 3159951
+        },
+        "illust_dating7_6.png": {
+          "url": "000296/Justia_Hot_Summer_Dream/dating/versions/assets/spine/spine-0/illust_dating7_6.png",
+          "sha256": "8890fc00d9e76a6b4ad23d1ccfcec0be842322d5cdce2bd66ca2e52d9bd4cf18",
+          "bytes": 2718461
+        },
+        "illust_dating7_7.png": {
+          "url": "000296/Justia_Hot_Summer_Dream/dating/versions/assets/spine/spine-0/illust_dating7_7.png",
+          "sha256": "654301ceeccbe62b7ab41445434b52798baf5c5b32cb48d59b8e90c70ed733cc",
+          "bytes": 3167401
+        },
+        "illust_dating7_8.png": {
+          "url": "000296/Justia_Hot_Summer_Dream/dating/versions/assets/spine/spine-0/illust_dating7_8.png",
+          "sha256": "9cf24a648692d32ed3f8a047f2bec0a46708b61ffc522f0302d9f024922194df",
+          "bytes": 3075620
+        },
+        "illust_dating7_9.png": {
+          "url": "000296/Justia_Hot_Summer_Dream/dating/versions/assets/spine/spine-0/illust_dating7_9.png",
+          "sha256": "89695c6efe78677dd73941876d5fa5a6ebfca6f47518e3f456c3c4bcec1765f5",
+          "bytes": 3192480
+        },
+        "illust_dating7_10.png": {
+          "url": "000296/Justia_Hot_Summer_Dream/dating/versions/assets/spine/spine-0/illust_dating7_10.png",
+          "sha256": "db406d9c5309d2c8e2736149ba1489a758089f305f2a8fb82cf0a6c4f0e6db4c",
+          "bytes": 2006433
+        }
+      },
+      "parseScale": 0.009999999776482582,
+      "defaultMixSeconds": 0,
+      "mixes": []
+    },
+    "fg-audio:JP:1087dca5-1f14-49b4-9e9c-3e46c4c6b2c1": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "ready",
+          "file": {
+            "url": "000296/Justia_Hot_Summer_Dream/dating/versions/assets/audio/shared/6453fc0814336215f68b9fcc9bf8fa39cd246648a90aec3a423a00e43a83e93e.wav",
+            "sha256": "6453fc0814336215f68b9fcc9bf8fa39cd246648a90aec3a423a00e43a83e93e",
+            "bytes": 960044
+          },
+          "durationSeconds": 5
+        },
+        "JP_R18": {
+          "state": "ready",
+          "file": {
+            "url": "000296/Justia_Hot_Summer_Dream/dating/versions/assets/audio/shared/6453fc0814336215f68b9fcc9bf8fa39cd246648a90aec3a423a00e43a83e93e.wav",
+            "sha256": "6453fc0814336215f68b9fcc9bf8fa39cd246648a90aec3a423a00e43a83e93e",
+            "bytes": 960044
+          },
+          "durationSeconds": 5
+        },
+        "KR": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        }
+      }
+    },
+    "fg-audio:KR:c892e5d3-ef6d-4680-a38a-8239e3a98829": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "JP_R18": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "KR": {
+          "state": "ready",
+          "file": {
+            "url": "000296/Justia_Hot_Summer_Dream/dating/versions/assets/audio/shared/269b109511076d28783b62cfad012a2d6800313da026a6c38c0cef44087b6984.wav",
+            "sha256": "269b109511076d28783b62cfad012a2d6800313da026a6c38c0cef44087b6984",
+            "bytes": 960044
+          },
+          "durationSeconds": 5
+        }
+      }
+    },
+    "fg-audio:default:eaf79c88-7e88-430b-9350-77f0ea1943ca": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "000296/Justia_Hot_Summer_Dream/dating/versions/assets/audio/shared/b4097e5eb73ff002bf8a9b504beb6b8220e1e13b90470dbc9cf09f597097607a.wav",
+            "sha256": "b4097e5eb73ff002bf8a9b504beb6b8220e1e13b90470dbc9cf09f597097607a",
+            "bytes": 631764
+          },
+          "durationSeconds": 3.290208333333333
+        }
+      }
+    }
+  },
+  "nodes": [
+    {
+      "id": "node-0",
+      "parentId": null,
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0
+      },
+      "components": []
+    },
+    {
+      "id": "node-1",
+      "parentId": "node-0",
+      "order": 1,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 1800,
+          "y": 2000
+        },
+        "scale": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "rotationDegrees": 0
+      },
+      "components": []
+    },
+    {
+      "id": "node-2",
+      "parentId": "node-1",
+      "order": 2,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0
+      },
+      "components": [
+        {
+          "id": "spine-0",
+          "kind": "spine",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "mediaId": "spine-0",
+          "skin": "idle1_1",
+          "flipX": false,
+          "flipY": false,
+          "renderScale": 1,
+          "initialAnimation": null,
+          "initialLoop": false
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "durationSeconds": 15.33333444595337,
+    "spineTracks": [
+      {
+        "targetComponentId": "spine-0",
+        "trackIndex": 0,
+        "clips": [
+          {
+            "id": "clip-0-spine-0-0",
+            "animation": "idle1",
+            "start": 0,
+            "duration": 6.000000476837158,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "idle1_1",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-1",
+            "animation": "motion1_32",
+            "start": 6.000000476837158,
+            "duration": 3.3333334922790527,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "idle1_2",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-0-2",
+            "animation": "idle2",
+            "start": 9.333333969116211,
+            "duration": 6.000000476837158,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "idle1_0",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          }
+        ]
+      }
+    ],
+    "activationTracks": [],
+    "propertyTracks": [
+      {
+        "kind": "boolean",
+        "target": {
+          "kind": "node",
+          "id": "node-2",
+          "property": "active"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": true
+          }
+        ]
+      }
+    ],
+    "audioCues": [
+      {
+        "id": "fg-cue:JP:0",
+        "mediaId": "fg-audio:JP:1087dca5-1f14-49b4-9e9c-3e46c4c6b2c1",
+        "start": 6.000000476837158,
+        "sourceWindowSeconds": 5,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:1",
+        "mediaId": "fg-audio:KR:c892e5d3-ef6d-4680-a38a-8239e3a98829",
+        "start": 6.000000476837158,
+        "sourceWindowSeconds": 5,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "fg-cue:KR:2",
+        "mediaId": "fg-audio:default:eaf79c88-7e88-430b-9350-77f0ea1943ca",
+        "start": 6.000000476837158,
+        "sourceWindowSeconds": 3.2902083333333323,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      }
+    ]
+  },
+  "coverage": {
+    "excluded": [
+      "interactive progression",
+      "Unity effects",
+      "audio pending preparation"
+    ],
+    "unresolved": []
+  }
+}

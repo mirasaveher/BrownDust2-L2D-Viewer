@@ -53,7 +53,9 @@
     "spine": "char100501",
     "cutscene": "cutscene_char100501",
     "dating": "",
-    "audio": "Char100501_BattleReady"
+    "audio": "Char100501_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Wiggle_Bomb_Fanatic"
   },
   "100502": {
     "charName": "Wiggle",
@@ -85,7 +87,9 @@
     "spine": "char101101",
     "cutscene": "cutscene_char101101",
     "dating": "",
-    "audio": "Char101101_BattleReady"
+    "audio": "Char101101_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Seir_Demons_Daughter"
   },
   "101102": {
     "charName": "Seir",
@@ -93,7 +97,9 @@
     "spine": "char101102",
     "cutscene": "cutscene_char101102",
     "dating": "",
-    "audio": "Char101102_BattleReady"
+    "audio": "Char101102_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Seir_B_Rank_Idol"
   },
   "101103": {
     "charName": "Seir",
@@ -101,7 +107,9 @@
     "spine": "char101103",
     "cutscene": "cutscene_char101103",
     "dating": "",
-    "audio": "Char101103_BattleReady"
+    "audio": "Char101103_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Seir_New_Hire"
   },
   "101201": {
     "charName": "Jayden",
@@ -173,7 +181,10 @@
     "spine": "char101601",
     "cutscene": "cutscene_char060401",
     "dating": "",
-    "audio": "Char060401_BattleReady"
+    "audio": "Char060401_BattleReady",
+    "cutsceneSceneId": "060401",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Celia_The_Curse"
   },
   "103201": {
     "charName": "Carlson",
@@ -181,7 +192,9 @@
     "spine": "char103201",
     "cutscene": "cutscene_char103201",
     "dating": "",
-    "audio": "Char103201_BattleReady"
+    "audio": "Char103201_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Carlson_The_Mercenary_Knight"
   },
   "103301": {
     "charName": "Lydia",
@@ -189,7 +202,9 @@
     "spine": "char103301",
     "cutscene": "cutscene_char103301",
     "dating": "",
-    "audio": "Char103301_BattleReady"
+    "audio": "Char103301_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Lydia_Apprentice_Spearman"
   },
   "103401": {
     "charName": "Rigenette",
@@ -197,7 +212,9 @@
     "spine": "char103401",
     "cutscene": "cutscene_char103401",
     "dating": "",
-    "audio": "Char103401_BattleReady"
+    "audio": "Char103401_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Rigenette_Little_Hunter"
   },
   "103501": {
     "charName": "Beatrice",
@@ -205,7 +222,9 @@
     "spine": "char103501",
     "cutscene": "cutscene_char103501",
     "dating": "",
-    "audio": "Char103501_BattleReady"
+    "audio": "Char103501_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Beatrice_The_Mighty_Warrior_of_the_Tribe"
   },
   "103601": {
     "charName": "Maria",
@@ -382,7 +401,9 @@
     "spine": "char067203",
     "cutscene": "cutscene_char067203",
     "dating": "",
-    "audio": "Char067203_BattleReady"
+    "audio": "Char067203_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Venaka_Cheers_to_Victory"
   },
   "101101_c": {
     "charName": "Seir",
@@ -424,7 +445,9 @@
     "spine": "char000101",
     "cutscene": "cutscene_char000101",
     "dating": "",
-    "audio": "Char000101_BattleReady"
+    "audio": "Char000101_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Lathel_Herb_Tracker"
   },
   "000102": {
     "charName": "Lathel",
@@ -440,7 +463,9 @@
     "spine": "char000103",
     "cutscene": "cutscene_char000103",
     "dating": "",
-    "audio": "Char000103_BattleReady"
+    "audio": "Char000103_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Lathel_Homunculus"
   },
   "000104": {
     "charName": "Lathel",
@@ -472,7 +497,9 @@
     "spine": "char000201",
     "cutscene": "cutscene_char000201",
     "dating": "",
-    "audio": "Char000201_BattleReady"
+    "audio": "Char000201_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Justia_Knight_of_Blood"
   },
   "000202": {
     "charName": "Justia",
@@ -480,7 +507,9 @@
     "spine": "char000202",
     "cutscene": "cutscene_char000202",
     "dating": "",
-    "audio": "Char000202_BattleReady"
+    "audio": "Char000202_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Justia_White_Reaper"
   },
   "000203": {
     "charName": "Justia",
@@ -488,7 +517,9 @@
     "spine": "char000203",
     "cutscene": "cutscene_char000203",
     "dating": "",
-    "audio": "Char000203_BattleReady"
+    "audio": "Char000203_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Justia_Blood_Glutton"
   },
   "000204": {
     "charName": "Justia",
@@ -496,7 +527,9 @@
     "spine": "char000204",
     "cutscene": "cutscene_char000204",
     "dating": "",
-    "audio": "Char000204_BattleReady"
+    "audio": "Char000204_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Justia_Kendo_Club"
   },
   "000206": {
     "charName": "Justia",
@@ -504,7 +537,9 @@
     "spine": "char000206",
     "cutscene": "cutscene_char000206",
     "dating": "",
-    "audio": "Char000206_BattleReady"
+    "audio": "Char000206_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Justia_Pool_Party"
   },
   "000296": {
     "charName": "Justia",
@@ -513,7 +548,25 @@
     "cutscene": "cutscene_char000296",
     "dating": "illust_dating7",
     "datingUsesTracks": true,
-    "audio": "Char000296_BattleReady"
+    "audio": "Char000296_BattleReady",
+    "cutsceneFolder": "cutscene/full_ultimate_Justia_Hot_Summer_Dream",
+    "cutsceneRuntimeVersion": "4.2",
+    "fatedGuestSceneId": "FG1000296_complete",
+    "fatedGuestSceneFile": "fg1000296.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "000301": {
     "charName": "Scheherazade",
@@ -521,7 +574,9 @@
     "spine": "char000301",
     "cutscene": "cutscene_char000301",
     "dating": "",
-    "audio": "Char000301_BattleReady"
+    "audio": "Char000301_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Scheherazade_The_Lapis_Witch"
   },
   "000303": {
     "charName": "Scheherazade",
@@ -529,7 +584,9 @@
     "spine": "char000303",
     "cutscene": "cutscene_char000303",
     "dating": "",
-    "audio": "Char000303_BattleReady"
+    "audio": "Char000303_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Scheherazade_The_Magic_School_Professor"
   },
   "000304": {
     "charName": "Scheherazade",
@@ -537,7 +594,9 @@
     "spine": "char000304",
     "cutscene": "cutscene_char000304",
     "dating": "",
-    "audio": "Char000304_BattleReady"
+    "audio": "Char000304_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Scheherazade_Code_Name_S"
   },
   "000306": {
     "charName": "Scheherazade",
@@ -545,7 +604,9 @@
     "spine": "char000306",
     "cutscene": "cutscene_char000306",
     "dating": "",
-    "audio": "Char000306_BattleReady"
+    "audio": "Char000306_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Scheherazade_Pool_Party"
   },
   "000396": {
     "charName": "Scheherazade",
@@ -554,7 +615,25 @@
     "cutscene": "cutscene_char000396",
     "dating": "illust_dating18",
     "datingUsesTracks": true,
-    "audio": "Char000396_BattleReady"
+    "audio": "Char000396_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Scheherazade_Deliberate_Ace",
+    "fatedGuestSceneId": "FG1000396_complete",
+    "fatedGuestSceneFile": "fg1000396.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "000401": {
     "charName": "Gray",
@@ -562,7 +641,9 @@
     "spine": "char000401",
     "cutscene": "cutscene_char000401",
     "dating": "",
-    "audio": "Char000401_BattleReady"
+    "audio": "Char000401_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Gray_The_Sharpshooter_of_the_Mist"
   },
   "000402": {
     "charName": "Gray",
@@ -594,7 +675,9 @@
     "spine": "char000501",
     "cutscene": "cutscene_char000501",
     "dating": "",
-    "audio": "Char000501_BattleReady"
+    "audio": "Char000501_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Rou_White_Cat"
   },
   "000502": {
     "charName": "Rou",
@@ -602,7 +685,9 @@
     "spine": "char000502",
     "cutscene": "cutscene_char000502",
     "dating": "",
-    "audio": "Char000502_BattleReady"
+    "audio": "Char000502_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Rou_Red_Riding_Hood"
   },
   "000502_c": {
     "charName": "Rou",
@@ -619,7 +704,9 @@
     "spine": "char000504",
     "cutscene": "cutscene_char000504",
     "dating": "",
-    "audio": "Char000504_BattleReady"
+    "audio": "Char000504_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Rou_Natures_Claw"
   },
   "000506": {
     "charName": "Rou",
@@ -627,7 +714,9 @@
     "spine": "char000506",
     "cutscene": "cutscene_char000506",
     "dating": "",
-    "audio": "Char000506_BattleReady"
+    "audio": "Char000506_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Rou_Stray_Cat"
   },
   "000601": {
     "charName": "Olstein",
@@ -643,7 +732,9 @@
     "spine": "char000604",
     "cutscene": "cutscene_char000604",
     "dating": "",
-    "audio": "Char000604_BattleReady"
+    "audio": "Char000604_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Olstein_Sage_of_Blue_Clouds"
   },
   "000701": {
     "charName": "Eclipse",
@@ -651,7 +742,9 @@
     "spine": "char000701",
     "cutscene": "cutscene_char000701",
     "dating": "",
-    "audio": "Char000701_BattleReady"
+    "audio": "Char000701_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Eclipse_Dimension_Witch"
   },
   "000706": {
     "charName": "Eclipse",
@@ -660,7 +753,25 @@
     "cutscene": "cutscene_char000706",
     "dating": "illust_dating11",
     "datingUsesTracks": true,
-    "audio": "Char000706_BattleReady"
+    "audio": "Char000706_BattleReady",
+    "cutsceneFolder": "cutscene/full_ultimate_Eclipse_Nightmare_Bunny",
+    "cutsceneRuntimeVersion": "4.2",
+    "fatedGuestSceneId": "FG9_complete",
+    "fatedGuestSceneFile": "fg1000706.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "000707": {
     "charName": "Eclipse",
@@ -668,7 +779,9 @@
     "spine": "char000707",
     "cutscene": "cutscene_char000707",
     "dating": "",
-    "audio": "Char000707_BattleReady"
+    "audio": "Char000707_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Eclipse_Beach_Vacation"
   },
   "000708": {
     "charName": "Eclipse",
@@ -676,7 +789,9 @@
     "spine": "char000708",
     "cutscene": "cutscene_char000708",
     "dating": "",
-    "audio": "Char000708_BattleReady"
+    "audio": "Char000708_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Eclipse_Dream_Bride"
   },
   "000801": {
     "charName": "Rubia",
@@ -684,7 +799,9 @@
     "spine": "char000801",
     "cutscene": "cutscene_char000801",
     "dating": "",
-    "audio": "Char000801_BattleReady"
+    "audio": "Char000801_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Rubia_Thorn_of_the_Desert"
   },
   "000804": {
     "charName": "Rubia",
@@ -692,7 +809,9 @@
     "spine": "char000804",
     "cutscene": "cutscene_char000804",
     "dating": "",
-    "audio": "Char000804_BattleReady"
+    "audio": "Char000804_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Rubia_The_Empress_of_the_Ocean"
   },
   "000806": {
     "charName": "Rubia",
@@ -700,7 +819,9 @@
     "spine": "char000806",
     "cutscene": "cutscene_char000806",
     "dating": "",
-    "audio": "Char000806_BattleReady"
+    "audio": "Char000806_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Rubia_Maid_Name_C"
   },
   "000807": {
     "charName": "Rubia",
@@ -708,7 +829,9 @@
     "spine": "char000807",
     "cutscene": "cutscene_char000807",
     "dating": "",
-    "audio": "Char000807_BattleReady"
+    "audio": "Char000807_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Rubia_Maid_Bikini"
   },
   "001001": {
     "charName": "Sylvia",
@@ -716,7 +839,9 @@
     "spine": "char001001",
     "cutscene": "cutscene_char001001",
     "dating": "",
-    "audio": "Char001001_BattleReady"
+    "audio": "Char001001_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Sylvia_Desert_Flower"
   },
   "001002": {
     "charName": "Sylvia",
@@ -724,7 +849,9 @@
     "spine": "char001002",
     "cutscene": "cutscene_char001002",
     "dating": "",
-    "audio": "Char001002_BattleReady"
+    "audio": "Char001002_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Sylvia_The_Sword_Queen"
   },
   "001004": {
     "charName": "Sylvia",
@@ -732,7 +859,9 @@
     "spine": "char001004",
     "cutscene": "cutscene_char001004",
     "dating": "",
-    "audio": "Char001004_BattleReady"
+    "audio": "Char001004_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Sylvia_Admiral"
   },
   "001006": {
     "charName": "Sylvia",
@@ -741,7 +870,25 @@
     "cutscene": "cutscene_char001006",
     "dating": "illust_dating8",
     "datingUsesTracks": true,
-    "audio": "Char001006_BattleReady"
+    "audio": "Char001006_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Sylvia_Bikini_Agent",
+    "fatedGuestSceneId": "FG7_complete",
+    "fatedGuestSceneFile": "fg1001006.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "001092": {
     "charName": "Sylvia",
@@ -749,7 +896,9 @@
     "spine": "char001092",
     "cutscene": "cutscene_char001092",
     "dating": "",
-    "audio": "Char001092_BattleReady"
+    "audio": "Char001092_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Sylvia_Crimson_Lotus"
   },
   "001101": {
     "charName": "Teresse",
@@ -757,7 +906,9 @@
     "spine": "char001101",
     "cutscene": "cutscene_char001101",
     "dating": "",
-    "audio": "Char001101_BattleReady"
+    "audio": "Char001101_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Teresse_Angel_of_Destruction"
   },
   "001106": {
     "charName": "Teresse",
@@ -766,7 +917,25 @@
     "cutscene": "cutscene_char001106",
     "dating": "illust_dating4",
     "datingUsesTracks": true,
-    "audio": "Char001106_BattleReady"
+    "audio": "Char001106_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Teresse_Medical_Club",
+    "fatedGuestSceneId": "FG4_complete",
+    "fatedGuestSceneFile": "fg1001106.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "001107": {
     "charName": "Teresse",
@@ -774,7 +943,9 @@
     "spine": "char001107",
     "cutscene": "cutscene_char001107",
     "dating": "",
-    "audio": "Char001107_BattleReady"
+    "audio": "Char001107_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Teresse_Beachside_Angel"
   },
   "001197": {
     "charName": "Teresse",
@@ -783,7 +954,25 @@
     "cutscene": "cutscene_char001197",
     "dating": "illust_dating9",
     "datingUsesTracks": true,
-    "audio": "Char001197_BattleReady"
+    "audio": "Char001197_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Teresse_Milky_Bikini",
+    "fatedGuestSceneId": "FG1001197_complete",
+    "fatedGuestSceneFile": "fg1001197.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "001201": {
     "charName": "Liatris",
@@ -791,7 +980,9 @@
     "spine": "char001201",
     "cutscene": "cutscene_char001201",
     "dating": "",
-    "audio": "Char001201_BattleReady"
+    "audio": "Char001201_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Liatris_Rodevs_Star"
   },
   "001206": {
     "charName": "Liatris",
@@ -799,7 +990,9 @@
     "spine": "char001206",
     "cutscene": "cutscene_char001206",
     "dating": "",
-    "audio": "Char001206_BattleReady"
+    "audio": "Char001206_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Liatris_Neon_Stalker"
   },
   "001207": {
     "charName": "Liatris",
@@ -807,7 +1000,9 @@
     "spine": "char001207",
     "cutscene": "cutscene_char001207",
     "dating": "",
-    "audio": "Char001207_BattleReady"
+    "audio": "Char001207_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Liatris_Maid_Name_R"
   },
   "002401": {
     "charName": "Diana",
@@ -815,7 +1010,9 @@
     "spine": "char002401",
     "cutscene": "cutscene_char002401",
     "dating": "",
-    "audio": "Char002401_BattleReady"
+    "audio": "Char002401_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Diana_Adventurer_of_the_Unknown"
   },
   "002403": {
     "charName": "Diana",
@@ -823,7 +1020,9 @@
     "spine": "char002403",
     "cutscene": "cutscene_char002403",
     "dating": "",
-    "audio": "Char002403_BattleReady"
+    "audio": "Char002403_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Diana_Magical_Innovator"
   },
   "002406": {
     "charName": "Diana",
@@ -831,7 +1030,9 @@
     "spine": "char002406",
     "cutscene": "cutscene_char002406",
     "dating": "",
-    "audio": "Char002406_BattleReady"
+    "audio": "Char002406_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Diana_Anti_dystopia"
   },
   "003001": {
     "charName": "Layla",
@@ -847,7 +1048,9 @@
     "spine": "char003101",
     "cutscene": "cutscene_char003101",
     "dating": "",
-    "audio": "Char003101_BattleReady"
+    "audio": "Char003101_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Elpis_Hand_of_Salvation"
   },
   "003201": {
     "charName": "Loen",
@@ -855,7 +1058,9 @@
     "spine": "npc300501",
     "cutscene": "cutscene_char003201",
     "dating": "",
-    "audio": "Char003201_BattleReady"
+    "audio": "Char003201_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Loen_Last_Hope"
   },
   "003202": {
     "charName": "Loen",
@@ -863,7 +1068,9 @@
     "spine": "char003202",
     "cutscene": "cutscene_char003202",
     "dating": "",
-    "audio": "Char003202_BattleReady"
+    "audio": "Char003202_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Loen_Track_and_Field_Team"
   },
   "003203": {
     "charName": "Loen",
@@ -872,7 +1079,25 @@
     "cutscene": "cutscene_char003203",
     "dating": "illust_dating3",
     "datingUsesTracks": true,
-    "audio": "Char003203_BattleReady"
+    "audio": "Char003203_BattleReady",
+    "cutsceneFolder": "cutscene/full_ultimate_Loen_Celebrity_Bunny",
+    "cutsceneRuntimeVersion": "4.2",
+    "fatedGuestSceneId": "FG3_complete",
+    "fatedGuestSceneFile": "fg1003203.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "003301": {
     "charName": "Nebris",
@@ -880,7 +1105,9 @@
     "spine": "char003301",
     "cutscene": "cutscene_char003301",
     "dating": "",
-    "audio": "Char003301_BattleReady"
+    "audio": "Char003301_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Nebris_Labyrinth_Gatekeeper"
   },
   "003302": {
     "charName": "Nebris",
@@ -888,7 +1115,9 @@
     "spine": "char003302",
     "cutscene": "cutscene_char003302",
     "dating": "",
-    "audio": "Char003302_BattleReady"
+    "audio": "Char003302_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Nebris_Laid_back_Lifeguard"
   },
   "003303": {
     "charName": "Nebris",
@@ -897,7 +1126,25 @@
     "cutscene": "cutscene_char003303",
     "dating": "illust_dating1",
     "datingUsesTracks": true,
-    "audio": "Char003303_BattleReady"
+    "audio": "Char003303_BattleReady",
+    "cutsceneFolder": "cutscene/full_ultimate_Nebris_New_Hire",
+    "cutsceneRuntimeVersion": "4.2",
+    "fatedGuestSceneId": "FG1_complete",
+    "fatedGuestSceneFile": "fg1003303.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "003392": {
     "charName": "Nebris",
@@ -905,7 +1152,9 @@
     "spine": "char003392",
     "cutscene": "cutscene_char003392",
     "dating": "",
-    "audio": "Char003392_BattleReady"
+    "audio": "Char003392_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Nebris_Lucky_Bikini"
   },
   "003401": {
     "charName": "Morpeah",
@@ -913,7 +1162,9 @@
     "spine": "char003401",
     "cutscene": "cutscene_char003401",
     "dating": "",
-    "audio": "Char003401_BattleReady"
+    "audio": "Char003401_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Morpeah_Beach_Vacation"
   },
   "003402": {
     "charName": "Morpeah",
@@ -922,7 +1173,25 @@
     "cutscene": "cutscene_char003402",
     "dating": "illust_dating2",
     "datingUsesTracks": true,
-    "audio": "Char003402_BattleReady"
+    "audio": "Char003402_BattleReady",
+    "cutsceneFolder": "cutscene/full_ultimate_Morpeah_Daydream_Bunny",
+    "cutsceneRuntimeVersion": "4.2",
+    "fatedGuestSceneId": "FG2_complete",
+    "fatedGuestSceneFile": "fg1003402.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "003403": {
     "charName": "Morpeah",
@@ -930,7 +1199,9 @@
     "spine": "char003403",
     "cutscene": "cutscene_char003403",
     "dating": "",
-    "audio": "Char003403_BattleReady"
+    "audio": "Char003403_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Morpeah_Apostle"
   },
   "003501": {
     "charName": "Sacred Justia",
@@ -938,7 +1209,9 @@
     "spine": "char003501",
     "cutscene": "cutscene_char003501",
     "dating": "",
-    "audio": "Char003501_BattleReady"
+    "audio": "Char003501_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Sacred_Justia_Reclaimed_Destiny"
   },
   "003601": {
     "charName": "Olivier",
@@ -946,7 +1219,9 @@
     "spine": "char003601",
     "cutscene": "cutscene_char003601",
     "dating": "",
-    "audio": "Char003601_BattleReady"
+    "audio": "Char003601_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Olivier_Faithful_Wings"
   },
   "003602": {
     "charName": "Olivier",
@@ -954,7 +1229,9 @@
     "spine": "char003602",
     "cutscene": "cutscene_char003602",
     "dating": "",
-    "audio": "Char003602_BattleReady"
+    "audio": "Char003602_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Olivier_Apostle"
   },
   "003603": {
     "charName": "Olivier",
@@ -962,7 +1239,9 @@
     "spine": "char003603",
     "cutscene": "cutscene_char003603",
     "dating": "",
-    "audio": "Char003603_BattleReady"
+    "audio": "Char003603_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Olivier_Fallen_Wings"
   },
   "003604": {
     "charName": "Olivier",
@@ -971,7 +1250,25 @@
     "cutscene": "cutscene_char003604",
     "dating": "illust_dating16",
     "datingUsesTracks": true,
-    "audio": "Char003604_BattleReady"
+    "audio": "Char003604_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Olivier_Retired_Legend",
+    "fatedGuestSceneId": "FG12_complete",
+    "fatedGuestSceneFile": "fg1003604.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "003701": {
     "charName": "Blade",
@@ -979,7 +1276,9 @@
     "spine": "char003701",
     "cutscene": "cutscene_char003701",
     "dating": "",
-    "audio": "Char003701_BattleReady"
+    "audio": "Char003701_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Blade_Apostle"
   },
   "003702": {
     "charName": "Blade",
@@ -987,7 +1286,9 @@
     "spine": "char003702",
     "cutscene": "cutscene_char003702",
     "dating": "",
-    "audio": "Char003702_BattleReady"
+    "audio": "Char003702_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Blade_Onsen_Swordfighter"
   },
   "003703": {
     "charName": "Blade",
@@ -995,7 +1296,9 @@
     "spine": "char003703",
     "cutscene": "cutscene_char003703",
     "dating": "",
-    "audio": "Char003703_BattleReady"
+    "audio": "Char003703_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Blade_Young_Lady"
   },
   "003793": {
     "charName": "Blade",
@@ -1003,13 +1306,17 @@
     "spine": "char003793",
     "cutscene": "cutscene_char003793",
     "dating": "",
-    "audio": "Char003793_BattleReady"
+    "audio": "Char003793_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Blade_Tender_Dream"
   },
   "003801": {
     "charName": "Liberta",
     "costumeName": "Dark Saintess",
     "spine": "char003801",
     "cutscene": "cutscene_char003801",
+    "cutsceneFolder": "cutscene/full_ultimate_Liberta_Dark_Saintess",
+    "cutsceneRuntimeVersion": "4.2",
     "dating": "",
     "audio": "Char003801_BattleReady"
   },
@@ -1019,15 +1326,19 @@
     "spine": "char003802",
     "cutscene": "cutscene_char003802",
     "dating": "",
-    "audio": "Char003802_BattleReady"
+    "audio": "Char003802_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Liberta_Onsen_Manager"
   },
   "003803": {
     "charName": "Liberta",
     "costumeName": "Miracle Rose",
     "spine": "char003803",
-    "cutscene": "cutscene_char003803",
+    "cutscene": "cutscene_char003803_1",
     "dating": "",
-    "audio": "Char003803_BattleReady"
+    "audio": "Char003803_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Liberta_Miracle_Rose/spine-01"
   },
   "003892": {
     "charName": "Liberta",
@@ -1036,7 +1347,25 @@
     "cutscene": "cutscene_char003892",
     "dating": "illust_dating14",
     "datingUsesTracks": true,
-    "audio": "Char003892_BattleReady"
+    "audio": "Char003892_BattleReady",
+    "cutsceneFolder": "cutscene/full_ultimate_Liberta_Hedonist",
+    "cutsceneRuntimeVersion": "4.2",
+    "fatedGuestSceneId": "FG1003892_complete",
+    "fatedGuestSceneFile": "fg1003892.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "003901": {
     "charName": "Sonya",
@@ -1044,7 +1373,9 @@
     "spine": "char003901",
     "cutscene": "cutscene_char003901",
     "dating": "",
-    "audio": "Char003901_BattleReady"
+    "audio": "Char003901_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Sonya_Shadowed_Dream"
   },
   "003902": {
     "charName": "Sonya",
@@ -1052,7 +1383,9 @@
     "spine": "char003902",
     "cutscene": "cutscene_char003902",
     "dating": "",
-    "audio": "Char003902_BattleReady"
+    "audio": "Char003902_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Sonya_Little_Pumpkin_Girl"
   },
   "004001": {
     "charName": "Darian",
@@ -1060,7 +1393,9 @@
     "spine": "char004001",
     "cutscene": "cutscene_char004001",
     "dating": "",
-    "audio": "Char004001_BattleReady"
+    "audio": "Char004001_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Darian_Prophetic_Dream"
   },
   "004002": {
     "charName": "Darian",
@@ -1068,7 +1403,9 @@
     "spine": "char004002",
     "cutscene": "cutscene_char004002",
     "dating": "",
-    "audio": "Char004002_BattleReady"
+    "audio": "Char004002_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Darian_Bittersweet_Bunny"
   },
   "004091": {
     "charName": "Darian",
@@ -1076,7 +1413,9 @@
     "spine": "char004091",
     "cutscene": "cutscene_char004091",
     "dating": "",
-    "audio": "Char004091_BattleReady"
+    "audio": "Char004091_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Darian_Herald_of_Enlightenment/spine-01"
   },
   "004101": {
     "charName": "Tyr",
@@ -1084,7 +1423,9 @@
     "spine": "char004101",
     "cutscene": "cutscene_char004101",
     "dating": "",
-    "audio": "Char004101_BattleReady"
+    "audio": "Char004101_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Tyr_Starlight_Guardian"
   },
   "004102": {
     "charName": "Tyr",
@@ -1093,7 +1434,25 @@
     "cutscene": "cutscene_char004102",
     "dating": "illust_dating13",
     "datingUsesTracks": true,
-    "audio": "Char004102_BattleReady"
+    "audio": "Char004102_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Tyr_Innocent_Bunny",
+    "fatedGuestSceneId": "FG10_complete",
+    "fatedGuestSceneFile": "fg1004102.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "004192": {
     "charName": "Tyr",
@@ -1101,7 +1460,9 @@
     "spine": "char004192",
     "cutscene": "cutscene_char004192",
     "dating": "",
-    "audio": "Char004192_BattleReady"
+    "audio": "Char004192_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Tyr_Clumsy_Wuff"
   },
   "004201": {
     "charName": "Palette",
@@ -1109,7 +1470,9 @@
     "spine": "char004201",
     "cutscene": "cutscene_char004201",
     "dating": "",
-    "audio": "Char004201_BattleReady"
+    "audio": "Char004201_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Palette_Shattered_Dream/spine-01"
   },
   "004202": {
     "charName": "Palette",
@@ -1118,7 +1481,25 @@
     "cutscene": "cutscene_char004202",
     "dating": "illust_dating17",
     "datingUsesTracks": true,
-    "audio": "Char004202_BattleReady"
+    "audio": "Char004202_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Palette_Miracle_Violet",
+    "fatedGuestSceneId": "FG13_complete",
+    "fatedGuestSceneFile": "fg1004202.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "004301": {
     "charName": "Nekyndalia",
@@ -1126,7 +1507,9 @@
     "spine": "char004301",
     "cutscene": "cutscene_char004301",
     "dating": "",
-    "audio": "Char004301_BattleReady"
+    "audio": "Char004301_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Nekyndalia_Deadeye"
   },
   "004302": {
     "charName": "Nekyndalia",
@@ -1134,7 +1517,9 @@
     "spine": "char004302",
     "cutscene": "cutscene_char004302",
     "dating": "",
-    "audio": "Char004302_BattleReady"
+    "audio": "Char004302_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Nekyndalia_Unraveling_Mummy"
   },
   "020001": {
     "charName": "Eris",
@@ -1142,7 +1527,9 @@
     "spine": "char020001",
     "cutscene": "cutscene_char020001",
     "dating": "",
-    "audio": "Char020001_BattleReady"
+    "audio": "Char020001_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Eris_Esteemed_Adventurer"
   },
   "020002": {
     "charName": "Eris",
@@ -1150,7 +1537,9 @@
     "spine": "char020002",
     "cutscene": "cutscene_char020002",
     "dating": "",
-    "audio": "Char020002_BattleReady"
+    "audio": "Char020002_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Eris_Your_Very_Own_Cat"
   },
   "020101": {
     "charName": "Roxy",
@@ -1158,7 +1547,9 @@
     "spine": "char020101",
     "cutscene": "cutscene_char020101",
     "dating": "",
-    "audio": "Char020101_BattleReady"
+    "audio": "Char020101_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Roxy_Respected_Master"
   },
   "020102": {
     "charName": "Roxy",
@@ -1166,7 +1557,9 @@
     "spine": "char020102",
     "cutscene": "cutscene_char020102",
     "dating": "",
-    "audio": "Char020102_BattleReady"
+    "audio": "Char020102_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Roxy_Emerging_Desire"
   },
   "020201": {
     "charName": "Yomi",
@@ -1174,7 +1567,9 @@
     "spine": "char020201",
     "cutscene": "cutscene_char020201",
     "dating": "",
-    "audio": "Char020201_BattleReady"
+    "audio": "Char020201_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Yomi_Gentle_Destroyer"
   },
   "020301": {
     "charName": "Yozakura",
@@ -1182,7 +1577,9 @@
     "spine": "char020301",
     "cutscene": "cutscene_char020301",
     "dating": "",
-    "audio": "Char020301_BattleReady"
+    "audio": "Char020301_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Yozakura_Fist_of_Conviction"
   },
   "020401": {
     "charName": "Yumi",
@@ -1190,7 +1587,9 @@
     "spine": "char020401",
     "cutscene": "cutscene_char020401",
     "dating": "",
-    "audio": "Char020401_BattleReady"
+    "audio": "Char020401_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Yumi_Dancing_Snowflake"
   },
   "020501": {
     "charName": "Hikage",
@@ -1198,7 +1597,9 @@
     "spine": "char020501",
     "cutscene": "cutscene_char020501",
     "dating": "",
-    "audio": "Char020501_BattleReady"
+    "audio": "Char020501_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Hikage_Kind_Ruthlessness"
   },
   "020601": {
     "charName": "Goblin Slayer",
@@ -1206,7 +1607,9 @@
     "spine": "char020601",
     "cutscene": "cutscene_char020601",
     "dating": "",
-    "audio": "Char020601_BattleReady"
+    "audio": "Char020601_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Goblin_Slayer_Orcbolg"
   },
   "020701": {
     "charName": "Priestess",
@@ -1214,7 +1617,9 @@
     "spine": "char020701",
     "cutscene": "cutscene_char020701",
     "dating": "",
-    "audio": "Char020701_BattleReady"
+    "audio": "Char020701_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Priestess_Earth_Mother_Believer"
   },
   "020801": {
     "charName": "High Elf Archer",
@@ -1222,7 +1627,9 @@
     "spine": "char020801",
     "cutscene": "cutscene_char020801",
     "dating": "",
-    "audio": "Char020801_BattleReady"
+    "audio": "Char020801_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_High_Elf_Archer_Daughter_of_Starwind"
   },
   "020901": {
     "charName": "Sword Maiden",
@@ -1230,7 +1637,9 @@
     "spine": "char020901",
     "cutscene": "cutscene_char020901",
     "dating": "",
-    "audio": "Char020901_BattleReady"
+    "audio": "Char020901_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Sword_Maiden_Supreme_God_Archbishop"
   },
   "021001": {
     "charName": "Ikaruga",
@@ -1238,7 +1647,9 @@
     "spine": "char021001",
     "cutscene": "cutscene_char021001",
     "dating": "",
-    "audio": "Char021001_BattleReady"
+    "audio": "Char021001_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Ikaruga_Noble_Flame"
   },
   "021101": {
     "charName": "Kyouka Uzen",
@@ -1246,7 +1657,9 @@
     "spine": "char021101",
     "cutscene": "cutscene_char021101",
     "dating": "",
-    "audio": "Char021101_BattleReady"
+    "audio": "Char021101_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Kyouka_Uzen_Eternal_Chains"
   },
   "021201": {
     "charName": "Tenka Izumo",
@@ -1254,7 +1667,9 @@
     "spine": "char021201",
     "cutscene": "cutscene_char021201",
     "dating": "",
-    "audio": "Char021201_BattleReady"
+    "audio": "Char021201_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Tenka_Izumo_Ame_no_Mitori"
   },
   "021291": {
     "charName": "Tenka Izumo",
@@ -1262,7 +1677,9 @@
     "spine": "char021291",
     "cutscene": "cutscene_char021291",
     "dating": "",
-    "audio": "Char021291_BattleReady"
+    "audio": "Char021291_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Tenka_Izumo_Special_Date"
   },
   "021301": {
     "charName": "Ren Yamashiro",
@@ -1270,7 +1687,9 @@
     "spine": "char021301",
     "cutscene": "cutscene_char021301",
     "dating": "",
-    "audio": "Char021301_BattleReady"
+    "audio": "Char021301_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Ren_Yamashiro_Lord_of_the_Cosmos"
   },
   "021391": {
     "charName": "Ren Yamashiro",
@@ -1278,7 +1697,9 @@
     "spine": "char021391",
     "cutscene": "cutscene_char021391",
     "dating": "",
-    "audio": "Char021391_BattleReady"
+    "audio": "Char021391_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Ren_Yamashiro_Role_Reversal"
   },
   "060301": {
     "charName": "Alec",
@@ -1302,7 +1723,9 @@
     "spine": "char060402",
     "cutscene": "cutscene_char060402",
     "dating": "",
-    "audio": "Char060402_BattleReady"
+    "audio": "Char060402_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Celia_Descendant_of_the_Great_Witch"
   },
   "060403": {
     "charName": "Celia",
@@ -1310,7 +1733,9 @@
     "spine": "char060403",
     "cutscene": "cutscene_char060403",
     "dating": "",
-    "audio": "Char060403_BattleReady"
+    "audio": "Char060403_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Celia_Masquerade_Bunny"
   },
   "060501": {
     "charName": "Anastasia",
@@ -1318,7 +1743,9 @@
     "spine": "char060501",
     "cutscene": "cutscene_char060501",
     "dating": "",
-    "audio": "Char060501_BattleReady"
+    "audio": "Char060501_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Anastasia_Gentle_Maid"
   },
   "060502": {
     "charName": "Anastasia",
@@ -1326,7 +1753,9 @@
     "spine": "char060502",
     "cutscene": "cutscene_char060502",
     "dating": "",
-    "audio": "Char060502_BattleReady"
+    "audio": "Char060502_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Anastasia_Fire_Graffiti"
   },
   "060601": {
     "charName": "Lecliss",
@@ -1334,7 +1763,9 @@
     "spine": "char060601",
     "cutscene": "cutscene_char060601",
     "dating": "",
-    "audio": "Char060601_BattleReady"
+    "audio": "Char060601_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Lecliss_Killer_Doll"
   },
   "060602": {
     "charName": "Lecliss",
@@ -1342,7 +1773,9 @@
     "spine": "char060602",
     "cutscene": "cutscene_char060602",
     "dating": "",
-    "audio": "Char060602_BattleReady"
+    "audio": "Char060602_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Lecliss_Android_Queen"
   },
   "060701": {
     "charName": "Rafina",
@@ -1350,7 +1783,9 @@
     "spine": "char060701",
     "cutscene": "cutscene_char060701",
     "dating": "",
-    "audio": "Char060701_BattleReady"
+    "audio": "Char060701_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Rafina_Steel_Engine"
   },
   "060702": {
     "charName": "Rafina",
@@ -1358,7 +1793,9 @@
     "spine": "char060702",
     "cutscene": "cutscene_char060702",
     "dating": "",
-    "audio": "Char060702_BattleReady"
+    "audio": "Char060702_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Rafina_Code_Name_A"
   },
   "060706": {
     "charName": "Rafina",
@@ -1366,7 +1803,9 @@
     "spine": "char060706",
     "cutscene": "cutscene_char060706",
     "dating": "",
-    "audio": "Char060706_BattleReady"
+    "audio": "Char060706_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Rafina_Game_Club"
   },
   "060801": {
     "charName": "Elise",
@@ -1374,7 +1813,9 @@
     "spine": "char060801",
     "cutscene": "cutscene_char060801",
     "dating": "",
-    "audio": "Char060801_BattleReady"
+    "audio": "Char060801_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Elise_Lovely_Lady"
   },
   "060802": {
     "charName": "Elise",
@@ -1383,7 +1824,25 @@
     "cutscene": "cutscene_char060802",
     "dating": "illust_dating5",
     "datingUsesTracks": true,
-    "audio": "Char060802_BattleReady"
+    "audio": "Char060802_BattleReady",
+    "cutsceneFolder": "cutscene/full_ultimate_Elise_Code_Name_O",
+    "cutsceneRuntimeVersion": "4.2",
+    "fatedGuestSceneId": "FG5_complete",
+    "fatedGuestSceneFile": "fg1060802.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "060804": {
     "charName": "Elise",
@@ -1391,7 +1850,9 @@
     "spine": "char060804",
     "cutscene": "cutscene_char060804",
     "dating": "",
-    "audio": "Char060804_BattleReady"
+    "audio": "Char060804_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Elise_Naive_Lady"
   },
   "061001": {
     "charName": "Helena",
@@ -1399,7 +1860,9 @@
     "spine": "char061001",
     "cutscene": "cutscene_char061001",
     "dating": "",
-    "audio": "Char061001_BattleReady"
+    "audio": "Char061001_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Helena_Top_Idol"
   },
   "061002": {
     "charName": "Helena",
@@ -1407,7 +1870,9 @@
     "spine": "char061002",
     "cutscene": "cutscene_char061002",
     "dating": "",
-    "audio": "Char061002_BattleReady"
+    "audio": "Char061002_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Helena_B_Rank_Idol"
   },
   "061003": {
     "charName": "Helena",
@@ -1415,7 +1880,9 @@
     "spine": "char061003",
     "cutscene": "cutscene_char061003",
     "dating": "",
-    "audio": "Char061003_BattleReady"
+    "audio": "Char061003_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Helena_Sunny_Inn_Hand"
   },
   "061092": {
     "charName": "Helena",
@@ -1423,7 +1890,9 @@
     "spine": "char061092",
     "cutscene": "cutscene_char061092_A",
     "dating": "",
-    "audio": "Char061092_BattleReady"
+    "audio": "Char061092_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Helena_Rising_Star"
   },
   "061101": {
     "charName": "Eleaneer",
@@ -1431,7 +1900,9 @@
     "spine": "char061101",
     "cutscene": "cutscene_char061101",
     "dating": "",
-    "audio": "Char061101_BattleReady"
+    "audio": "Char061101_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Eleaneer_Piercing_Magic_Bow"
   },
   "061102": {
     "charName": "Eleaneer",
@@ -1439,7 +1910,9 @@
     "spine": "char061102",
     "cutscene": "cutscene_char061102",
     "dating": "",
-    "audio": "Char061102_BattleReady"
+    "audio": "Char061102_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Eleaneer_B_Rank_Idol"
   },
   "061103": {
     "charName": "Eleaneer",
@@ -1447,7 +1920,9 @@
     "spine": "char061103",
     "cutscene": "cutscene_char061103",
     "dating": "",
-    "audio": "Char061103_BattleReady"
+    "audio": "Char061103_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Eleaneer_Shadow_Bunny"
   },
   "061302": {
     "charName": "Dalvi",
@@ -1456,7 +1931,25 @@
     "cutscene": "cutscene_char061302",
     "dating": "illust_dating20",
     "datingUsesTracks": true,
-    "audio": "Char061302_BattleReady"
+    "audio": "Char061302_BattleReady",
+    "cutsceneFolder": "cutscene/full_ultimate_Dalvi_Bright_Moon",
+    "cutsceneRuntimeVersion": "4.2",
+    "fatedGuestSceneId": "FG15_complete",
+    "fatedGuestSceneFile": "fg1061302.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "061305": {
     "charName": "Dalvi",
@@ -1464,7 +1957,9 @@
     "spine": "char061305",
     "cutscene": "cutscene_char061305",
     "dating": "",
-    "audio": "Char061305_BattleReady"
+    "audio": "Char061305_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Dalvi_Summer_Vacation"
   },
   "061306": {
     "charName": "Dalvi",
@@ -1472,7 +1967,9 @@
     "spine": "char061306",
     "cutscene": "cutscene_char061306",
     "dating": "",
-    "audio": "Char061306_BattleReady"
+    "audio": "Char061306_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Dalvi_Tricky_Lover"
   },
   "061392": {
     "charName": "Dalvi",
@@ -1480,7 +1977,9 @@
     "spine": "char061392",
     "cutscene": "cutscene_char061392",
     "dating": "",
-    "audio": "Char061392_BattleReady"
+    "audio": "Char061392_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Dalvi_Butterfly_Dream"
   },
   "061402": {
     "charName": "Zenith",
@@ -1488,7 +1987,9 @@
     "spine": "char061402",
     "cutscene": "cutscene_char061402",
     "dating": "",
-    "audio": "Char061402_BattleReady"
+    "audio": "Char061402_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Zenith_Robin_Hood"
   },
   "061404": {
     "charName": "Zenith",
@@ -1496,7 +1997,9 @@
     "spine": "char061404",
     "cutscene": "cutscene_char061404",
     "dating": "",
-    "audio": "Char061404_BattleReady"
+    "audio": "Char061404_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Zenith_Poolside_Guardian"
   },
   "061492": {
     "charName": "Zenith",
@@ -1506,7 +2009,39 @@
     "dating": "illust_dating12",
     "datingUsesTracks": true,
     "audio": "Char061492_BattleReady",
-    "runtimeVersion": "4.2"
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Zenith_Stranger_Bunny",
+    "runtimeVersion": "4.2",
+    "animationVersions": [
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "original",
+        "label": "Original"
+      }
+    ],
+    "fatedGuestSceneId": "FG1061492_complete",
+    "fatedGuestSceneFile": "fg1061492.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "062001": {
     "charName": "Andrew",
@@ -1554,7 +2089,9 @@
     "spine": "char065102",
     "cutscene": "cutscene_char065102",
     "dating": "",
-    "audio": "Char065102_BattleReady"
+    "audio": "Char065102_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Yuri_Whitebolt"
   },
   "065103": {
     "charName": "Yuri",
@@ -1562,7 +2099,9 @@
     "spine": "char065103",
     "cutscene": "cutscene_char065103",
     "dating": "",
-    "audio": "Char065103_BattleReady"
+    "audio": "Char065103_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Yuri_Comeback_Idol"
   },
   "065193": {
     "charName": "Yuri",
@@ -1572,7 +2111,39 @@
     "dating": "illust_dating21",
     "datingUsesTracks": true,
     "audio": "Char065193_BattleReady",
-    "runtimeVersion": "4.2"
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Yuri_Forever_Mascot",
+    "runtimeVersion": "4.2",
+    "animationVersions": [
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "original",
+        "label": "Original"
+      }
+    ],
+    "fatedGuestSceneId": "FG1065193_complete",
+    "fatedGuestSceneFile": "fg1065193.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "065802": {
     "charName": "Nartas",
@@ -1580,7 +2151,9 @@
     "spine": "char065802",
     "cutscene": "cutscene_char065802",
     "dating": "",
-    "audio": "Char065802_BattleReady"
+    "audio": "Char065802_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Nartas_Anonymous_Sage"
   },
   "066401": {
     "charName": "Angelica",
@@ -1588,7 +2161,9 @@
     "spine": "char066401",
     "cutscene": "cutscene_char066401",
     "dating": "",
-    "audio": "Char066401_BattleReady"
+    "audio": "Char066401_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Angelica_The_Fallen"
   },
   "066402": {
     "charName": "Angelica",
@@ -1596,7 +2171,9 @@
     "spine": "char066402",
     "cutscene": "cutscene_char066402",
     "dating": "",
-    "audio": "Char066402_BattleReady"
+    "audio": "Char066402_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Angelica_Pool_Party/spine-01"
   },
   "066403": {
     "charName": "Angelica",
@@ -1605,7 +2182,25 @@
     "cutscene": "cutscene_char066403",
     "dating": "illust_dating10",
     "datingUsesTracks": true,
-    "audio": "Char066403_BattleReady"
+    "audio": "Char066403_BattleReady",
+    "cutsceneFolder": "cutscene/full_ultimate_Angelica_Neon_Savior",
+    "cutsceneRuntimeVersion": "4.2",
+    "fatedGuestSceneId": "FG8_complete",
+    "fatedGuestSceneFile": "fg1066403.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "066801": {
     "charName": "Refithea",
@@ -1613,7 +2208,9 @@
     "spine": "char066801",
     "cutscene": "cutscene_char066801",
     "dating": "",
-    "audio": "Char066801_BattleReady"
+    "audio": "Char066801_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Refithea_The_Gluttonous"
   },
   "066802": {
     "charName": "Refithea",
@@ -1621,7 +2218,9 @@
     "spine": "char066802",
     "cutscene": "cutscene_char066802",
     "dating": "",
-    "audio": "Char066802_BattleReady"
+    "audio": "Char066802_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Refithea_Pure_White_Blessing"
   },
   "066802_c": {
     "charName": "Refithea",
@@ -1638,7 +2237,9 @@
     "spine": "char066803",
     "cutscene": "cutscene_char066803",
     "dating": "",
-    "audio": "Char066803_BattleReady"
+    "audio": "Char066803_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Refithea_Poolside_Fairy"
   },
   "066902": {
     "charName": "Glacia",
@@ -1646,7 +2247,9 @@
     "spine": "char066902",
     "cutscene": "cutscene_char066902",
     "dating": "",
-    "audio": "Char066902_BattleReady"
+    "audio": "Char066902_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Glacia_Alice"
   },
   "066906": {
     "charName": "Glacia",
@@ -1654,7 +2257,9 @@
     "spine": "char066906",
     "cutscene": "cutscene_char066906",
     "dating": "",
-    "audio": "Char066906_BattleReady"
+    "audio": "Char066906_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Glacia_Disciplinary_Committee"
   },
   "066907": {
     "charName": "Glacia",
@@ -1662,7 +2267,9 @@
     "spine": "char066907",
     "cutscene": "cutscene_char066907",
     "dating": "",
-    "audio": "Char066907_BattleReady"
+    "audio": "Char066907_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Glacia_Heavenly_Guardian_Successor"
   },
   "067002": {
     "charName": "Ventana",
@@ -1670,7 +2277,9 @@
     "spine": "char067002",
     "cutscene": "cutscene_char067002",
     "dating": "",
-    "audio": "Char067002_BattleReady"
+    "audio": "Char067002_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Ventana_Snow_White"
   },
   "067003": {
     "charName": "Ventana",
@@ -1678,7 +2287,9 @@
     "spine": "char067003",
     "cutscene": "cutscene_char067003",
     "dating": "",
-    "audio": "Char067003_BattleReady"
+    "audio": "Char067003_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Ventana_Comeback_Idol"
   },
   "067004": {
     "charName": "Ventana",
@@ -1687,7 +2298,25 @@
     "cutscene": "cutscene_char067004",
     "dating": "illust_dating15",
     "datingUsesTracks": true,
-    "audio": "Char067004_BattleReady"
+    "audio": "Char067004_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Ventana_Onsen_Practitioner",
+    "fatedGuestSceneId": "FG11_complete",
+    "fatedGuestSceneFile": "fg1067004.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "067101": {
     "charName": "Granhildr",
@@ -1695,7 +2324,9 @@
     "spine": "char067101",
     "cutscene": "cutscene_char067101",
     "dating": "",
-    "audio": "Char067101_BattleReady"
+    "audio": "Char067101_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Granhildr_The_Void"
   },
   "067102": {
     "charName": "Granhildr",
@@ -1703,7 +2334,9 @@
     "spine": "char067102",
     "cutscene": "cutscene_char067102",
     "dating": "",
-    "audio": "Char067102_BattleReady"
+    "audio": "Char067102_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Granhildr_Comeback_Idol"
   },
   "067103": {
     "charName": "Granhildr",
@@ -1711,7 +2344,9 @@
     "spine": "char067103",
     "cutscene": "cutscene_char067103",
     "dating": "",
-    "audio": "Char067103_BattleReady"
+    "audio": "Char067103_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Granhildr_Boo_Ghost"
   },
   "067104": {
     "charName": "Granhildr",
@@ -1720,7 +2355,25 @@
     "cutscene": "cutscene_char067104",
     "dating": "illust_dating19",
     "datingUsesTracks": true,
-    "audio": "Char067104_BattleReady"
+    "audio": "Char067104_BattleReady",
+    "cutsceneFolder": "cutscene/full_ultimate_Granhildr_Combat_Medic",
+    "cutsceneRuntimeVersion": "4.2",
+    "fatedGuestSceneId": "FG14_complete",
+    "fatedGuestSceneFile": "fg1067104.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "067201": {
     "charName": "Venaka",
@@ -1728,7 +2381,9 @@
     "spine": "char067201",
     "cutscene": "cutscene_char067201",
     "dating": "",
-    "audio": "Char067201_BattleReady"
+    "audio": "Char067201_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Venaka_DJ"
   },
   "067202": {
     "charName": "Venaka",
@@ -1736,7 +2391,9 @@
     "spine": "char067202",
     "cutscene": "cutscene_char067202",
     "dating": "",
-    "audio": "Char067202_BattleReady"
+    "audio": "Char067202_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Venaka_Wind_Dancer"
   },
   "067301": {
     "charName": "Levia",
@@ -1744,7 +2401,9 @@
     "spine": "char067301",
     "cutscene": "cutscene_char067301",
     "dating": "",
-    "audio": "Char067301_BattleReady"
+    "audio": "Char067301_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Levia_Track_and_Field_Captain"
   },
   "067302": {
     "charName": "Levia",
@@ -1752,7 +2411,9 @@
     "spine": "char067302",
     "cutscene": "cutscene_char067302",
     "dating": "",
-    "audio": "Char067302_BattleReady"
+    "audio": "Char067302_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Levia_Night_of_Jealousy"
   },
   "067303": {
     "charName": "Levia",
@@ -1760,7 +2421,9 @@
     "spine": "char067303",
     "cutscene": "cutscene_char067303",
     "dating": "",
-    "audio": "Char067303_BattleReady"
+    "audio": "Char067303_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Levia_Overheat"
   },
   "067401": {
     "charName": "Michaela",
@@ -1768,7 +2431,9 @@
     "spine": "char067401",
     "cutscene": "cutscene_char067401",
     "dating": "",
-    "audio": "Char067401_BattleReady"
+    "audio": "Char067401_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Michaela_Beachside_Justice"
   },
   "067402": {
     "charName": "Michaela",
@@ -1776,7 +2441,9 @@
     "spine": "char067402",
     "cutscene": "cutscene_char067402",
     "dating": "",
-    "audio": "Char067402_BattleReady"
+    "audio": "Char067402_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Michaela_Queen_of_Signatures"
   },
   "067403": {
     "charName": "Michaela",
@@ -1784,7 +2451,9 @@
     "spine": "char067403",
     "cutscene": "cutscene_char067403",
     "dating": "",
-    "audio": "Char067403_BattleReady"
+    "audio": "Char067403_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Michaela_Acting_Archbishop"
   },
   "067491": {
     "charName": "Michaela",
@@ -1792,7 +2461,9 @@
     "spine": "char067491",
     "cutscene": "cutscene_char067491",
     "dating": "",
-    "audio": "Char067491_BattleReady"
+    "audio": "Char067491_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Michaela_True_Liberation"
   },
   "067502": {
     "charName": "Luvencia",
@@ -1800,7 +2471,9 @@
     "spine": "char067502",
     "cutscene": "cutscene_char067502",
     "dating": "",
-    "audio": "Char067502_BattleReady"
+    "audio": "Char067502_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Luvencia_Deal_Snatcher"
   },
   "067503": {
     "charName": "Luvencia",
@@ -1808,7 +2481,9 @@
     "spine": "char067503",
     "cutscene": "cutscene_char067503",
     "dating": "",
-    "audio": "Char067503_BattleReady"
+    "audio": "Char067503_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Luvencia_Wild_Dog"
   },
   "067504": {
     "charName": "Luvencia",
@@ -1816,7 +2491,9 @@
     "spine": "char067504",
     "cutscene": "cutscene_char067504",
     "dating": "",
-    "audio": "Char067504_BattleReady"
+    "audio": "Char067504_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Luvencia_Ocean_Vanguard"
   },
   "067601": {
     "charName": "Wilhelmina",
@@ -1824,7 +2501,9 @@
     "spine": "char067601",
     "cutscene": "cutscene_char067601",
     "dating": "",
-    "audio": "Char067601_BattleReady"
+    "audio": "Char067601_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Wilhelmina_Iron_Monarch"
   },
   "067603": {
     "charName": "Wilhelmina",
@@ -1833,7 +2512,25 @@
     "cutscene": "cutscene_char067603",
     "dating": "illust_dating6",
     "datingUsesTracks": true,
-    "audio": "Char067603_BattleReady"
+    "audio": "Char067603_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Wilhelmina_Water_Park_Queen",
+    "fatedGuestSceneId": "FG6_complete",
+    "fatedGuestSceneFile": "fg1067603.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "067604": {
     "charName": "Wilhelmina",
@@ -1841,7 +2538,9 @@
     "spine": "char067604",
     "cutscene": "cutscene_char067604",
     "dating": "",
-    "audio": "Char067604_BattleReady"
+    "audio": "Char067604_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Wilhelmina_Frozen_Queen"
   },
   "067701": {
     "charName": "Granadair",
@@ -1849,7 +2548,9 @@
     "spine": "char067701",
     "cutscene": "cutscene_char067701",
     "dating": "",
-    "audio": "Char067701_BattleReady"
+    "audio": "Char067701_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Granadair_Shrine_Maiden_of_Purification"
   },
   "067702": {
     "charName": "Granadair",
@@ -1857,7 +2558,9 @@
     "spine": "char067702",
     "cutscene": "cutscene_char067702",
     "dating": "",
-    "audio": "Char067702_BattleReady"
+    "audio": "Char067702_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Granadair_Queen_of_Gluttis"
   },
   "067801": {
     "charName": "Mamonir",
@@ -1865,7 +2568,9 @@
     "spine": "char067801",
     "cutscene": "cutscene_char067801",
     "dating": "",
-    "audio": "Char067801_BattleReady"
+    "audio": "Char067801_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Mamonir_Night_of_Death"
   },
   "067803": {
     "charName": "Mamonir",
@@ -1873,7 +2578,9 @@
     "spine": "char067803",
     "cutscene": "cutscene_char067803",
     "dating": "",
-    "audio": "Char067803_BattleReady"
+    "audio": "Char067803_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Mamonir_Miracle_Marine/spine-01"
   },
   "067901": {
     "charName": "Aquila",
@@ -1881,7 +2588,9 @@
     "spine": "char067901",
     "cutscene": "cutscene_char067901",
     "dating": "",
-    "audio": "Char067901_BattleReady"
+    "audio": "Char067901_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Aquila_Savage_Warrior"
   },
   "067902": {
     "charName": "Aquila",
@@ -1895,7 +2604,25 @@
       "illust_dating22_1",
       "illust_dating22_2"
     ],
-    "datingUsesTracks": true
+    "datingUsesTracks": true,
+    "cutsceneFolder": "cutscene/full_ultimate_Aquila_Sealed_Desires",
+    "cutsceneRuntimeVersion": "4.2",
+    "fatedGuestSceneId": "FG16_complete",
+    "fatedGuestSceneFile": "fg1067902.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "ellin": {
     "charName": "Elin",
@@ -1919,7 +2646,9 @@
     "spine": "char001297",
     "cutscene": "cutscene_char001297",
     "dating": "",
-    "audio": "Char001297_BattleReady"
+    "audio": "Char001297_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Liatris_Sweet_Temptation"
   },
   "068001": {
     "charName": "Valze",
@@ -1927,7 +2656,9 @@
     "spine": "char068001",
     "cutscene": "cutscene_char068001",
     "dating": "",
-    "audio": "Char068001_BattleReady"
+    "audio": "Char068001_BattleReady",
+    "cutsceneRuntimeVersion": "4.2",
+    "cutsceneFolder": "cutscene/full_ultimate_Valze_Night_of_Betrayal"
   },
   "003502": {
     "charName": "Justia",
@@ -1936,8 +2667,24 @@
     "cutscene": "cutscene_char003502",
     "dating": "",
     "icon": "003502",
-    "audio": "",
-    "assetFolder": "Justia_Pure_Sacred_Santa"
+    "audio": "Char003502_BattleReady",
+    "assetFolder": "Justia_Pure_Sacred_Santa",
+    "cutsceneFolder": "cutscene/full_ultimate_Justia_Pure_Sacred_Santa",
+    "cutsceneRuntimeVersion": "4.2",
+    "animationVersions": [
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "original",
+        "label": "Original"
+      }
+    ]
   },
   "003694": {
     "charName": "Olivier",
@@ -1946,7 +2693,23 @@
     "cutscene": "cutscene_char003694",
     "dating": "",
     "icon": "003694",
-    "audio": ""
+    "audio": "Char003694_BattleReady",
+    "cutsceneFolder": "cutscene/full_ultimate_Olivier_Magical_Winter/spine-01",
+    "cutsceneRuntimeVersion": "4.2",
+    "animationVersions": [
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "original",
+        "label": "Original"
+      }
+    ]
   },
   "067592": {
     "charName": "Luvencia",
@@ -1955,12 +2718,44 @@
     "cutscene": "cutscene_char067592",
     "dating": "illust_dating23_1",
     "icon": "067592",
-    "audio": "",
+    "audio": "Char067592_BattleReady",
+    "cutsceneFolder": "cutscene/full_ultimate_Luvencia_Override_Santa",
+    "cutsceneRuntimeVersion": "4.2",
     "datingVariants": [
       "illust_dating23_1",
       "illust_dating23_2"
     ],
-    "datingUsesTracks": true
+    "datingUsesTracks": true,
+    "animationVersions": [
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "original",
+        "label": "Original"
+      }
+    ],
+    "fatedGuestSceneId": "FG1067592_complete",
+    "fatedGuestSceneFile": "fg1067592.json",
+    "fatedGuestVersions": [
+      {
+        "id": "original",
+        "label": "Original"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      }
+    ]
   },
   "067804": {
     "charName": "Mamonir",
@@ -1969,6 +2764,31 @@
     "cutscene": "cutscene_char067804",
     "dating": "",
     "icon": "067804",
+    "audio": "Char067804_BattleReady",
+    "cutsceneFolder": "cutscene/full_ultimate_Mamonir_Miracle_Santa/spine-01",
+    "cutsceneRuntimeVersion": "4.2",
+    "animationVersions": [
+      {
+        "id": "uncensored",
+        "label": "Uncensored"
+      },
+      {
+        "id": "one-store",
+        "label": "One Store"
+      },
+      {
+        "id": "original",
+        "label": "Original"
+      }
+    ]
+  },
+  "068002": {
+    "charName": "Valze",
+    "costumeName": "Ace Hunter",
+    "assetFolder": "Ace_Hunter_Valze",
+    "spine": "char068002",
+    "cutscene": "",
+    "dating": "",
     "audio": ""
   }
 }
