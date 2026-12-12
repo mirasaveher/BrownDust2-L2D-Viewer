@@ -1,4 +1,4 @@
-name: Fix luvencia prestige skin
+name: Deploy BrownDust2 L2D Viewer
 
 on:
   push:
@@ -29,12 +29,10 @@ jobs:
       - name: Install dependencies
         run: npm install
 
-      - name: Configure Pages path
-        run: |
-          sed -i "s|base: '/'|base: '/BrownDust2-L2D-Viewer/'|" vite.config.mjs
-
       - name: Build site
         run: npm run build
+        env:
+          VITE_BASE_PATH: /BrownDust2-L2D-Viewer/
 
       - name: Configure SPA fallback
         run: cp dist/index.html dist/404.html
