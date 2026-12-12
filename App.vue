@@ -333,7 +333,7 @@ async function claimAllCoupons() {
     couponClaiming.value = false
   }
 }
-const assetBaseUrl = import.meta.env.BASE_URL
+const assetBaseUrl = import.meta.env.VITE_ASSET_BASE_URL || import.meta.env.BASE_URL
 function getCharacterFolderName(character, id) {
   if (id === 'ellin') return 'Ellin'
   if (character.assetFolder) return character.assetFolder
