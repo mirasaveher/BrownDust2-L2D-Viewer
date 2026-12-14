@@ -82,35 +82,46 @@ const fatedGuestAnimationOptions = computed(() => {
     return null
   }
   const suffix = version === 'one-store' ? '_v2' : version === 'uncensored' ? '_v3' : ''
-  const optionsById = new Map()
+  const animationsByDisplayName = new Map()
+
+  // Keep versioned Spine names separate until the selected version is known.
+  // Normalizing names before choosing a candidate made loop/motion/mix variants
+  // collapse to whichever version happened to be enumerated first.
   for (const item of available) {
     const rawName = String(item.name || '')
     const displayName = rawName.replace(/_v[23]$/i, '')
     if (!/^(?:idle\d+|mix\d+_.+|motion\d+_.+|loop)$/i.test(displayName)) continue
-    if (['idle1', 'idle2'].includes(displayName) && rawName !== `${displayName}${suffix}`) continue
+    if (!animationsByDisplayName.has(displayName)) animationsByDisplayName.set(displayName, [])
+    animationsByDisplayName.get(displayName).push(item)
+  }
+
+  const optionsById = new Map()
+  for (const [displayName, candidates] of animationsByDisplayName) {
+    // Prefer the selected version's exact animation. Unversioned animations
+    // are shared assets and are used only when that version has no override.
+    const item = candidates.find(candidate => candidate.name === `${displayName}${suffix}`)
+      || candidates.find(candidate => candidate.name === displayName)
+    if (!item) continue
+
     const stage = stageFor(displayName)
-    // Resolve the stage's idle animation on the component that actually owns
-    // this animation. Yuri and Zenith keep all stages in spine-0, while
-    // Luvencia splits later stages into spine-1.
-    const idleCandidates = stage
-      ? [...new Set([`idle${stage}${suffix}`, `idle${stage}`])]
-      : []
-    const stageIdleName = idleCandidates.find(name =>
-      available.some(candidate => candidate.componentId === item.componentId && candidate.name === name)
-    ) || ''
-    if (stage && !stageIdleName) continue
-    const idleName = displayName.startsWith('mix') ? stageIdleName : ''
-    if (!optionsById.has(displayName)) {
-      optionsById.set(displayName, {
-        id: displayName,
-        name: rawName,
-        label: displayName,
-        stage,
-        componentId: item.componentId,
-        idleName,
-        stageIdleName,
-      })
-    }
+    // Resolve the stage idle on the component that owns the selected animation.
+    // Prefer the same version, then use an unversioned shared idle if available.
+    const idleName = stage
+      ? [`idle${stage}${suffix}`, `idle${stage}`].find(name =>
+          available.some(candidate => candidate.componentId === item.componentId && candidate.name === name)
+        ) || ''
+      : ''
+    if (stage && !idleName) continue
+
+    optionsById.set(displayName, {
+      id: displayName,
+      name: item.name,
+      label: displayName,
+      stage,
+      componentId: item.componentId,
+      idleName: displayName.startsWith('mix') ? idleName : '',
+      stageIdleName: idleName,
+    })
   }
   return [...optionsById.values()].sort((a, b) => (a.stage ?? 99) - (b.stage ?? 99) || a.id.localeCompare(b.id, undefined, { numeric: true }))
 })
