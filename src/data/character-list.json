@@ -346,14 +346,6 @@
     "dating": "",
     "audio": ""
   },
-  "400064": {
-    "charName": "Casual Valze (Npc)",
-    "costumeName": "",
-    "spine": "npc400064",
-    "cutscene": "",
-    "dating": "",
-    "audio": ""
-  },
   "400070": {
     "charName": "Nekyndalia (Npc)",
     "costumeName": "",
@@ -2784,8 +2776,8 @@
   },
   "068002": {
     "charName": "Valze",
-    "costumeName": "Ace Hunter",
-    "assetFolder": "Ace_Hunter_Valze",
+    "costumeName": "Dominant Santa",
+    "assetFolder": "Dominant_Santa_Valze",
     "spine": "char068002",
     "cutscene": "",
     "dating": "",

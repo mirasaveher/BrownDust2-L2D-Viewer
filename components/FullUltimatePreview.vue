@@ -5,8 +5,8 @@ import { createNativeFullUltimateRuntime } from '../src/animation-runtime/full-u
 import { createNativeFatedGuestRuntime } from '../src/animation-runtime/fated-guest-runtime.js'
 import { resolvePublicFinalUrl } from '../src/utils/public-final-url.js'
 
-const props = defineProps({ characterId: { type: String, default: '' }, cutsceneId: { type: String, default: '' }, sceneId: { type: String, default: '' }, scenePath: { type: String, default: '' }, sceneDocumentId: { type: String, default: '' }, sceneLabel: { type: String, default: '' }, versionScenePaths: { type: Object, default: () => ({}) }, assetBaseUrl: { type: String, default: '' }, supportsAnimationVersions: { type: Boolean, default: false }, animationVersion: { type: String, default: 'uncensored' }, initialAudioLanguage: { type: String, default: 'JP' }, volume: { type: Number, default: 1 }, fatedGuestMode: { type: Boolean, default: false }, fatedGuestAnimation: { type: Object, default: null }, layerPickMode: { type: Boolean, default: false } })
-const emit = defineEmits(['layers', 'animations', 'audio-language', 'zoom', 'pick-layer', 'screenshot-request', 'volume-change', 'mute-toggle', 'loading', 'loading-progress', 'ready', 'error'])
+const props = defineProps({ characterId: { type: String, default: '' }, cutsceneId: { type: String, default: '' }, sceneId: { type: String, default: '' }, scenePath: { type: String, default: '' }, sceneDocumentId: { type: String, default: '' }, sceneLabel: { type: String, default: '' }, versionScenePaths: { type: Object, default: () => ({}) }, assetBaseUrl: { type: String, default: '' }, supportsAnimationVersions: { type: Boolean, default: false }, animationVersion: { type: String, default: 'uncensored' }, initialAudioLanguage: { type: String, default: 'JP' }, volume: { type: Number, default: 1 }, fatedGuestMode: { type: Boolean, default: false }, fatedGuestAnimation: { type: Object, default: null }, animationNavigationEnabled: { type: Boolean, default: false }, previousAnimationAvailable: { type: Boolean, default: false }, nextAnimationAvailable: { type: Boolean, default: false }, layerPickMode: { type: Boolean, default: false } })
+const emit = defineEmits(['layers', 'animations', 'audio-language', 'zoom', 'pick-layer', 'screenshot-request', 'volume-change', 'mute-toggle', 'previous-animation', 'next-animation', 'loading', 'loading-progress', 'ready', 'error'])
 const catalog = ref([])
 const selectedId = ref('')
 const scene = ref(null)
@@ -433,9 +433,9 @@ onBeforeUnmount(() => {
     </div>
     <div class="player-bar">
       <div class="player-controls">
-        <button class="icon-button" :aria-label="'Previous animation'" title="Previous animation" disabled><ChevronLeft :size="17" /></button>
+        <button class="icon-button" :aria-label="'Previous animation'" title="Previous animation" :disabled="!props.animationNavigationEnabled || !props.previousAnimationAvailable" @click="emit('previous-animation')"><ChevronLeft :size="17" /></button>
         <button class="play-button" :aria-label="playing ? 'Pause' : 'Play'" :disabled="!runtime" @click="togglePlayback"><Pause v-if="playing" :size="17" /><Play v-else :size="17" /></button>
-        <button class="icon-button" :aria-label="'Next animation'" title="Next animation" disabled><ChevronRight :size="17" /></button>
+        <button class="icon-button" :aria-label="'Next animation'" title="Next animation" :disabled="!props.animationNavigationEnabled || !props.nextAnimationAvailable" @click="emit('next-animation')"><ChevronRight :size="17" /></button>
         <span class="timecode">{{ props.fatedGuestMode ? (props.fatedGuestAnimation?.label || '') : (selected?.label || props.sceneLabel || 'Full Ultimate') }}</span>
       </div>
       <div class="timeline-group">
