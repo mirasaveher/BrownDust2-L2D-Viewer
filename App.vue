@@ -38,6 +38,9 @@ const uiRu = {
 'Added support for accessory animations and a dedicated Accessories category.':'Добавлена поддержка анимаций аксессуаров и отдельная категория Accessories.','Completely redesigned layer display and visibility controls.':'Полностью переработана система отображения слоёв и управления их видимостью.','Introduced a fully responsive mobile version with touch gestures, streamlined navigation, and a dedicated fullscreen mode.':'Добавлена полноценная мобильная версия с адаптированным интерфейсом, управлением жестами, удобной навигацией и полноэкранным режимом.','Added a coupon center for redeeming available codes, including one-click activation of all listed coupons.':'Добавлен центр активации промокодов с возможностью активировать все доступные коды одним нажатием.','Added Russian interface localization.':'Добавлена русская локализация интерфейса.','Improved the interface, filters, navigation, and animation browsing experience.':'Улучшены интерфейс, фильтры, навигация и просмотр анимаций.','Show':'Показать','Hide':'Скрыть','This workspace is ready for your character and animation assets.':'Здесь будут храниться ассеты персонажей и анимаций.','Your library starts here':'Ваша библиотека начинается здесь','Your collections starts here':'Ваши коллекции начинаются здесь','Import compatible files and they will appear in this workspace.':'Импортируйте совместимые файлы — они появятся здесь.'
 };
 uiRu['Improved client-side routing for more reliable navigation between viewer sections.'] = 'Улучшена клиентская маршрутизация для более стабильной навигации между разделами просмотрщика.';
+uiRu['Added a new costume: Dominant Santa Valze.'] = 'Добавлен новый костюм: Dominant Santa Valze.';
+uiRu['Added new special skins: Ace Hunter Valze, Miracle Present Palette.'] = 'Добавлены новые специальные образы: Ace Hunter Valze и Miracle Present Palette.';
+uiRu['Added a new Fated Guest: Shadow Bunny Eleaneer.'] = 'Добавлен новый Судьбоносный гость: Shadow Bunny Eleaneer.';
 const locale = ref((() => { try { return window.localStorage.getItem('browndust2-l2d-viewer-locale') === 'ru' ? 'ru' : 'en' } catch { return 'en' } })());
 const t = (key) => key === 'Interface language' ? (locale.value === 'ru' ? (uiRu[key] || 'ЯЗЫК ИНТЕРФЕЙСА') : 'INTERFACE LANGUAGE') : locale.value === 'ru' ? (uiRu[key] || key) : key;
 const russianCountForms = {
@@ -384,7 +387,7 @@ const desktopUndoLayerButtonRef = ref(null)
 const mobileUndoLayerButtonRef = ref(null)
 const layerPickMode = ref(false)
 const sortBy = ref('name-asc')
-const selectedCharacter = ref('003502')
+const selectedCharacter = ref('068003')
 const characterOpened = ref(false)
 const activeSpineSet = ref('character')
 const datingAnimationSets = ref({})
@@ -1490,7 +1493,7 @@ onBeforeUnmount(() => {
                 <SpinePreview :files="spineFiles" :asset-base="activeAssetBase" :runtime-version="selectedCharacterData.cutsceneRuntimeVersion" :animation="previewAnimation" :skin="selectedSkin" :composites="activeComposites" :playing="false" :loop="true" :scale="100" :speed="1" :show-loading="false" @animations="onAnimations" @skins="onSkins" @error="onSpineError" />
               </div>
               <div v-if="activePreviewMode === 'spine' && activeSpineSet === 'dating' && datingPreloadAssetBase" style="position:fixed;left:-10000px;top:0;width:640px;height:480px;opacity:0;pointer-events:none;z-index:-1" aria-hidden="true">
-                <SpinePreview :asset-base="datingPreloadAssetBase" animation="" :dating-tracks="true" :playing="false" :loop="true" :scale="100" :speed="1" @animations="onDatingPreloadAnimations" />
+                <SpinePreview :asset-base="datingPreloadAssetBase" :runtime-version="selectedCharacterData.datingRuntimeVersion || selectedCharacterData.cutsceneRuntimeVersion" animation="" :dating-tracks="true" :playing="false" :loop="true" :scale="100" :speed="1" @animations="onDatingPreloadAnimations" />
               </div>
               <div v-if="assetLoading" class="stage-loading-indicator" :class="{ 'is-indeterminate': assetLoadingProgress == null }">
                 <span class="stage-loading-label">{{ t('Loading...') }}</span>
@@ -1582,7 +1585,15 @@ onBeforeUnmount(() => {
         <div class="changelog-content">
           <div class="changelog-scroll-area">
             <article class="changelog-entry">
-              <div class="changelog-entry-meta"><time datetime="2026-12-12">12/12/2026</time><span class="changelog-new-badge">NEW</span></div>
+              <div class="changelog-entry-meta"><time datetime="2026-12-17">17/12/2026</time><span class="changelog-new-badge">NEW</span></div>
+              <div class="changelog-entry-copy">
+                <p>{{ t('Added a new costume: Dominant Santa Valze.') }}</p>
+                <p>{{ t('Added new special skins: Ace Hunter Valze, Miracle Present Palette.') }}</p>
+                <p>{{ t('Added a new Fated Guest: Shadow Bunny Eleaneer.') }}</p>
+              </div>
+            </article>
+            <article class="changelog-entry">
+              <div class="changelog-entry-meta"><time datetime="2026-12-12">12/12/2026</time></div>
               <div class="changelog-entry-copy">
                 <p>{{ t('Added voice lines for Sacred Justia, Miracle Santa Mamonir, Override Santa Luvencia, Forever Mascot Yuri, Stranger Bunny Zenith, and Magical Winter Olivier, with JP/KR options and additional Japanese voice support for eligible costumes.') }}</p>
                 <p>{{ t('Fixed Full Ultimate scene rendering, colors, overlays, screenshot capture, and audio switching.') }}</p>
