@@ -1,0 +1,39 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": -5525067123657202301
+  },
+  "m_Name": "illust_dating24_1_Atlas",
+  "textureLoadingMode": 0,
+  "onDemandTextureLoader": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "atlasFile": {
+    "m_FileID": 0,
+    "m_PathID": -7554430369168506212
+  },
+  "materials": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 4823277191051241359
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3165004436008970290
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1686869434271521013
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4338783744312750113
+    }
+  ]
+}

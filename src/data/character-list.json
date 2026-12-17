@@ -1911,10 +1911,16 @@
     "costumeName": "Shadow Bunny",
     "spine": "char061103",
     "cutscene": "cutscene_char061103",
-    "dating": "",
+    "dating": "illust_dating24_1",
     "audio": "Char061103_BattleReady",
     "cutsceneRuntimeVersion": "4.2",
-    "cutsceneFolder": "cutscene/full_ultimate_Eleaneer_Shadow_Bunny"
+    "cutsceneFolder": "cutscene/full_ultimate_Eleaneer_Shadow_Bunny",
+    "datingVariants": [
+      "illust_dating24_1",
+      "illust_dating24_2"
+    ],
+    "datingUsesTracks": true,
+    "datingRuntimeVersion": "4.2"
   },
   "061302": {
     "charName": "Dalvi",
@@ -2777,10 +2783,30 @@
   "068002": {
     "charName": "Valze",
     "costumeName": "Dominant Santa",
-    "assetFolder": "Dominant_Santa_Valze",
     "spine": "char068002",
-    "cutscene": "",
+    "cutscene": "cutscene_char068002",
     "dating": "",
-    "audio": ""
+    "audio": "",
+    "assetFolder": "Valze_Dominant_Santa",
+    "cutsceneRuntimeVersion": "4.2"
+  },
+  "068003": {
+    "charName": "Valze",
+    "costumeName": "Ace Hunter",
+    "spine": "char068092",
+    "cutscene": "cutscene_char068092",
+    "dating": "",
+    "icon": "068092",
+    "audio": "",
+    "cutsceneRuntimeVersion": "4.2"
+  },
+  "004292": {
+    "charName": "Palette",
+    "costumeName": "Miracle Present",
+    "spine": "char004292",
+    "cutscene": "cutscene_char004292",
+    "dating": "",
+    "audio": "",
+    "cutsceneRuntimeVersion": "4.2"
   }
 }
