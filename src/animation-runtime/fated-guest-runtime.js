@@ -1,11 +1,70 @@
 import * as PIXI from 'pixi.js'
-import { Spine, SpineTexture, TextureAtlas, AtlasAttachmentLoader, BinaryInput, SkeletonBinary, SkeletonJson } from '@esotericsoftware/spine-pixi-v7'
+import { Bone, Inherit, MathUtils, Spine, SpineTexture, TextureAtlas, AtlasAttachmentLoader, BinaryInput, SkeletonBinary, SkeletonJson } from '@esotericsoftware/spine-pixi-v7'
 import { resolvePublicFinalUrl } from '../utils/public-final-url.js'
 
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v))
 const tint = color => color ? ((Math.round(color.r * 255) << 16) | (Math.round(color.g * 255) << 8) | Math.round(color.b * 255)) : 0xffffff
 const lerp = (a, b, t) => a + (b - a) * t
 const resolveUrl = (url, base) => resolvePublicFinalUrl(url, base)
+
+// Match the Spine 4.2 applied-transform correction used by the working Nebris
+// implementation. It is required for NoScale bones when the Unity parent node
+// applies a non-unit scale to the whole skeleton.
+const originalBoneUpdateAppliedTransform = Bone.prototype.updateAppliedTransform
+function updateNebrisAppliedTransform() {
+  const parent = this.parent
+  const skeleton = this.skeleton
+  if (
+    !parent ||
+    (this.inherit !== Inherit.NoScale && this.inherit !== Inherit.NoScaleOrReflection) ||
+    (skeleton.scaleX === 1 && skeleton.scaleY === 1)
+  ) {
+    originalBoneUpdateAppliedTransform.call(this)
+    return
+  }
+  const parentDeterminant = parent.a * parent.d - parent.b * parent.c
+  const dx = this.worldX - parent.worldX
+  const dy = this.worldY - parent.worldY
+  this.ax = (parent.d * dx - parent.b * dy) / parentDeterminant
+  this.ay = (parent.a * dy - parent.c * dx) / parentDeterminant
+  const cosine = MathUtils.cosDeg(this.rotation)
+  const sine = MathUtils.sinDeg(this.rotation)
+  let axisX = (parent.a * cosine + parent.b * sine) / skeleton.scaleX
+  let axisY = (parent.c * cosine + parent.d * sine) / skeleton.scaleY
+  const length = Math.sqrt(axisX * axisX + axisY * axisY)
+  const inverseLength = length > 0.00001 ? 1 / length : length
+  axisX *= inverseLength
+  axisY *= inverseLength
+  let perpendicularLength = Math.sqrt(axisX * axisX + axisY * axisY)
+  if (this.inherit === Inherit.NoScale && (parentDeterminant < 0) !== ((skeleton.scaleX < 0) !== (skeleton.scaleY < 0)))
+    perpendicularLength = -perpendicularLength
+  const perpendicularAngle = Math.PI / 2 + Math.atan2(axisY, axisX)
+  const a = axisX * skeleton.scaleX
+  const b = Math.cos(perpendicularAngle) * perpendicularLength * skeleton.scaleX
+  const c = axisY * skeleton.scaleY
+  const d = Math.sin(perpendicularAngle) * perpendicularLength * skeleton.scaleY
+  const determinant = a * d - b * c
+  const localA = (d * this.a - b * this.c) / determinant
+  const localB = (d * this.b - b * this.d) / determinant
+  const localC = (a * this.c - c * this.a) / determinant
+  const localD = (a * this.d - c * this.b) / determinant
+  this.ashearX = 0
+  this.ascaleX = Math.sqrt(localA * localA + localC * localC)
+  if (this.ascaleX > 0.0001) {
+    const localDeterminant = localA * localD - localB * localC
+    this.ascaleY = localDeterminant / this.ascaleX
+    this.ashearY = -Math.atan2(localA * localB + localC * localD, localDeterminant) * MathUtils.radDeg
+    this.arotation = Math.atan2(localC, localA) * MathUtils.radDeg
+  } else {
+    this.ascaleX = 0
+    this.ascaleY = Math.sqrt(localB * localB + localD * localD)
+    this.ashearY = 0
+    this.arotation = 90 - Math.atan2(localD, localB) * MathUtils.radDeg
+  }
+}
+function applyNebrisAppliedTransformCorrection(skeleton) {
+  for (const bone of skeleton.bones) bone.updateAppliedTransform = updateNebrisAppliedTransform
+}
 
 // Share decoded audio between animation/version switches with a bounded LRU.
 const sharedAudioBuffers = new Map()
@@ -515,11 +574,27 @@ export async function createNativeFatedGuestRuntime(host, scene, options = {}) {
               }
             }
             display = new Spine(skeletonData, { autoUpdate: false })
-            display.scale.set((layout.referencePixelsPerUnit || 1) * (component.renderScale || 1))
+            const baseDisplayScale = (layout.referencePixelsPerUnit || 1) * (component.renderScale || 1)
+            // Unity scales the child Spine skeleton through its parent transform.
+            // Keep that scale in the Spine skeleton as well, so NoScale bones are
+            // evaluated in the same coordinate space; compensate the Pixi display
+            // scale to preserve the original on-screen size.
+            let inheritedScaleX = 1, inheritedScaleY = 1
+            let ancestor = raw
+            while (ancestor) {
+              const ancestorLayout = activeLayouts.get(ancestor.id) || ancestor.layout
+              inheritedScaleX *= ancestorLayout?.scale?.x ?? 1
+              inheritedScaleY *= ancestorLayout?.scale?.y ?? 1
+              ancestor = ancestor.parentId == null ? null : nodes.get(ancestor.parentId)?.raw
+            }
+            if (!Number.isFinite(inheritedScaleX) || Math.abs(inheritedScaleX) < 1e-8) inheritedScaleX = 1
+            if (!Number.isFinite(inheritedScaleY) || Math.abs(inheritedScaleY) < 1e-8) inheritedScaleY = 1
+            display.scale.set(baseDisplayScale / inheritedScaleX, baseDisplayScale / inheritedScaleY)
             if (component.skin) display.skeleton.setSkinByName(component.skin)
             display.skeleton.setSlotsToSetupPose()
-            display.skeleton.scaleX = component.flipX ? -1 : 1
-            display.skeleton.scaleY = component.flipY ? -1 : 1
+            display.skeleton.scaleX = inheritedScaleX * (component.flipX ? -1 : 1)
+            display.skeleton.scaleY = inheritedScaleY * (component.flipY ? -1 : 1)
+            applyNebrisAppliedTransformCorrection(display.skeleton)
             display.state.timeScale = component.timeScale ?? 1
             display.state.data.defaultMix = media.defaultMixSeconds || 0
             for (const mix of media.mixes || []) display.state.data.setMix(mix.from, mix.to, mix.seconds)
@@ -952,9 +1027,9 @@ export async function createNativeFatedGuestRuntime(host, scene, options = {}) {
             entry.alpha = selected.alpha ?? 1
             entry.timeScale = Number.isFinite(Number(selected.speed)) ? Number(selected.speed) : 1
             if (selected.thresholds) {
-              entry.attachmentThreshold = selected.thresholds.attachment ?? 0
+              entry.mixAttachmentThreshold = selected.thresholds.attachment ?? 0
               entry.eventThreshold = selected.thresholds.event ?? 0
-              entry.drawOrderThreshold = selected.thresholds.drawOrder ?? 0
+              entry.mixDrawOrderThreshold = selected.thresholds.drawOrder ?? 0
             }
             if (shouldMix && Number.isFinite(mixSeconds)) entry.mixTime = Math.min(mixSeconds, Math.max(0, time - selected.start))
             if (frozen) { entry.trackTime = Math.max(0, frozen.duration * (frozen.speed || 1) + (frozen.clipIn || 0)); entry.timeScale = 0 }

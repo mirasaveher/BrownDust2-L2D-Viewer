@@ -1,0 +1,716 @@
+{
+  "schemaVersion": 1,
+  "revision": "a0d8d38a3ee7b81d",
+  "id": "CutScene003892_loop:loop:prototype",
+  "variant": "cutscene-loop-prototype",
+  "layout": {
+    "rootMode": "stretch-to-host",
+    "referenceSize": {
+      "x": 720,
+      "y": 1600
+    },
+    "landscapeReferenceSize": {
+      "x": 1600,
+      "y": 720
+    },
+    "referencePixelsPerUnit": 100,
+    "scaleMode": "scale-with-screen-size",
+    "screenMatch": {
+      "mode": "expand"
+    }
+  },
+  "nodes": [
+    {
+      "id": "CAB-396e77cd6a4d7b03de7aea099798f965:-2419565868623420409",
+      "parentId": null,
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "components": []
+    },
+    {
+      "id": "CAB-396e77cd6a4d7b03de7aea099798f965:4834960563643720711",
+      "parentId": "CAB-396e77cd6a4d7b03de7aea099798f965:-2419565868623420409",
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "components": []
+    },
+    {
+      "id": "CAB-396e77cd6a4d7b03de7aea099798f965:8549671466394625031",
+      "parentId": "CAB-396e77cd6a4d7b03de7aea099798f965:4834960563643720711",
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "components": []
+    },
+    {
+      "id": "CAB-396e77cd6a4d7b03de7aea099798f965:-7660813406610676729",
+      "parentId": "CAB-396e77cd6a4d7b03de7aea099798f965:8549671466394625031",
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": -100,
+          "y": -20
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "components": []
+    },
+    {
+      "id": "CAB-396e77cd6a4d7b03de7aea099798f965:-8843797433175596025",
+      "parentId": "CAB-396e77cd6a4d7b03de7aea099798f965:-7660813406610676729",
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 0.6109499931335449,
+          "y": 0.6109499931335449
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "components": []
+    },
+    {
+      "id": "CAB-396e77cd6a4d7b03de7aea099798f965:-6321387818900675577",
+      "parentId": "CAB-396e77cd6a4d7b03de7aea099798f965:-8843797433175596025",
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1.862424612045288,
+          "y": 1.8624244928359985
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 59,
+          "y": 36
+        },
+        "sizeDelta": {
+          "x": 1600,
+          "y": 1600
+        }
+      },
+      "components": [
+        {
+          "id": "CAB-396e77cd6a4d7b03de7aea099798f965:2815894174919009287",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "kind": "image",
+          "mediaId": "repeat-image:CAB-dc1e46d88cfa13841c14d148cf665b42:4266520403437368530",
+          "blendMode": "normal",
+          "uvRect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAB-396e77cd6a4d7b03de7aea099798f965:7045025670067495943",
+      "parentId": "CAB-396e77cd6a4d7b03de7aea099798f965:-6321387818900675577",
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 1600,
+          "y": 1600
+        }
+      },
+      "components": [
+        {
+          "id": "CAB-396e77cd6a4d7b03de7aea099798f965:-7741830600805014521",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 0.5058823823928833
+          },
+          "kind": "image",
+          "mediaId": "repeat-image:CAB-dc1e46d88cfa13841c14d148cf665b42:4266520403437368530",
+          "blendMode": "additive",
+          "uvRect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAB-396e77cd6a4d7b03de7aea099798f965:-8144507674625793017",
+      "parentId": "CAB-396e77cd6a4d7b03de7aea099798f965:-8843797433175596025",
+      "order": 2,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "components": [
+        {
+          "id": "CAB-396e77cd6a4d7b03de7aea099798f965:8441459005128418311",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "kind": "spine",
+          "mediaId": "spine:CAB-9af323ac96981cf18ad2823e44fc7dd8:-981371150214384205",
+          "skin": "default",
+          "flipX": false,
+          "flipY": false,
+          "renderScale": 1,
+          "initialAnimation": "loop",
+          "initialLoop": true
+        }
+      ]
+    },
+    {
+      "id": "CAB-396e77cd6a4d7b03de7aea099798f965:8057677944433517575",
+      "parentId": "CAB-396e77cd6a4d7b03de7aea099798f965:-8843797433175596025",
+      "order": 4,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 8.055327415466309,
+          "y": 0.5898585915565491
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 86.30554962158203,
+          "y": -1107
+        },
+        "sizeDelta": {
+          "x": 1600,
+          "y": 1600
+        }
+      },
+      "components": [
+        {
+          "id": "CAB-396e77cd6a4d7b03de7aea099798f965:-6151067126403390457",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "kind": "image",
+          "mediaId": "repeat-image:CAB-ba5fa926013e9b7e85597771452ca8f0:-8293039043924731456",
+          "blendMode": "normal",
+          "uvRect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAB-396e77cd6a4d7b03de7aea099798f965:-8136929350600449017",
+      "parentId": "CAB-396e77cd6a4d7b03de7aea099798f965:-8843797433175596025",
+      "order": 5,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 8.055327415466309,
+          "y": 0.3244222402572632
+        },
+        "rotationDegrees": 180,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 86.30554962158203,
+          "y": 1276
+        },
+        "sizeDelta": {
+          "x": 1600,
+          "y": 1600
+        }
+      },
+      "components": [
+        {
+          "id": "CAB-396e77cd6a4d7b03de7aea099798f965:-7076423861567642617",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "kind": "image",
+          "mediaId": "repeat-image:CAB-ba5fa926013e9b7e85597771452ca8f0:-8293039043924731456",
+          "blendMode": "normal",
+          "uvRect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAB-396e77cd6a4d7b03de7aea099798f965:-4086912485150383097",
+      "parentId": "CAB-396e77cd6a4d7b03de7aea099798f965:-7660813406610676729",
+      "order": 1,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 2.8491837978363037,
+          "y": 2.560600519180298
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 42,
+          "y": 18
+        },
+        "sizeDelta": {
+          "x": 1600,
+          "y": 1600
+        }
+      },
+      "components": [
+        {
+          "id": "CAB-396e77cd6a4d7b03de7aea099798f965:4291070365618709511",
+          "enabled": true,
+          "color": {
+            "r": 0.14509804546833038,
+            "g": 0.14901961386203766,
+            "b": 0.16862745583057404,
+            "a": 1
+          },
+          "kind": "image",
+          "mediaId": "image:CAB-028c23ff22a956aba85c2dc215d5e9dc:7442965017153456862",
+          "blendMode": "normal",
+          "uvRect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          },
+          "slicing": {
+            "border": {
+              "left": 510,
+              "bottom": 510,
+              "right": 510,
+              "top": 510
+            },
+            "pixelsPerUnit": 100,
+            "fillCenter": true
+          }
+        }
+      ]
+    }
+  ],
+  "media": {
+    "repeat-image:CAB-dc1e46d88cfa13841c14d148cf665b42:4266520403437368530": {
+      "kind": "image",
+      "file": {
+        "url": "003892/Liberta_Hedonist/cutscene/effects/effect-01-18025f46.png",
+        "sha256": "18025f46b868c01b30ee5cca18f1362faf910745befda4ae22d87d2c8be59918",
+        "bytes": 170406
+      },
+      "width": 1024,
+      "height": 1024,
+      "wrapMode": "repeat"
+    },
+    "spine:CAB-9af323ac96981cf18ad2823e44fc7dd8:-981371150214384205": {
+      "kind": "spine",
+      "version": "4.2.43",
+      "skeleton": {
+        "url": "003892/Liberta_Hedonist/cutscene/full_ultimate_Liberta_Hedonist/CutScene003892_loop/cutscene_char003892.skel",
+        "sha256": "901ed8bb1602fe38a9b2c4a8d090f245c77a59ccde7e10d20976ddf4f44e73a3",
+        "bytes": 1484417
+      },
+      "atlas": {
+        "url": "003892/Liberta_Hedonist/cutscene/full_ultimate_Liberta_Hedonist/CutScene003892_loop/cutscene_char003892.atlas",
+        "sha256": "159dddeec74fbfa9fbff2c12a49e079dcbd7468a599218a7c3aad120a7fda721",
+        "bytes": 19282
+      },
+      "pages": {
+        "cutscene_char003892.png": {
+          "url": "003892/Liberta_Hedonist/cutscene/full_ultimate_Liberta_Hedonist/CutScene003892_loop/cutscene_char003892.png",
+          "sha256": "122d41febdbc03e86b8c26631578cf8945e1051f0013fa49cd3fa9c184e84e99",
+          "bytes": 3082100
+        },
+        "cutscene_char003892_2.png": {
+          "url": "003892/Liberta_Hedonist/cutscene/full_ultimate_Liberta_Hedonist/CutScene003892_loop/cutscene_char003892_2.png",
+          "sha256": "87666cfd6b955777831aa7ddfdbbc2b443b51199304ab655014116e1d35db411",
+          "bytes": 2667538
+        },
+        "cutscene_char003892_3.png": {
+          "url": "003892/Liberta_Hedonist/cutscene/full_ultimate_Liberta_Hedonist/CutScene003892_loop/cutscene_char003892_3.png",
+          "sha256": "9ac4857b782972a37226ca01a9e4b394ddef27ad66bf948db61c46d6a0a27924",
+          "bytes": 2700249
+        }
+      },
+      "parseScale": 0.009999999776482582,
+      "defaultMixSeconds": 0.20000000298023224,
+      "mixes": []
+    },
+    "repeat-image:CAB-ba5fa926013e9b7e85597771452ca8f0:-8293039043924731456": {
+      "kind": "image",
+      "file": {
+        "url": "003892/Liberta_Hedonist/cutscene/backgrounds/background-01-7cdebdb6.png",
+        "sha256": "7cdebdb6b7adde0a9b550f21e09e1bba3c4e78fb1cb0771176033d9b0e4598e1",
+        "bytes": 191
+      },
+      "width": 2,
+      "height": 425,
+      "mipmap": false,
+      "wrapMode": "repeat"
+    },
+    "image:CAB-028c23ff22a956aba85c2dc215d5e9dc:7442965017153456862": {
+      "kind": "image",
+      "file": {
+        "url": "003892/Liberta_Hedonist/cutscene/backgrounds/background-02-d5732666.png",
+        "sha256": "d57326669de7cbaaff9ec7809de86dd445302a07d89d7e43cda6e5f1ad60c031",
+        "bytes": 8734
+      },
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "layoutProfiles": [
+    {
+      "id": "portrait",
+      "orientation": "portrait",
+      "referenceSize": {
+        "x": 720,
+        "y": 1600
+      },
+      "nodeLayouts": {
+        "CAB-396e77cd6a4d7b03de7aea099798f965:-7660813406610676729": {
+          "kind": "rect",
+          "anchorMin": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "anchorMax": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "anchoredPosition": {
+            "x": -100,
+            "y": 0
+          },
+          "sizeDelta": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotationDegrees": 0
+        }
+      }
+    },
+    {
+      "id": "landscape",
+      "orientation": "landscape",
+      "referenceSize": {
+        "x": 1600,
+        "y": 720
+      },
+      "nodeLayouts": {
+        "CAB-396e77cd6a4d7b03de7aea099798f965:-7660813406610676729": {
+          "kind": "rect",
+          "anchorMin": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "anchorMax": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "anchoredPosition": {
+            "x": -100,
+            "y": -20
+          },
+          "sizeDelta": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotationDegrees": 0
+        }
+      }
+    }
+  ],
+  "timeline": {
+    "durationSeconds": null,
+    "spineTracks": [],
+    "activationTracks": [],
+    "propertyTracks": [],
+    "audioCues": []
+  },
+  "coverage": {
+    "excluded": [
+      "Unity particles and postprocessing",
+      "Spine-generated subrenderer objects",
+      "Transparent raycast-only UI images",
+      "Dormant BattleCharAnimationEvent receivers"
+    ],
+    "unresolved": [
+      "Native loop framing visual comparison and saved user layout",
+      "Native shader/material visual comparison",
+      "Loop audio and game event callbacks"
+    ]
+  }
+}

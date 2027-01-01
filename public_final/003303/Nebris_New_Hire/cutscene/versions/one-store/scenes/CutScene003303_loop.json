@@ -1,0 +1,653 @@
+{
+  "schemaVersion": 1,
+  "revision": "50cc7c4b0b37f995",
+  "id": "CutScene003303_loop:loop:prototype",
+  "variant": "cutscene-loop-prototype",
+  "layout": {
+    "rootMode": "stretch-to-host",
+    "referenceSize": {
+      "x": 720,
+      "y": 1600
+    },
+    "landscapeReferenceSize": {
+      "x": 1600,
+      "y": 720
+    },
+    "referencePixelsPerUnit": 100,
+    "scaleMode": "scale-with-screen-size",
+    "screenMatch": {
+      "mode": "expand"
+    }
+  },
+  "nodes": [
+    {
+      "id": "CAB-75eb370157fb91aa156565b301c710fe:8360163392636492470",
+      "parentId": null,
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "components": []
+    },
+    {
+      "id": "CAB-75eb370157fb91aa156565b301c710fe:728097991448763062",
+      "parentId": "CAB-75eb370157fb91aa156565b301c710fe:8360163392636492470",
+      "order": 1,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "components": []
+    },
+    {
+      "id": "CAB-75eb370157fb91aa156565b301c710fe:8416339927990770358",
+      "parentId": "CAB-75eb370157fb91aa156565b301c710fe:728097991448763062",
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "components": []
+    },
+    {
+      "id": "CAB-75eb370157fb91aa156565b301c710fe:-8083466058250544458",
+      "parentId": "CAB-75eb370157fb91aa156565b301c710fe:8416339927990770358",
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 0.7649999856948853,
+          "y": 0.7649999856948853
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 1.2999999523162842
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.6000000238418579
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 34.007423400878906
+        },
+        "sizeDelta": {
+          "x": 1600,
+          "y": 1254.4814453125
+        }
+      },
+      "components": []
+    },
+    {
+      "id": "CAB-75eb370157fb91aa156565b301c710fe:-2055454184762074442",
+      "parentId": "CAB-75eb370157fb91aa156565b301c710fe:-8083466058250544458",
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 100,
+          "y": 100
+        }
+      },
+      "components": []
+    },
+    {
+      "id": "CAB-75eb370157fb91aa156565b301c710fe:-1138328760344995146",
+      "parentId": "CAB-75eb370157fb91aa156565b301c710fe:-2055454184762074442",
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 1600,
+          "y": 1600
+        }
+      },
+      "components": []
+    },
+    {
+      "id": "CAB-75eb370157fb91aa156565b301c710fe:-3147238482388739402",
+      "parentId": "CAB-75eb370157fb91aa156565b301c710fe:-1138328760344995146",
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1.6000001430511475,
+          "y": 1.493333339691162
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": -20.5,
+          "y": 176.1999969482422
+        },
+        "sizeDelta": {
+          "x": 1600,
+          "y": 1600
+        }
+      },
+      "components": []
+    },
+    {
+      "id": "CAB-75eb370157fb91aa156565b301c710fe:1525932565654444726",
+      "parentId": "CAB-75eb370157fb91aa156565b301c710fe:-3147238482388739402",
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 1600,
+          "y": 1600
+        }
+      },
+      "components": [
+        {
+          "id": "CAB-75eb370157fb91aa156565b301c710fe:-430371557656192330",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "kind": "image",
+          "mediaId": "repeat-image:CAB-b1fdbd7e8cf54611eb5ad2de3b221473:-962374547942379170",
+          "blendMode": "normal",
+          "uvRect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAB-75eb370157fb91aa156565b301c710fe:6380500345424419510",
+      "parentId": "CAB-75eb370157fb91aa156565b301c710fe:-3147238482388739402",
+      "order": 1,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": -699
+        },
+        "sizeDelta": {
+          "x": 1600,
+          "y": 1600
+        }
+      },
+      "components": [
+        {
+          "id": "CAB-75eb370157fb91aa156565b301c710fe:-5976950901483988298",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "kind": "image",
+          "mediaId": "repeat-image:CAB-b1fdbd7e8cf54611eb5ad2de3b221473:1370416229954662953",
+          "blendMode": "normal",
+          "uvRect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAB-75eb370157fb91aa156565b301c710fe:8837996814498306742",
+      "parentId": "CAB-75eb370157fb91aa156565b301c710fe:-2055454184762074442",
+      "order": 1,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "components": [
+        {
+          "id": "CAB-75eb370157fb91aa156565b301c710fe:-9074462990983062858",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "kind": "spine",
+          "mediaId": "spine:CAB-0f3ceb9c537428a69c0cba878cc9d220:4978690574869607071",
+          "skin": "default",
+          "flipX": false,
+          "flipY": false,
+          "renderScale": 1,
+          "initialAnimation": "loop",
+          "initialLoop": true
+        }
+      ]
+    },
+    {
+      "id": "CAB-75eb370157fb91aa156565b301c710fe:-1216905686324307274",
+      "parentId": "CAB-75eb370157fb91aa156565b301c710fe:8837996814498306742",
+      "order": 112,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 0.4000000059604645,
+          "y": 0.699999988079071
+        },
+        "rotationDegrees": -69.89999696687703,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 110.19999694824219,
+          "y": -508.70001220703125
+        },
+        "sizeDelta": {
+          "x": 1600,
+          "y": 1600
+        }
+      },
+      "components": [
+        {
+          "id": "CAB-75eb370157fb91aa156565b301c710fe:-5849413162748306762",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 0.4559747576713562,
+            "b": 0.4559747576713562,
+            "a": 0
+          },
+          "kind": "image",
+          "mediaId": "repeat-image:CAB-edb44130bd953aaac59c711f56b11477:7510693339926199563",
+          "blendMode": "additive",
+          "uvRect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAB-75eb370157fb91aa156565b301c710fe:3829160863382280886",
+      "parentId": "CAB-75eb370157fb91aa156565b301c710fe:728097991448763062",
+      "order": 1,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 3,
+          "y": 3
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 100
+        },
+        "sizeDelta": {
+          "x": 1600,
+          "y": 1700
+        }
+      },
+      "components": [
+        {
+          "id": "CAB-75eb370157fb91aa156565b301c710fe:-5264611979540718922",
+          "enabled": true,
+          "color": {
+            "r": 0.14509804546833038,
+            "g": 0.14901961386203766,
+            "b": 0.16862745583057404,
+            "a": 1
+          },
+          "kind": "image",
+          "mediaId": "image:CAB-028c23ff22a956aba85c2dc215d5e9dc:7442965017153456862",
+          "blendMode": "normal",
+          "uvRect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          },
+          "slicing": {
+            "border": {
+              "left": 510,
+              "bottom": 510,
+              "right": 510,
+              "top": 510
+            },
+            "pixelsPerUnit": 100,
+            "fillCenter": true
+          }
+        }
+      ]
+    }
+  ],
+  "media": {
+    "repeat-image:CAB-b1fdbd7e8cf54611eb5ad2de3b221473:-962374547942379170": {
+      "kind": "image",
+      "file": {
+        "url": "003303/Nebris_New_Hire/cutscene/backgrounds/background-01-d55ff079.png",
+        "sha256": "d55ff079dcb7636d074d1052240d153db6a72d3cb01f6f5fdbd741f8b3177174",
+        "bytes": 610383
+      },
+      "width": 1024,
+      "height": 1024,
+      "wrapMode": "repeat"
+    },
+    "repeat-image:CAB-b1fdbd7e8cf54611eb5ad2de3b221473:1370416229954662953": {
+      "kind": "image",
+      "file": {
+        "url": "003303/Nebris_New_Hire/cutscene/backgrounds/background-02-455ca2ea.png",
+        "sha256": "455ca2ea3ffab0b53298c63edcdeb3033178d8120974325cd99d193d07b5e3ab",
+        "bytes": 331558
+      },
+      "width": 1024,
+      "height": 1024,
+      "wrapMode": "repeat"
+    },
+    "spine:CAB-0f3ceb9c537428a69c0cba878cc9d220:4978690574869607071": {
+      "kind": "spine",
+      "version": "4.2.43",
+      "skeleton": {
+        "url": "003303/Nebris_New_Hire/cutscene/full_ultimate_Nebris_New_Hire/CutScene003303_loop/cutscene_char003303.skel",
+        "sha256": "a2edfeb26f38fe1c07f044e20299ce70af7c27db70c729707cb2d24dc567b1bf",
+        "bytes": 757533
+      },
+      "atlas": {
+        "url": "003303/Nebris_New_Hire/cutscene/full_ultimate_Nebris_New_Hire/CutScene003303_loop/cutscene_char003303.atlas",
+        "sha256": "d13c96d2a0f099ab08c9cd06f7c5a99608ff500f95686553293f98c967e200e8",
+        "bytes": 13618
+      },
+      "pages": {
+        "cutscene_char003303.png": {
+          "url": "003303/Nebris_New_Hire/cutscene/full_ultimate_Nebris_New_Hire/CutScene003303_loop/cutscene_char003303.png",
+          "sha256": "c06a465bb6438d979a6d23bc39a27fe9e7f4bf7abcc5216a35bfe152d0f9872b",
+          "bytes": 3746629
+        }
+      },
+      "parseScale": 0.009999999776482582,
+      "defaultMixSeconds": 0.20000000298023224,
+      "mixes": []
+    },
+    "repeat-image:CAB-edb44130bd953aaac59c711f56b11477:7510693339926199563": {
+      "kind": "image",
+      "file": {
+        "url": "003303/Nebris_New_Hire/cutscene/effects/effect-01-3adff372.png",
+        "sha256": "3adff37267529737aac39c9b7573fe4cbc0137b022bc5f7e9a387c6bd2ddbcea",
+        "bytes": 6991
+      },
+      "width": 128,
+      "height": 128,
+      "wrapMode": "repeat"
+    },
+    "image:CAB-028c23ff22a956aba85c2dc215d5e9dc:7442965017153456862": {
+      "kind": "image",
+      "file": {
+        "url": "003303/Nebris_New_Hire/cutscene/backgrounds/background-03-d5732666.png",
+        "sha256": "d57326669de7cbaaff9ec7809de86dd445302a07d89d7e43cda6e5f1ad60c031",
+        "bytes": 8734
+      },
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "timeline": {
+    "durationSeconds": null,
+    "spineTracks": [],
+    "activationTracks": [],
+    "propertyTracks": [],
+    "audioCues": []
+  },
+  "coverage": {
+    "excluded": [
+      "Unity particles and postprocessing",
+      "Spine-generated subrenderer objects",
+      "Transparent raycast-only UI images"
+    ],
+    "unresolved": [
+      "Native loop framing visual comparison and saved user layout",
+      "Native shader/material visual comparison",
+      "Loop audio and game event callbacks"
+    ]
+  }
+}

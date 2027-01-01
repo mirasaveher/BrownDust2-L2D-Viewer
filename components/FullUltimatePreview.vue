@@ -528,7 +528,7 @@ onBeforeUnmount(() => {
       <div v-if="missing.length" class="fu-missing" :title="missingDetails">{{ missing.length }} unavailable visual asset(s)</div>
     </div>
     <Teleport to=".fated-guest-skin-toolbar-slot">
-      <div v-if="props.fatedGuestMode && availableSkins.some(item => item.skins.length > 1)" class="skin-menu-wrap skin-menu-wrap-toolbar">
+      <div v-if="availableSkins.some(item => item.skins.length > 1)" class="skin-menu-wrap skin-menu-wrap-toolbar">
         <button type="button" class="icon-button skin-menu-trigger" :class="{ active: skinMenuOpen }" data-tooltip="Skin variants" aria-label="Skin variants" :aria-expanded="skinMenuOpen" @click="skinMenuOpen = !skinMenuOpen"><Palette :size="17" /></button>
         <div v-if="skinMenuOpen" class="skin-menu-popover skin-menu-popover-toolbar">
           <div v-for="entry in availableSkins.filter(item => item.skins.length > 1)" :key="entry.componentId" class="skin-menu-group">

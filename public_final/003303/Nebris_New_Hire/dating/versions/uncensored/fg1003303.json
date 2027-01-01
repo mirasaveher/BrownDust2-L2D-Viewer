@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 1,
-  "revision": "ea7ac493db57fe9a",
+  "schemaVersion": 2,
+  "revision": "8d448c733b6e1904",
   "id": "FG1_complete:cutscene:prototype",
   "variant": "cutscene-prototype",
   "layout": {
@@ -36,8 +36,8 @@
       "version": "4.2.43",
       "skeleton": {
         "url": "003303/Nebris_New_Hire/dating/versions/assets/spine/spine-0/skeleton.skel",
-        "sha256": "3eeca696fd247abdba5805f93b04643cc0a9275aaecee0c83ee6113b93b6de7b",
-        "bytes": 1898962
+        "sha256": "77427adc2fb36b6d25b9a21af4391112221dd2ac1c094093dea62c44588be87a",
+        "bytes": 1917978
       },
       "atlas": {
         "url": "003303/Nebris_New_Hire/dating/versions/assets/spine/spine-0/atlas.txt",
@@ -47,28 +47,146 @@
       "pages": {
         "illust_dating1.png": {
           "url": "003303/Nebris_New_Hire/dating/versions/assets/spine/spine-0/illust_dating1.png",
-          "sha256": "a1bab1a4178e916aef58a108795ba7376c9ea6b4f509479c81b4e2e919b4cc52",
-          "bytes": 2906336
+          "sha256": "fb71379cf4765edb7db19d74baac27c852c37f573324c9d91ae8f0f19fefad95",
+          "bytes": 5016626
         },
         "illust_dating1_2.png": {
           "url": "003303/Nebris_New_Hire/dating/versions/assets/spine/spine-0/illust_dating1_2.png",
-          "sha256": "aa71a11d636f5e3b7f866ddb31c6289eb91a5add99b34b574f5cc9700c702f44",
-          "bytes": 2810716
+          "sha256": "61fecf6c82b724f5c3c2506b51dfb7b7549db4d4a0894a80a839ee9f1fc5e983",
+          "bytes": 4559152
         },
         "illust_dating1_3.png": {
           "url": "003303/Nebris_New_Hire/dating/versions/assets/spine/spine-0/illust_dating1_3.png",
-          "sha256": "0d4b468a159e1bcaca4a02dbfe31c3d68b0636b7a239884f8425c1db2b90b5ec",
-          "bytes": 2610928
+          "sha256": "4336ca7225d5dded63556178c8e8ce194f0683d537912824af4227697628c861",
+          "bytes": 3954682
         },
         "illust_dating1_4.png": {
           "url": "003303/Nebris_New_Hire/dating/versions/assets/spine/spine-0/illust_dating1_4.png",
-          "sha256": "4d8c80e5f2cf692714c687b2ded4d588b26b20a8317a05e1e1ee428caf571659",
-          "bytes": 2517612
+          "sha256": "48646c641551241233c8ff764ef234a4a9906107c42dc329eecddd554c63d733",
+          "bytes": 3726411
         }
       },
       "parseScale": 0.009999999776482582,
       "defaultMixSeconds": 0,
       "mixes": []
+    },
+    "spine-1": {
+      "kind": "spine",
+      "version": "4.2.43",
+      "skeleton": {
+        "url": "003303/Nebris_New_Hire/dating/versions/assets/spine/spine-1/skeleton.skel",
+        "sha256": "5c448d53e6f0bf6b356944179381b4f5c55ecae8f159e2bf1626dcfcd80ce533",
+        "bytes": 5464213
+      },
+      "atlas": {
+        "url": "003303/Nebris_New_Hire/dating/versions/assets/spine/spine-1/atlas.txt",
+        "sha256": "e97ab5d53e8b653bccbb809d04bcf8c2a81bd7c6290c0ee3238024bf00874dce",
+        "bytes": 23236
+      },
+      "pages": {
+        "illust_dating1_2.png": {
+          "url": "003303/Nebris_New_Hire/dating/versions/assets/spine/spine-1/illust_dating1_2.png",
+          "sha256": "52cd0726efe214a113bdb46dcc963f10548322c891f588b62446e669cafed949",
+          "bytes": 4226831
+        },
+        "illust_dating1_2_2.png": {
+          "url": "003303/Nebris_New_Hire/dating/versions/assets/spine/spine-1/illust_dating1_2_2.png",
+          "sha256": "720f16c007ab93cf314e49974c95e81090eb8e32ce4c46e40b1620cd12875f5f",
+          "bytes": 4073751
+        },
+        "illust_dating1_2_3.png": {
+          "url": "003303/Nebris_New_Hire/dating/versions/assets/spine/spine-1/illust_dating1_2_3.png",
+          "sha256": "ce9f146c38ba1522e5485d283f531196079755e6a470b6efef277f421e5d0ea2",
+          "bytes": 3213750
+        }
+      },
+      "parseScale": 0.009999999776482582,
+      "defaultMixSeconds": 0,
+      "mixes": []
+    },
+    "fg-audio:JP:fba02491-6d4e-4f35-8304-9950dd5dfb02": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "ready",
+          "file": {
+            "url": "003303/Nebris_New_Hire/dating/versions/assets/audio/shared/48621073182acbb5458583e425ae01a5d18f5b37b1df4e5ec83eb66731c57db9.wav",
+            "sha256": "48621073182acbb5458583e425ae01a5d18f5b37b1df4e5ec83eb66731c57db9",
+            "bytes": 917932
+          },
+          "durationSeconds": 4.780666666666667
+        },
+        "JP_R18": {
+          "state": "ready",
+          "file": {
+            "url": "003303/Nebris_New_Hire/dating/versions/assets/audio/shared/48621073182acbb5458583e425ae01a5d18f5b37b1df4e5ec83eb66731c57db9.wav",
+            "sha256": "48621073182acbb5458583e425ae01a5d18f5b37b1df4e5ec83eb66731c57db9",
+            "bytes": 917932
+          },
+          "durationSeconds": 4.780666666666667
+        },
+        "KR": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        }
+      }
+    },
+    "fg-audio:JP:ddbfbcce-c803-44f4-b2ca-32d9f273347d": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "ready",
+          "file": {
+            "url": "003303/Nebris_New_Hire/dating/versions/assets/audio/shared/0021bc34c1b86b6ccb07490dbd46c4bba9da1110d668ed45d8999772a6329621.wav",
+            "sha256": "0021bc34c1b86b6ccb07490dbd46c4bba9da1110d668ed45d8999772a6329621",
+            "bytes": 1477676
+          },
+          "durationSeconds": 7.696
+        },
+        "JP_R18": {
+          "state": "ready",
+          "file": {
+            "url": "003303/Nebris_New_Hire/dating/versions/assets/audio/shared/0021bc34c1b86b6ccb07490dbd46c4bba9da1110d668ed45d8999772a6329621.wav",
+            "sha256": "0021bc34c1b86b6ccb07490dbd46c4bba9da1110d668ed45d8999772a6329621",
+            "bytes": 1477676
+          },
+          "durationSeconds": 7.696
+        },
+        "KR": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        }
+      }
+    },
+    "fg-audio:JP:7db6a0c1-47c4-4845-8c21-4e7a840d7e90": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "ready",
+          "file": {
+            "url": "003303/Nebris_New_Hire/dating/versions/assets/audio/shared/0867def195486b03ad10d4ac84926d1b648464d4e0824f6b4c3e1f12a6067e0f.wav",
+            "sha256": "0867def195486b03ad10d4ac84926d1b648464d4e0824f6b4c3e1f12a6067e0f",
+            "bytes": 584808
+          },
+          "durationSeconds": 3.0456458333333334
+        },
+        "JP_R18": {
+          "state": "ready",
+          "file": {
+            "url": "003303/Nebris_New_Hire/dating/versions/assets/audio/shared/0867def195486b03ad10d4ac84926d1b648464d4e0824f6b4c3e1f12a6067e0f.wav",
+            "sha256": "0867def195486b03ad10d4ac84926d1b648464d4e0824f6b4c3e1f12a6067e0f",
+            "bytes": 584808
+          },
+          "durationSeconds": 3.0456458333333334
+        },
+        "KR": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        }
+      }
     },
     "fg-audio:KR:b0a7bfac-f806-4a1b-ad51-cb4074cb96e7": {
       "kind": "audio",
@@ -85,11 +203,11 @@
         "KR": {
           "state": "ready",
           "file": {
-            "url": "003303/Nebris_New_Hire/dating/versions/assets/audio/shared/940a0e40aea793637e1ddbcb7d976a5b9b473e9a55529253375e8df4e0848365.wav",
-            "sha256": "940a0e40aea793637e1ddbcb7d976a5b9b473e9a55529253375e8df4e0848365",
-            "bytes": 384044
+            "url": "003303/Nebris_New_Hire/dating/versions/assets/audio/shared/ef5254f311378d5f1794cced8da0284ae4df7bca119700a3d11b8eba67f8a78d.wav",
+            "sha256": "ef5254f311378d5f1794cced8da0284ae4df7bca119700a3d11b8eba67f8a78d",
+            "bytes": 768500
           },
-          "durationSeconds": 2
+          "durationSeconds": 4.002375
         }
       }
     },
@@ -108,11 +226,11 @@
         "KR": {
           "state": "ready",
           "file": {
-            "url": "003303/Nebris_New_Hire/dating/versions/assets/audio/shared/aaddcc9a0e16f17a8ed6b7fdb3b079e1d8fa8078c614377613c9cf741cca9da8.wav",
-            "sha256": "aaddcc9a0e16f17a8ed6b7fdb3b079e1d8fa8078c614377613c9cf741cca9da8",
-            "bytes": 384044
+            "url": "003303/Nebris_New_Hire/dating/versions/assets/audio/shared/f4a5c44f5eeea251860d20274cf059ea0bcee6e7a9444485b48f8be40273a4a2.wav",
+            "sha256": "f4a5c44f5eeea251860d20274cf059ea0bcee6e7a9444485b48f8be40273a4a2",
+            "bytes": 1133840
           },
-          "durationSeconds": 2
+          "durationSeconds": 5.9051875
         }
       }
     },
@@ -143,6 +261,44 @@
             "bytes": 319520
           },
           "durationSeconds": 1.6639375
+        }
+      }
+    },
+    "fg-audio:KR:a72eef74-1f03-46ff-b08f-a6fa1fe57e2f": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "JP_R18": {
+          "state": "unavailable",
+          "reason": "not-selected-language"
+        },
+        "KR": {
+          "state": "ready",
+          "file": {
+            "url": "003303/Nebris_New_Hire/dating/versions/assets/audio/shared/a7579779d0a22a5954b369ccde1b15be7c93ab24777afafb00d76161ea0d35d6.wav",
+            "sha256": "a7579779d0a22a5954b369ccde1b15be7c93ab24777afafb00d76161ea0d35d6",
+            "bytes": 768044
+          },
+          "durationSeconds": 4
+        }
+      }
+    },
+    "fg-audio:default:cb5b2213-a7be-4a99-8247-f6b11543fd9d": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "003303/Nebris_New_Hire/dating/versions/assets/audio/shared/c62906c1f8984fc9e20f0fbd951c594ec44146b176432d2bdfb48a141762182a.wav",
+            "sha256": "c62906c1f8984fc9e20f0fbd951c594ec44146b176432d2bdfb48a141762182a",
+            "bytes": 300524
+          },
+          "durationSeconds": 1.565
         }
       }
     }
@@ -246,7 +402,7 @@
         },
         "sizeDelta": {
           "x": 3406,
-          "y": 4005.999755859375
+          "y": 4006
         },
         "scale": {
           "x": 1,
@@ -274,10 +430,65 @@
           "initialLoop": false
         }
       ]
+    },
+    {
+      "id": "node-3",
+      "parentId": "node-1",
+      "order": 3,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0
+      },
+      "components": [
+        {
+          "id": "spine-1",
+          "kind": "spine",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "mediaId": "spine-1",
+          "skin": "default",
+          "flipX": false,
+          "flipY": false,
+          "renderScale": 1,
+          "initialAnimation": null,
+          "initialLoop": false
+        }
+      ]
     }
   ],
   "timeline": {
-    "durationSeconds": 11.70000034570694,
+    "durationSeconds": 17.033333718776703,
     "spineTracks": [
       {
         "targetComponentId": "spine-0",
@@ -407,6 +618,87 @@
               "event": 0.5,
               "drawOrder": 0.5
             }
+          },
+          {
+            "id": "clip-0-spine-0-5",
+            "animation": "motion3_25",
+            "start": 11.70000034570694,
+            "duration": 1.3333333730697632,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          }
+        ]
+      },
+      {
+        "targetComponentId": "spine-1",
+        "trackIndex": 0,
+        "clips": [
+          {
+            "id": "clip-0-spine-1-0",
+            "animation": "motion4_0",
+            "start": 13.033333718776703,
+            "duration": 2,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "clip-0-spine-1-1",
+            "animation": "idle4_v3",
+            "start": 15.033333718776703,
+            "duration": 2,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": true,
+            "skin": "default",
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "freeze"
+            },
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
           }
         ]
       },
@@ -482,13 +774,64 @@
           {
             "time": 0,
             "value": true
+          },
+          {
+            "time": 13.033333718776703,
+            "value": false
+          }
+        ]
+      },
+      {
+        "kind": "boolean",
+        "target": {
+          "kind": "node",
+          "id": "node-3",
+          "property": "active"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": false
+          },
+          {
+            "time": 13.033333718776703,
+            "value": true
           }
         ]
       }
     ],
     "audioCues": [
       {
-        "id": "fg-cue:KR:0",
+        "id": "fg-cue:JP:0",
+        "mediaId": "fg-audio:JP:fba02491-6d4e-4f35-8304-9950dd5dfb02",
+        "start": 2.6666667461395264,
+        "sourceWindowSeconds": 1,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "stop"
+        },
+        "choices": [
+          {
+            "offsetSeconds": 0,
+            "durationSeconds": 1.194
+          },
+          {
+            "offsetSeconds": 1.194,
+            "durationSeconds": 1.194
+          },
+          {
+            "offsetSeconds": 2.388,
+            "durationSeconds": 1.1986666666666668
+          },
+          {
+            "offsetSeconds": 3.5866666666666664,
+            "durationSeconds": 1.194
+          }
+        ]
+      },
+      {
+        "id": "fg-cue:KR:5",
         "mediaId": "fg-audio:KR:b0a7bfac-f806-4a1b-ad51-cb4074cb96e7",
         "start": 2.6666667461395264,
         "sourceWindowSeconds": 1,
@@ -496,21 +839,86 @@
         "gain": 1,
         "clipEndPolicy": {
           "mode": "stop"
-        }
+        },
+        "choices": [
+          {
+            "offsetSeconds": 0,
+            "durationSeconds": 1
+          },
+          {
+            "offsetSeconds": 1,
+            "durationSeconds": 1
+          },
+          {
+            "offsetSeconds": 2,
+            "durationSeconds": 1.002375
+          },
+          {
+            "offsetSeconds": 3.002375,
+            "durationSeconds": 1
+          }
+        ]
       },
       {
-        "id": "fg-cue:KR:1",
-        "mediaId": "fg-audio:KR:705184a8-accc-44fd-ba03-1112f7e46a12",
+        "id": "fg-cue:JP:1",
+        "mediaId": "fg-audio:JP:ddbfbcce-c803-44f4-b2ca-32d9f273347d",
         "start": 3.6666667461395264,
-        "sourceWindowSeconds": 2,
+        "sourceWindowSeconds": 1.9239999999999995,
         "offsetSeconds": 0,
         "gain": 1,
         "clipEndPolicy": {
           "mode": "let-finish"
-        }
+        },
+        "choices": [
+          {
+            "offsetSeconds": 0,
+            "durationSeconds": 1.924
+          },
+          {
+            "offsetSeconds": 1.924,
+            "durationSeconds": 1.924
+          },
+          {
+            "offsetSeconds": 3.848,
+            "durationSeconds": 1.924
+          },
+          {
+            "offsetSeconds": 5.772,
+            "durationSeconds": 1.924
+          }
+        ]
       },
       {
-        "id": "fg-cue:KR:2",
+        "id": "fg-cue:KR:6",
+        "mediaId": "fg-audio:KR:705184a8-accc-44fd-ba03-1112f7e46a12",
+        "start": 3.6666667461395264,
+        "sourceWindowSeconds": 1.4771875000000003,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        },
+        "choices": [
+          {
+            "offsetSeconds": 0,
+            "durationSeconds": 1.476
+          },
+          {
+            "offsetSeconds": 1.476,
+            "durationSeconds": 1.476
+          },
+          {
+            "offsetSeconds": 2.952,
+            "durationSeconds": 1.476
+          },
+          {
+            "offsetSeconds": 4.428,
+            "durationSeconds": 1.4771875
+          }
+        ]
+      },
+      {
+        "id": "fg-cue:KR:7",
         "mediaId": "fg-audio:default:064edd8a-4777-492c-a5fb-f59aacb94b76",
         "start": 3.6666667461395264,
         "sourceWindowSeconds": 1.7999999999999998,
@@ -521,7 +929,36 @@
         }
       },
       {
-        "id": "fg-cue:KR:3",
+        "id": "fg-cue:JP:2",
+        "mediaId": "fg-audio:JP:fba02491-6d4e-4f35-8304-9950dd5dfb02",
+        "start": 7.000000178813934,
+        "sourceWindowSeconds": 0.7000000476837158,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "stop"
+        },
+        "choices": [
+          {
+            "offsetSeconds": 0,
+            "durationSeconds": 1.194
+          },
+          {
+            "offsetSeconds": 1.194,
+            "durationSeconds": 1.194
+          },
+          {
+            "offsetSeconds": 2.388,
+            "durationSeconds": 1.1986666666666668
+          },
+          {
+            "offsetSeconds": 3.5866666666666664,
+            "durationSeconds": 1.194
+          }
+        ]
+      },
+      {
+        "id": "fg-cue:KR:8",
         "mediaId": "fg-audio:KR:b0a7bfac-f806-4a1b-ad51-cb4074cb96e7",
         "start": 7.000000178813934,
         "sourceWindowSeconds": 0.7000000476837158,
@@ -529,13 +966,60 @@
         "gain": 1,
         "clipEndPolicy": {
           "mode": "stop"
-        }
+        },
+        "choices": [
+          {
+            "offsetSeconds": 0,
+            "durationSeconds": 1
+          },
+          {
+            "offsetSeconds": 1,
+            "durationSeconds": 1
+          },
+          {
+            "offsetSeconds": 2,
+            "durationSeconds": 1.002375
+          },
+          {
+            "offsetSeconds": 3.002375,
+            "durationSeconds": 1
+          }
+        ]
       },
       {
-        "id": "fg-cue:KR:4",
-        "mediaId": "fg-audio:KR:705184a8-accc-44fd-ba03-1112f7e46a12",
+        "id": "fg-cue:JP:3",
+        "mediaId": "fg-audio:JP:ddbfbcce-c803-44f4-b2ca-32d9f273347d",
         "start": 7.70000022649765,
-        "sourceWindowSeconds": 2,
+        "sourceWindowSeconds": 1.9239999999999995,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        },
+        "choices": [
+          {
+            "offsetSeconds": 0,
+            "durationSeconds": 1.924
+          },
+          {
+            "offsetSeconds": 1.924,
+            "durationSeconds": 1.924
+          },
+          {
+            "offsetSeconds": 3.848,
+            "durationSeconds": 1.924
+          },
+          {
+            "offsetSeconds": 5.772,
+            "durationSeconds": 1.924
+          }
+        ]
+      },
+      {
+        "id": "fg-cue:KR:10",
+        "mediaId": "fg-audio:default:111688e3-f5c4-4c1f-b778-28d254483f26",
+        "start": 7.70000022649765,
+        "sourceWindowSeconds": 1.6639374999999994,
         "offsetSeconds": 0,
         "gain": 1,
         "clipEndPolicy": {
@@ -543,10 +1027,81 @@
         }
       },
       {
-        "id": "fg-cue:KR:5",
-        "mediaId": "fg-audio:default:111688e3-f5c4-4c1f-b778-28d254483f26",
+        "id": "fg-cue:KR:9",
+        "mediaId": "fg-audio:KR:705184a8-accc-44fd-ba03-1112f7e46a12",
         "start": 7.70000022649765,
-        "sourceWindowSeconds": 1.6639374999999994,
+        "sourceWindowSeconds": 1.4771874999999994,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        },
+        "choices": [
+          {
+            "offsetSeconds": 0,
+            "durationSeconds": 1.476
+          },
+          {
+            "offsetSeconds": 1.476,
+            "durationSeconds": 1.476
+          },
+          {
+            "offsetSeconds": 2.952,
+            "durationSeconds": 1.476
+          },
+          {
+            "offsetSeconds": 4.428,
+            "durationSeconds": 1.4771875
+          }
+        ]
+      },
+      {
+        "id": "fg-cue:JP:4",
+        "mediaId": "fg-audio:JP:7db6a0c1-47c4-4845-8c21-4e7a840d7e90",
+        "start": 11.70000034570694,
+        "sourceWindowSeconds": 1.5246458333333326,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        },
+        "choices": [
+          {
+            "offsetSeconds": 0,
+            "durationSeconds": 1.521
+          },
+          {
+            "offsetSeconds": 1.521,
+            "durationSeconds": 1.5246458333333333
+          }
+        ]
+      },
+      {
+        "id": "fg-cue:KR:11",
+        "mediaId": "fg-audio:KR:a72eef74-1f03-46ff-b08f-a6fa1fe57e2f",
+        "start": 11.70000034570694,
+        "sourceWindowSeconds": 2,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        },
+        "choices": [
+          {
+            "offsetSeconds": 0,
+            "durationSeconds": 2
+          },
+          {
+            "offsetSeconds": 2,
+            "durationSeconds": 2
+          }
+        ]
+      },
+      {
+        "id": "fg-cue:KR:12",
+        "mediaId": "fg-audio:default:cb5b2213-a7be-4a99-8247-f6b11543fd9d",
+        "start": 11.70000034570694,
+        "sourceWindowSeconds": 1.5649999999999995,
         "offsetSeconds": 0,
         "gain": 1,
         "clipEndPolicy": {

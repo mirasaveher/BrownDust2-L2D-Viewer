@@ -1,0 +1,3710 @@
+{
+  "schemaVersion": 1,
+  "revision": "a1b4611b92e25719",
+  "id": "CutScene060707:cutscene:prototype",
+  "variant": "cutscene-prototype",
+  "layout": {
+    "rootMode": "stretch-to-host",
+    "referenceSize": {
+      "x": 720,
+      "y": 1600
+    },
+    "landscapeReferenceSize": {
+      "x": 1600,
+      "y": 720
+    },
+    "referencePixelsPerUnit": 100,
+    "scaleMode": "scale-with-screen-size",
+    "screenMatch": {
+      "mode": "expand"
+    }
+  },
+  "nodes": [
+    {
+      "id": "CAB-58fee432e380d69d00587a254d700d06:-9100596120116235203",
+      "parentId": null,
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 1,
+          "y": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "components": []
+    },
+    {
+      "id": "CAB-58fee432e380d69d00587a254d700d06:6929227537661654077",
+      "parentId": "CAB-58fee432e380d69d00587a254d700d06:-9100596120116235203",
+      "order": 6,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": -115.72772979736328,
+          "y": -232.0543975830078
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": -720
+        }
+      },
+      "components": []
+    },
+    {
+      "id": "CAB-58fee432e380d69d00587a254d700d06:4415792441868383293",
+      "parentId": "CAB-58fee432e380d69d00587a254d700d06:6929227537661654077",
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 0.8799999952316284,
+          "y": 0.8799999952316284
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 44.459999084472656,
+          "y": 79.69996643066406
+        },
+        "sizeDelta": {
+          "x": 100,
+          "y": 100
+        }
+      },
+      "components": []
+    },
+    {
+      "id": "CAB-58fee432e380d69d00587a254d700d06:-9004059500204231619",
+      "parentId": "CAB-58fee432e380d69d00587a254d700d06:4415792441868383293",
+      "order": 0,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 100,
+          "y": 100
+        }
+      },
+      "components": []
+    },
+    {
+      "id": "CAB-58fee432e380d69d00587a254d700d06:-858283199173987267",
+      "parentId": "CAB-58fee432e380d69d00587a254d700d06:-9004059500204231619",
+      "order": 0,
+      "active": false,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1.3899999856948853,
+          "y": 1.3899999856948853
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": -38,
+          "y": 227
+        },
+        "sizeDelta": {
+          "x": 1600,
+          "y": 1600
+        }
+      },
+      "components": [
+        {
+          "id": "CAB-58fee432e380d69d00587a254d700d06:3499149951114507325",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "kind": "image",
+          "mediaId": "repeat-image:CAB-c03c491542321b133a7548a84300c54c:1671131715384593013",
+          "blendMode": "normal",
+          "uvRect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAB-58fee432e380d69d00587a254d700d06:-6434231993740069827",
+      "parentId": "CAB-58fee432e380d69d00587a254d700d06:-9004059500204231619",
+      "order": 2,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1.409999966621399,
+          "y": 1.409999966621399
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 6,
+          "y": 284
+        },
+        "sizeDelta": {
+          "x": 1600,
+          "y": 1600
+        }
+      },
+      "components": [
+        {
+          "id": "CAB-58fee432e380d69d00587a254d700d06:4083235851595445309",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "kind": "image",
+          "mediaId": "repeat-image:CAB-c03c491542321b133a7548a84300c54c:-3122606398178584639",
+          "blendMode": "normal",
+          "uvRect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAB-58fee432e380d69d00587a254d700d06:-504183276552227779",
+      "parentId": "CAB-58fee432e380d69d00587a254d700d06:-9004059500204231619",
+      "order": 3,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1.1999999284744263,
+          "y": 1.1999999284744263
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 13,
+          "y": 1849.699951171875
+        },
+        "sizeDelta": {
+          "x": 1600,
+          "y": 1600
+        }
+      },
+      "components": [
+        {
+          "id": "CAB-58fee432e380d69d00587a254d700d06:-2517868652848516035",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "kind": "image",
+          "mediaId": "image:CAB-c03c491542321b133a7548a84300c54c:-3544258696423549542",
+          "blendMode": "normal",
+          "uvRect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAB-58fee432e380d69d00587a254d700d06:4408484555847922749",
+      "parentId": "CAB-58fee432e380d69d00587a254d700d06:4415792441868383293",
+      "order": 3,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "components": [
+        {
+          "id": "CAB-58fee432e380d69d00587a254d700d06:5399270664608511037",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "kind": "spine",
+          "mediaId": "spine:CAB-1cf4c0776b6f1dccd53a41619b8cb85f:2609805655490549238",
+          "skin": "default",
+          "flipX": false,
+          "flipY": false,
+          "renderScale": 1,
+          "initialAnimation": null,
+          "initialLoop": true
+        }
+      ]
+    },
+    {
+      "id": "CAB-58fee432e380d69d00587a254d700d06:4586174804843000893",
+      "parentId": "CAB-58fee432e380d69d00587a254d700d06:4415792441868383293",
+      "order": 5,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 0.31171756982803345,
+          "y": -0.5
+        },
+        "rotationDegrees": -86.01998875191343,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 135,
+          "y": -9
+        },
+        "sizeDelta": {
+          "x": 1600,
+          "y": 1600
+        }
+      },
+      "components": [
+        {
+          "id": "CAB-58fee432e380d69d00587a254d700d06:7342472761622230077",
+          "enabled": true,
+          "color": {
+            "r": 0.26274511218070984,
+            "g": 0.7362008094787598,
+            "b": 0.800000011920929,
+            "a": 0.23529411852359772
+          },
+          "kind": "image",
+          "mediaId": "image:CAB-e244d5580fbb59db1c88a4d801946d2e:-516424731761139920",
+          "blendMode": "additive",
+          "uvRect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAB-58fee432e380d69d00587a254d700d06:4947992870470186045",
+      "parentId": "CAB-58fee432e380d69d00587a254d700d06:4415792441868383293",
+      "order": 6,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 2,
+          "y": 2
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 154,
+          "y": -1258
+        },
+        "sizeDelta": {
+          "x": 1600,
+          "y": 1600
+        }
+      },
+      "components": [
+        {
+          "id": "CAB-58fee432e380d69d00587a254d700d06:2445650514872792125",
+          "enabled": true,
+          "color": {
+            "r": 0.2974565029144287,
+            "g": 0.3052617609500885,
+            "b": 0.4025156497955322,
+            "a": 0.2980392277240753
+          },
+          "kind": "image",
+          "mediaId": "image:CAB-e244d5580fbb59db1c88a4d801946d2e:-516424731761139920",
+          "blendMode": "additive",
+          "uvRect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAB-58fee432e380d69d00587a254d700d06:3774523099360031805",
+      "parentId": "CAB-58fee432e380d69d00587a254d700d06:4415792441868383293",
+      "order": 7,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1.4900000095367432,
+          "y": 1.4900000095367432
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 28,
+          "y": 206
+        },
+        "sizeDelta": {
+          "x": 1600,
+          "y": 1600
+        }
+      },
+      "components": [
+        {
+          "id": "CAB-58fee432e380d69d00587a254d700d06:-1698909648694381507",
+          "enabled": true,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "kind": "image",
+          "mediaId": "image:CAB-c03c491542321b133a7548a84300c54c:-5181664025661653512",
+          "blendMode": "normal",
+          "uvRect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAB-58fee432e380d69d00587a254d700d06:-4728806672986639299",
+      "parentId": "CAB-58fee432e380d69d00587a254d700d06:4415792441868383293",
+      "order": 12,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 5,
+          "y": 5
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "sizeDelta": {
+          "x": 1600,
+          "y": 1600
+        }
+      },
+      "components": [
+        {
+          "id": "CAB-58fee432e380d69d00587a254d700d06:-8853318843000851395",
+          "enabled": true,
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0
+          },
+          "kind": "image",
+          "mediaId": "image:CAB-e244d5580fbb59db1c88a4d801946d2e:-516424731761139920",
+          "blendMode": "normal",
+          "uvRect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAB-58fee432e380d69d00587a254d700d06:-36578901178747843",
+      "parentId": "CAB-58fee432e380d69d00587a254d700d06:4415792441868383293",
+      "order": 19,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 0,
+          "y": -742
+        },
+        "sizeDelta": {
+          "x": 3000,
+          "y": 550
+        }
+      },
+      "components": [
+        {
+          "id": "CAB-58fee432e380d69d00587a254d700d06:-2536489455695662019",
+          "enabled": true,
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          },
+          "kind": "image",
+          "mediaId": "image:CAB-eed5b6a0c2fa3e2e02a6dd0d09a9a8df:-5553887036838474472",
+          "blendMode": "normal",
+          "uvRect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "CAB-58fee432e380d69d00587a254d700d06:7178096350608323645",
+      "parentId": "CAB-58fee432e380d69d00587a254d700d06:-9100596120116235203",
+      "order": 7,
+      "active": true,
+      "opacity": 1,
+      "layout": {
+        "scale": {
+          "x": 5,
+          "y": 5
+        },
+        "rotationDegrees": 0,
+        "kind": "rect",
+        "anchorMin": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchorMax": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "anchoredPosition": {
+          "x": 237,
+          "y": 228
+        },
+        "sizeDelta": {
+          "x": 1600,
+          "y": 1600
+        }
+      },
+      "components": [
+        {
+          "id": "CAB-58fee432e380d69d00587a254d700d06:8111410352834901053",
+          "enabled": true,
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          },
+          "kind": "image",
+          "mediaId": "repeat-image:CAB-c03c491542321b133a7548a84300c54c:-3104557070129264273",
+          "blendMode": "normal",
+          "uvRect": {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ]
+    }
+  ],
+  "media": {
+    "repeat-image:CAB-c03c491542321b133a7548a84300c54c:1671131715384593013": {
+      "kind": "image",
+      "file": {
+        "url": "060707/Rafina_Geared_Patroller/cutscene/backgrounds/background-01-425d1986.png",
+        "sha256": "425d1986ebcd7a2c7a2d79a5011c0eca9625a5822649b83a5f8bd55b79a8c3ea",
+        "bytes": 957839
+      },
+      "width": 1024,
+      "height": 1024,
+      "wrapMode": "repeat"
+    },
+    "repeat-image:CAB-c03c491542321b133a7548a84300c54c:-3122606398178584639": {
+      "kind": "image",
+      "file": {
+        "url": "060707/Rafina_Geared_Patroller/cutscene/backgrounds/background-02-99b8a119.png",
+        "sha256": "99b8a11956f8c900c4590b6a5bad31c148f3b98b3fb60eb37476a9409ca7b095",
+        "bytes": 561962
+      },
+      "width": 1024,
+      "height": 1024,
+      "wrapMode": "repeat"
+    },
+    "image:CAB-c03c491542321b133a7548a84300c54c:-3544258696423549542": {
+      "kind": "image",
+      "file": {
+        "url": "060707/Rafina_Geared_Patroller/cutscene/backgrounds/background-03-0249d6bf.png",
+        "sha256": "0249d6bfaf633d6242b590b2ae7c9fac532ff08a18093bc8ee34e948c90cb62d",
+        "bytes": 1113936
+      },
+      "width": 1024,
+      "height": 1024
+    },
+    "spine:CAB-1cf4c0776b6f1dccd53a41619b8cb85f:2609805655490549238": {
+      "kind": "spine",
+      "version": "4.2.43",
+      "skeleton": {
+        "url": "060707/Rafina_Geared_Patroller/cutscene/full_ultimate_Rafina_Geared_Patroller/cutscene_char060707.skel",
+        "sha256": "d42bbee157dd1fff4ae4414feca48c324840c5f24fa5d46eb08d800de372f3e2",
+        "bytes": 3067210
+      },
+      "atlas": {
+        "url": "060707/Rafina_Geared_Patroller/cutscene/full_ultimate_Rafina_Geared_Patroller/cutscene_char060707.atlas",
+        "sha256": "811064fc5a72bbd223685ee619aeed412fe5a12578d125632a6d2742e3efd461",
+        "bytes": 8590
+      },
+      "pages": {
+        "cutscene_char060707.png": {
+          "url": "060707/Rafina_Geared_Patroller/cutscene/full_ultimate_Rafina_Geared_Patroller/cutscene_char060707.png",
+          "sha256": "537240023b4d5fda2b55a22eb8e94e98ac2198f0c4042f78317fa15b4280c6d3",
+          "bytes": 5010999
+        },
+        "cutscene_char060707_2.png": {
+          "url": "060707/Rafina_Geared_Patroller/cutscene/full_ultimate_Rafina_Geared_Patroller/cutscene_char060707_2.png",
+          "sha256": "660a84373019bf98b401d02a64883e582eafef19b888471afe3aae1f052ba5e5",
+          "bytes": 4395960
+        },
+        "cutscene_char060707_3.png": {
+          "url": "060707/Rafina_Geared_Patroller/cutscene/full_ultimate_Rafina_Geared_Patroller/cutscene_char060707_3.png",
+          "sha256": "9f13d533234b04aaaa98af16b4c27f1b481dfb7c7c8845e2418626e715a830ad",
+          "bytes": 2811633
+        }
+      },
+      "parseScale": 0.009999999776482582,
+      "defaultMixSeconds": 0,
+      "mixes": []
+    },
+    "image:CAB-e244d5580fbb59db1c88a4d801946d2e:-516424731761139920": {
+      "kind": "image",
+      "file": {
+        "url": "060707/Rafina_Geared_Patroller/cutscene/effects/effect-01-d16a81bd.png",
+        "sha256": "d16a81bd48edfbe02c1cf02a74bfc20438d32fb7e9739fa511bf01de8cea9b44",
+        "bytes": 3007
+      },
+      "width": 95,
+      "height": 96
+    },
+    "image:CAB-c03c491542321b133a7548a84300c54c:-5181664025661653512": {
+      "kind": "image",
+      "file": {
+        "url": "060707/Rafina_Geared_Patroller/cutscene/backgrounds/background-04-b8ab4edf.png",
+        "sha256": "b8ab4edf056784ac9b0590e0c52c6dcbaa3cd55a4d5bdc7296949ea17a6e6d47",
+        "bytes": 277110
+      },
+      "width": 1024,
+      "height": 1024
+    },
+    "image:CAB-eed5b6a0c2fa3e2e02a6dd0d09a9a8df:-5553887036838474472": {
+      "kind": "image",
+      "file": {
+        "url": "060707/Rafina_Geared_Patroller/cutscene/effects/effect-02-6a922938.png",
+        "sha256": "6a922938167108ceb3cd8aabaf1f3775fc123f5c2e1afe5e6573fe6978bc4758",
+        "bytes": 1309
+      },
+      "width": 18,
+      "height": 239
+    },
+    "repeat-image:CAB-c03c491542321b133a7548a84300c54c:-3104557070129264273": {
+      "kind": "image",
+      "file": {
+        "url": "060707/Rafina_Geared_Patroller/cutscene/effects/effect-03-46265c8b.png",
+        "sha256": "46265c8b9be73fbf09f187a4ad6c13f1164ac5ea07965dee8eb63fe2336a505b",
+        "bytes": 350
+      },
+      "width": 32,
+      "height": 32,
+      "wrapMode": "repeat"
+    },
+    "scene-audio:0": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "ready",
+          "file": {
+            "url": "060707/Rafina_Geared_Patroller/cutscene/audio/voice-01-JP-de25b203.wav",
+            "bytes": 183852,
+            "sha256": "de25b20300bf6436a09cba795aec57b992ef529c8d0f134f12eb80486826c0fd"
+          },
+          "durationSeconds": 1.9146666666666667
+        },
+        "JP_R18": {
+          "state": "ready",
+          "file": {
+            "url": "060707/Rafina_Geared_Patroller/cutscene/audio/voice-01-JP_R18-24239ec9.wav",
+            "bytes": 262700,
+            "sha256": "24239ec9737de5545f382099e4749ce2878a1384f948444a32fa82ced95f4867"
+          },
+          "durationSeconds": 2.736
+        },
+        "KR": {
+          "state": "ready",
+          "file": {
+            "url": "060707/Rafina_Geared_Patroller/cutscene/audio/voice-01-KR-8f069555.wav",
+            "bytes": 216108,
+            "sha256": "8f06955506018e39f6a4e1a3d6dc90bb795fc65712cd15fcf03224efa2929e05"
+          },
+          "durationSeconds": 2.2506666666666666
+        }
+      }
+    },
+    "scene-audio:1": {
+      "kind": "audio",
+      "role": "effect",
+      "variants": {
+        "default": {
+          "state": "ready",
+          "file": {
+            "url": "060707/Rafina_Geared_Patroller/cutscene/audio/effect-02-default-8758bd93.wav",
+            "bytes": 1905492,
+            "sha256": "8758bd93edd468351d3f280d45e4c648d475b91029c7ac93d4d6e36fea8bfa4e"
+          },
+          "durationSeconds": 9.924208333333333
+        }
+      }
+    },
+    "scene-audio:2": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "ready",
+          "file": {
+            "url": "060707/Rafina_Geared_Patroller/cutscene/audio/voice-03-JP-2668c7f3.wav",
+            "bytes": 85036,
+            "sha256": "2668c7f328f449fee9ccc6ac41561337ac96d1b70785b2856604880593646ae7"
+          },
+          "durationSeconds": 0.8853333333333333
+        },
+        "JP_R18": {
+          "state": "ready",
+          "file": {
+            "url": "060707/Rafina_Geared_Patroller/cutscene/audio/voice-03-JP_R18-f6eed8c8.wav",
+            "bytes": 126508,
+            "sha256": "f6eed8c8fb9c5cca2146466a93be768cfa6600c861a2f1dd9770354dcfe994c7"
+          },
+          "durationSeconds": 1.4678490180602628
+        },
+        "KR": {
+          "state": "ready",
+          "file": {
+            "url": "060707/Rafina_Geared_Patroller/cutscene/audio/voice-03-KR-77a8c7d5.wav",
+            "bytes": 92716,
+            "sha256": "77a8c7d529f84cf0001db5b31019a5a21ef372f10fe0365cbae6fdbbf6d43b1c"
+          },
+          "durationSeconds": 0.9653333333333334
+        }
+      }
+    },
+    "scene-audio:3": {
+      "kind": "audio",
+      "role": "voice",
+      "variants": {
+        "JP": {
+          "state": "ready",
+          "file": {
+            "url": "060707/Rafina_Geared_Patroller/cutscene/audio/voice-04-JP-c3d3c902.wav",
+            "bytes": 81964,
+            "sha256": "c3d3c9020ce3272971631b842a3212b4fd0a19ae67993ee724c322d04844f689"
+          },
+          "durationSeconds": 0.8533333333333334
+        },
+        "JP_R18": {
+          "state": "ready",
+          "file": {
+            "url": "060707/Rafina_Geared_Patroller/cutscene/audio/voice-04-JP_R18-0359f525.wav",
+            "bytes": 113196,
+            "sha256": "0359f525bcd3fbddbf742b6c88552812b0be0cd1762913d23f9d4efa80a045f4"
+          },
+          "durationSeconds": 1.1786666666666668
+        },
+        "KR": {
+          "state": "ready",
+          "file": {
+            "url": "060707/Rafina_Geared_Patroller/cutscene/audio/voice-04-KR-afd1791a.wav",
+            "bytes": 72236,
+            "sha256": "afd1791a7713638dc6252cad38750f998cd7d2c72f5838d8c1b6a7e333d5de3c"
+          },
+          "durationSeconds": 0.752
+        }
+      }
+    }
+  },
+  "layoutProfiles": [
+    {
+      "id": "portrait",
+      "orientation": "portrait",
+      "referenceSize": {
+        "x": 720,
+        "y": 1600
+      },
+      "nodeLayouts": {
+        "CAB-58fee432e380d69d00587a254d700d06:6929227537661654077": {
+          "kind": "rect",
+          "anchorMin": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "anchorMax": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "anchoredPosition": {
+            "x": -115.72772979736328,
+            "y": -232.05445861816406
+          },
+          "sizeDelta": {
+            "x": 0,
+            "y": -720
+          },
+          "scale": {
+            "x": 0.8799999952316284,
+            "y": 0.8799999952316284
+          },
+          "rotationDegrees": 0
+        }
+      }
+    },
+    {
+      "id": "landscape",
+      "orientation": "landscape",
+      "referenceSize": {
+        "x": 1600,
+        "y": 720
+      },
+      "nodeLayouts": {
+        "CAB-58fee432e380d69d00587a254d700d06:6929227537661654077": {
+          "kind": "rect",
+          "anchorMin": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "anchorMax": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "anchoredPosition": {
+            "x": -115.72772979736328,
+            "y": -232.0543975830078
+          },
+          "sizeDelta": {
+            "x": 0,
+            "y": -720
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotationDegrees": 0
+        }
+      }
+    }
+  ],
+  "timeline": {
+    "durationSeconds": 9.383333333332,
+    "spineTracks": [
+      {
+        "targetComponentId": "CAB-58fee432e380d69d00587a254d700d06:5399270664608511037",
+        "trackIndex": 0,
+        "clips": [
+          {
+            "id": "CAB-58fee432e380d69d00587a254d700d06:-5982727300363078089:clip:0",
+            "animation": "A_cut",
+            "start": 0,
+            "duration": 3.6666667461395264,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "mix-out",
+              "seconds": 0
+            },
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          },
+          {
+            "id": "CAB-58fee432e380d69d00587a254d700d06:-5982727300363078089:clip:1",
+            "animation": "B_cut",
+            "start": 3.6666667461395264,
+            "duration": 5.716666587192474,
+            "clipIn": 0,
+            "speed": 1,
+            "loop": false,
+            "mix": {
+              "mode": "explicit",
+              "seconds": 0
+            },
+            "end": {
+              "mode": "mix-out",
+              "seconds": 0
+            },
+            "alpha": 1,
+            "holdPrevious": false,
+            "pauseWithScene": true,
+            "thresholds": {
+              "attachment": 0.5,
+              "event": 0.5,
+              "drawOrder": 0.5
+            }
+          }
+        ]
+      }
+    ],
+    "activationTracks": [],
+    "propertyTracks": [
+      {
+        "kind": "scalar",
+        "target": {
+          "kind": "node",
+          "id": "CAB-58fee432e380d69d00587a254d700d06:4415792441868383293",
+          "property": "layout.scale.x"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": 0.882890522480011,
+            "interpolation": "step"
+          },
+          {
+            "time": 0.23333333432674408,
+            "value": 0.882890522480011,
+            "interpolation": "cubic",
+            "coefficients": [
+              -0.06237827241420746,
+              0.09592188894748688,
+              0
+            ]
+          },
+          {
+            "time": 0.9333333373069763,
+            "value": 0.9084964990615845,
+            "interpolation": "cubic",
+            "coefficients": [
+              -0.6107035279273987,
+              0.24145987629890442,
+              0.04259457811713219
+            ]
+          },
+          {
+            "time": 1.2666666507720947,
+            "value": 0.9269049167633057,
+            "interpolation": "cubic",
+            "coefficients": [
+              0.3712114691734314,
+              -0.253808856010437,
+              0
+            ]
+          },
+          {
+            "time": 1.2833333015441895,
+            "value": 0.9268361330032349,
+            "interpolation": "cubic",
+            "coefficients": [
+              0.36226433515548706,
+              -0.23547184467315674,
+              -0.008150945417582989
+            ]
+          },
+          {
+            "time": 1.7333333492279053,
+            "value": 0.9084964990615845,
+            "interpolation": "cubic",
+            "coefficients": [
+              -0.01866569183766842,
+              0.05274530500173569,
+              0
+            ]
+          },
+          {
+            "time": 2.3499999046325684,
+            "value": 0.9241771697998047,
+            "interpolation": "cubic",
+            "coefficients": [
+              -0.699126124382019,
+              0.34492191672325134,
+              0.0437580943107605
+            ]
+          },
+          {
+            "time": 2.7333333492279053,
+            "value": 0.952254593372345,
+            "interpolation": "cubic",
+            "coefficients": [
+              119.89019012451172,
+              -17.98351287841797,
+              0
+            ]
+          },
+          {
+            "time": 2.8333332538604736,
+            "value": 0.8923096656799316,
+            "interpolation": "cubic",
+            "coefficients": [
+              0.01356996688991785,
+              0.02005344070494175,
+              0
+            ]
+          },
+          {
+            "time": 3.299999952316284,
+            "value": 0.8980559706687927,
+            "interpolation": "cubic",
+            "coefficients": [
+              -1.228402018547058,
+              0.8083000183105469,
+              0.027582257986068726
+            ]
+          },
+          {
+            "time": 3.6666667461395264,
+            "value": 0.9562852382659912,
+            "interpolation": "cubic",
+            "coefficients": [
+              -0.3004803955554962,
+              0.10048023611307144,
+              0.1248798817396164
+            ]
+          },
+          {
+            "time": 4.166666507720947,
+            "value": 1.0062851905822754,
+            "interpolation": "cubic",
+            "coefficients": [
+              0.1964120864868164,
+              -0.11784727871417999,
+              0
+            ]
+          },
+          {
+            "time": 4.566666603088379,
+            "value": 1,
+            "interpolation": "cubic",
+            "coefficients": [
+              0.03319356217980385,
+              0.007861628197133541,
+              0
+            ]
+          },
+          {
+            "time": 5.166666507720947,
+            "value": 1.0099999904632568,
+            "interpolation": "cubic",
+            "coefficients": [
+              -4.156289100646973,
+              2.2023489475250244,
+              0.045282986015081406
+            ]
+          },
+          {
+            "time": 5.449999809265137,
+            "value": 1.1050934791564941,
+            "interpolation": "cubic",
+            "coefficients": [
+              -1.1184120178222656,
+              0.3187980651855469,
+              0.2923077344894409
+            ]
+          },
+          {
+            "time": 5.816666603088379,
+            "value": 1.2000000476837158,
+            "interpolation": "cubic",
+            "coefficients": [
+              0.07765580713748932,
+              -0.12071341276168823,
+              0.07499989867210388
+            ]
+          },
+          {
+            "time": 5.983333110809326,
+            "value": 1.2095063924789429,
+            "interpolation": "cubic",
+            "coefficients": [
+              0.07771996408700943,
+              -0.08187171816825867,
+              0.041233453899621964
+            ]
+          },
+          {
+            "time": 6.516666889190674,
+            "value": 1.2200000286102295,
+            "interpolation": "cubic",
+            "coefficients": [
+              -0.008649121038615704,
+              -0.0027466663159430027,
+              0.020224696025252342
+            ]
+          },
+          {
+            "time": 7.300000190734863,
+            "value": 1.2300000190734863,
+            "interpolation": "cubic",
+            "coefficients": [
+              0.16547039151191711,
+              -0.1744328737258911,
+              0
+            ]
+          },
+          {
+            "time": 7.666666507720947,
+            "value": 1.2147055864334106,
+            "interpolation": "cubic",
+            "coefficients": [
+              -0.21162094175815582,
+              0.0016122584929689765,
+              -0.061177726835012436
+            ]
+          },
+          {
+            "time": 8.300000190734863,
+            "value": 1.1228467226028442,
+            "interpolation": "cubic",
+            "coefficients": [
+              4.301219940185547,
+              -2.4317212104797363,
+              -0.3137863576412201
+            ]
+          },
+          {
+            "time": 8.333333015441895,
+            "value": 1.1098448038101196,
+            "interpolation": "cubic",
+            "coefficients": [
+              4.297867298126221,
+              -2.001772880554199,
+              -0.4615616798400879
+            ]
+          },
+          {
+            "time": 8.733333587646484,
+            "value": 0.8799999952316284,
+            "interpolation": "step"
+          },
+          {
+            "time": 9.233333587646484,
+            "value": 0.8799999952316284,
+            "interpolation": "step"
+          }
+        ]
+      },
+      {
+        "kind": "scalar",
+        "target": {
+          "kind": "node",
+          "id": "CAB-58fee432e380d69d00587a254d700d06:4415792441868383293",
+          "property": "layout.scale.y"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": 0.882890522480011,
+            "interpolation": "step"
+          },
+          {
+            "time": 0.23333333432674408,
+            "value": 0.882890522480011,
+            "interpolation": "cubic",
+            "coefficients": [
+              -0.06237827241420746,
+              0.09592188894748688,
+              0
+            ]
+          },
+          {
+            "time": 0.9333333373069763,
+            "value": 0.9084964990615845,
+            "interpolation": "cubic",
+            "coefficients": [
+              -0.6107035279273987,
+              0.24145987629890442,
+              0.04259457811713219
+            ]
+          },
+          {
+            "time": 1.2666666507720947,
+            "value": 0.9269049167633057,
+            "interpolation": "cubic",
+            "coefficients": [
+              0.3712114691734314,
+              -0.253808856010437,
+              0
+            ]
+          },
+          {
+            "time": 1.2833333015441895,
+            "value": 0.9268361330032349,
+            "interpolation": "cubic",
+            "coefficients": [
+              0.36226433515548706,
+              -0.23547184467315674,
+              -0.008150945417582989
+            ]
+          },
+          {
+            "time": 1.7333333492279053,
+            "value": 0.9084964990615845,
+            "interpolation": "cubic",
+            "coefficients": [
+              -0.01866569183766842,
+              0.05274530500173569,
+              0
+            ]
+          },
+          {
+            "time": 2.3499999046325684,
+            "value": 0.9241771697998047,
+            "interpolation": "cubic",
+            "coefficients": [
+              -0.699126124382019,
+              0.34492191672325134,
+              0.0437580943107605
+            ]
+          },
+          {
+            "time": 2.7333333492279053,
+            "value": 0.952254593372345,
+            "interpolation": "cubic",
+            "coefficients": [
+              119.89019012451172,
+              -17.98351287841797,
+              0
+            ]
+          },
+          {
+            "time": 2.8333332538604736,
+            "value": 0.8923096656799316,
+            "interpolation": "cubic",
+            "coefficients": [
+              0.01356996688991785,
+              0.02005344070494175,
+              0
+            ]
+          },
+          {
+            "time": 3.299999952316284,
+            "value": 0.8980559706687927,
+            "interpolation": "cubic",
+            "coefficients": [
+              -1.228402018547058,
+              0.8083000183105469,
+              0.027582257986068726
+            ]
+          },
+          {
+            "time": 3.6666667461395264,
+            "value": 0.9562852382659912,
+            "interpolation": "cubic",
+            "coefficients": [
+              -0.3004803955554962,
+              0.10048023611307144,
+              0.1248798817396164
+            ]
+          },
+          {
+            "time": 4.166666507720947,
+            "value": 1.0062851905822754,
+            "interpolation": "cubic",
+            "coefficients": [
+              0.1964120864868164,
+              -0.11784727871417999,
+              0
+            ]
+          },
+          {
+            "time": 4.566666603088379,
+            "value": 1,
+            "interpolation": "cubic",
+            "coefficients": [
+              0.03319356217980385,
+              0.007861628197133541,
+              0
+            ]
+          },
+          {
+            "time": 5.166666507720947,
+            "value": 1.0099999904632568,
+            "interpolation": "cubic",
+            "coefficients": [
+              -4.156289100646973,
+              2.2023489475250244,
+              0.045282986015081406
+            ]
+          },
+          {
+            "time": 5.449999809265137,
+            "value": 1.1050934791564941,
+            "interpolation": "cubic",
+            "coefficients": [
+              -1.1184120178222656,
+              0.3187980651855469,
+              0.2923077344894409
+            ]
+          },
+          {
+            "time": 5.816666603088379,
+            "value": 1.2000000476837158,
+            "interpolation": "cubic",
+            "coefficients": [
+              0.07765580713748932,
+              -0.12071341276168823,
+              0.07499989867210388
+            ]
+          },
+          {
+            "time": 5.983333110809326,
+            "value": 1.2095063924789429,
+            "interpolation": "cubic",
+            "coefficients": [
+              0.07771996408700943,
+              -0.08187171816825867,
+              0.041233453899621964
+            ]
+          },
+          {
+            "time": 6.516666889190674,
+            "value": 1.2200000286102295,
+            "interpolation": "cubic",
+            "coefficients": [
+              -0.008649121038615704,
+              -0.0027466663159430027,
+              0.020224696025252342
+            ]
+          },
+          {
+            "time": 7.300000190734863,
+            "value": 1.2300000190734863,
+            "interpolation": "cubic",
+            "coefficients": [
+              0.16547039151191711,
+              -0.1744328737258911,
+              0
+            ]
+          },
+          {
+            "time": 7.666666507720947,
+            "value": 1.2147055864334106,
+            "interpolation": "cubic",
+            "coefficients": [
+              -0.21162094175815582,
+              0.0016122584929689765,
+              -0.061177726835012436
+            ]
+          },
+          {
+            "time": 8.300000190734863,
+            "value": 1.1228467226028442,
+            "interpolation": "cubic",
+            "coefficients": [
+              4.301219940185547,
+              -2.4317212104797363,
+              -0.3137863576412201
+            ]
+          },
+          {
+            "time": 8.333333015441895,
+            "value": 1.1098448038101196,
+            "interpolation": "cubic",
+            "coefficients": [
+              4.297867298126221,
+              -2.001772880554199,
+              -0.4615616798400879
+            ]
+          },
+          {
+            "time": 8.733333587646484,
+            "value": 0.8799999952316284,
+            "interpolation": "step"
+          },
+          {
+            "time": 9.233333587646484,
+            "value": 0.8799999952316284,
+            "interpolation": "step"
+          }
+        ]
+      },
+      {
+        "kind": "scalar",
+        "target": {
+          "kind": "node",
+          "id": "CAB-58fee432e380d69d00587a254d700d06:3774523099360031805",
+          "property": "layout.scale.x"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": 1.4500000476837158,
+            "interpolation": "step"
+          },
+          {
+            "time": 3.6666667461395264,
+            "value": 1.4500000476837158,
+            "interpolation": "cubic",
+            "coefficients": [
+              -0.10973931103944778,
+              0.1481480449438095,
+              0
+            ]
+          },
+          {
+            "time": 4.566666603088379,
+            "value": 1.4900000095367432,
+            "interpolation": "step"
+          }
+        ]
+      },
+      {
+        "kind": "scalar",
+        "target": {
+          "kind": "node",
+          "id": "CAB-58fee432e380d69d00587a254d700d06:3774523099360031805",
+          "property": "layout.scale.y"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": 1.4500000476837158,
+            "interpolation": "step"
+          },
+          {
+            "time": 3.6666667461395264,
+            "value": 1.4500000476837158,
+            "interpolation": "cubic",
+            "coefficients": [
+              -0.10973931103944778,
+              0.1481480449438095,
+              0
+            ]
+          },
+          {
+            "time": 4.566666603088379,
+            "value": 1.4900000095367432,
+            "interpolation": "step"
+          }
+        ]
+      },
+      {
+        "kind": "boolean",
+        "target": {
+          "kind": "node",
+          "id": "CAB-58fee432e380d69d00587a254d700d06:-858283199173987267",
+          "property": "active"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": true
+          },
+          {
+            "time": 3.6500000953674316,
+            "value": true
+          },
+          {
+            "time": 3.6666667461395264,
+            "value": false
+          }
+        ]
+      },
+      {
+        "kind": "boolean",
+        "target": {
+          "kind": "node",
+          "id": "CAB-58fee432e380d69d00587a254d700d06:3774523099360031805",
+          "property": "active"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": false
+          },
+          {
+            "time": 3.6500000953674316,
+            "value": false
+          },
+          {
+            "time": 3.6666667461395264,
+            "value": true
+          }
+        ]
+      },
+      {
+        "kind": "boolean",
+        "target": {
+          "kind": "node",
+          "id": "CAB-58fee432e380d69d00587a254d700d06:-504183276552227779",
+          "property": "active"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": false
+          },
+          {
+            "time": 3.6500000953674316,
+            "value": false
+          },
+          {
+            "time": 3.6666667461395264,
+            "value": true
+          }
+        ]
+      },
+      {
+        "kind": "boolean",
+        "target": {
+          "kind": "node",
+          "id": "CAB-58fee432e380d69d00587a254d700d06:-6434231993740069827",
+          "property": "active"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": false
+          },
+          {
+            "time": 3.6500000953674316,
+            "value": false
+          },
+          {
+            "time": 3.6666667461395264,
+            "value": true
+          }
+        ]
+      },
+      {
+        "kind": "scalar",
+        "target": {
+          "kind": "node",
+          "id": "CAB-58fee432e380d69d00587a254d700d06:-504183276552227779",
+          "property": "layout.anchoredPosition.y"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": 434,
+            "interpolation": "step"
+          },
+          {
+            "time": 7.650000095367432,
+            "value": 434,
+            "interpolation": "cubic",
+            "coefficients": [
+              -770.133056640625,
+              1661.498291015625,
+              0
+            ]
+          },
+          {
+            "time": 8.533333778381348,
+            "value": 1199.6199951171875,
+            "interpolation": "cubic",
+            "coefficients": [
+              -17950.53125,
+              8328.365234375,
+              1132.5604248046875
+            ]
+          },
+          {
+            "time": 8.899999618530273,
+            "value": 1849.699951171875,
+            "interpolation": "step"
+          }
+        ]
+      },
+      {
+        "kind": "scalar",
+        "target": {
+          "kind": "node",
+          "id": "CAB-58fee432e380d69d00587a254d700d06:4415792441868383293",
+          "property": "layout.anchoredPosition.y"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": 0,
+            "interpolation": "cubic",
+            "coefficients": [
+              -34560,
+              4320,
+              0
+            ]
+          },
+          {
+            "time": 0.0833333358168602,
+            "value": 10,
+            "interpolation": "cubic",
+            "coefficients": [
+              12594.7509765625,
+              -2204.08154296875,
+              0
+            ]
+          },
+          {
+            "time": 0.20000000298023224,
+            "value": 0,
+            "interpolation": "cubic",
+            "coefficients": [
+              -34560.0078125,
+              4320.0009765625,
+              0
+            ]
+          },
+          {
+            "time": 0.28333333134651184,
+            "value": 10,
+            "interpolation": "cubic",
+            "coefficients": [
+              10000.0029296875,
+              -1500.0003662109375,
+              0
+            ]
+          },
+          {
+            "time": 0.38333332538604736,
+            "value": 5,
+            "interpolation": "cubic",
+            "coefficients": [
+              -33750.00390625,
+              3375.00048828125,
+              0
+            ]
+          },
+          {
+            "time": 0.44999998807907104,
+            "value": 10,
+            "interpolation": "cubic",
+            "coefficients": [
+              34559.953125,
+              -4319.99609375,
+              0
+            ]
+          },
+          {
+            "time": 0.5333333611488342,
+            "value": 0,
+            "interpolation": "cubic",
+            "coefficients": [
+              -34560.02734375,
+              4320.00244140625,
+              0
+            ]
+          },
+          {
+            "time": 0.6166666746139526,
+            "value": 10,
+            "interpolation": "cubic",
+            "coefficients": [
+              10000.0107421875,
+              -1500.0010986328125,
+              0
+            ]
+          },
+          {
+            "time": 0.7166666388511658,
+            "value": 5,
+            "interpolation": "cubic",
+            "coefficients": [
+              -33749.91796875,
+              3374.99462890625,
+              0
+            ]
+          },
+          {
+            "time": 0.7833333611488342,
+            "value": 10,
+            "interpolation": "cubic",
+            "coefficients": [
+              20000.021484375,
+              -3000.002197265625,
+              0
+            ]
+          },
+          {
+            "time": 0.8833333253860474,
+            "value": 0,
+            "interpolation": "cubic",
+            "coefficients": [
+              -19999.98828125,
+              2999.998779296875,
+              0
+            ]
+          },
+          {
+            "time": 0.9833333492279053,
+            "value": 10,
+            "interpolation": "cubic",
+            "coefficients": [
+              6297.37548828125,
+              -1102.040771484375,
+              0
+            ]
+          },
+          {
+            "time": 1.100000023841858,
+            "value": 5,
+            "interpolation": "cubic",
+            "coefficients": [
+              -33750.09765625,
+              3375.00634765625,
+              0
+            ]
+          },
+          {
+            "time": 1.1666666269302368,
+            "value": 10,
+            "interpolation": "cubic",
+            "coefficients": [
+              19999.98828125,
+              -2999.998779296875,
+              0
+            ]
+          },
+          {
+            "time": 1.2666666507720947,
+            "value": 0,
+            "interpolation": "cubic",
+            "coefficients": [
+              -12789.3759765625,
+              1918.40673828125,
+              0
+            ]
+          },
+          {
+            "time": 1.3666666746139526,
+            "value": 6.394691467285156,
+            "interpolation": "cubic",
+            "coefficients": [
+              508.56646728515625,
+              -216.14071655273438,
+              0
+            ]
+          },
+          {
+            "time": 1.649999976158142,
+            "value": 0.610927402973175,
+            "interpolation": "cubic",
+            "coefficients": [
+              -19988.66015625,
+              2498.58349609375,
+              0
+            ]
+          },
+          {
+            "time": 1.7333333492279053,
+            "value": 6.394691467285156,
+            "interpolation": "cubic",
+            "coefficients": [
+              12789.3759765625,
+              -1918.40673828125,
+              0
+            ]
+          },
+          {
+            "time": 1.8333333730697632,
+            "value": 0,
+            "interpolation": "cubic",
+            "coefficients": [
+              -20000.056640625,
+              3000.005615234375,
+              0
+            ]
+          },
+          {
+            "time": 1.9333332777023315,
+            "value": 10,
+            "interpolation": "cubic",
+            "coefficients": [
+              12594.7509765625,
+              -2204.08154296875,
+              0
+            ]
+          },
+          {
+            "time": 2.049999952316284,
+            "value": 0,
+            "interpolation": "cubic",
+            "coefficients": [
+              -2443.70556640625,
+              366.5563659667969,
+              0
+            ]
+          },
+          {
+            "time": 2.1500000953674316,
+            "value": 1.221858024597168,
+            "interpolation": "cubic",
+            "coefficients": [
+              4123.78271484375,
+              -412.37786865234375,
+              0
+            ]
+          },
+          {
+            "time": 2.2166666984558105,
+            "value": 0.610929012298584,
+            "interpolation": "step"
+          },
+          {
+            "time": 2.2666666507720947,
+            "value": 0.610929012298584,
+            "interpolation": "cubic",
+            "coefficients": [
+              -2111.376708984375,
+              263.9218444824219,
+              0
+            ]
+          },
+          {
+            "time": 2.3499999046325684,
+            "value": 1.221858024597168,
+            "interpolation": "cubic",
+            "coefficients": [
+              527844.1875,
+              -13196.091796875,
+              0
+            ]
+          },
+          {
+            "time": 2.366666555404663,
+            "value": 0,
+            "interpolation": "cubic",
+            "coefficients": [
+              -159998.171875,
+              11999.908203125,
+              0
+            ]
+          },
+          {
+            "time": 2.4166667461395264,
+            "value": 10,
+            "interpolation": "cubic",
+            "coefficients": [
+              10000.0283203125,
+              -1500.0028076171875,
+              0
+            ]
+          },
+          {
+            "time": 2.5166666507720947,
+            "value": 5,
+            "interpolation": "cubic",
+            "coefficients": [
+              -33750.09765625,
+              3375.00634765625,
+              0
+            ]
+          },
+          {
+            "time": 2.5833332538604736,
+            "value": 10,
+            "interpolation": "cubic",
+            "coefficients": [
+              34185.87109375,
+              -4288.82275390625,
+              0
+            ]
+          },
+          {
+            "time": 2.6666667461395264,
+            "value": 0,
+            "interpolation": "cubic",
+            "coefficients": [
+              -27.254356384277344,
+              15.898409843444824,
+              -2.596741199493408
+            ]
+          },
+          {
+            "time": 2.7833333015441895,
+            "value": -0.1298370361328125,
+            "interpolation": "cubic",
+            "coefficients": [
+              -11976.111328125,
+              2694.626953125,
+              0
+            ]
+          },
+          {
+            "time": 2.933333396911621,
+            "value": 20.079891204833984,
+            "interpolation": "cubic",
+            "coefficients": [
+              17280050,
+              -432000.8125,
+              0
+            ]
+          },
+          {
+            "time": 2.950000047683716,
+            "value": -19.920108795166016,
+            "interpolation": "cubic",
+            "coefficients": [
+              -5400015.5,
+              162000.3125,
+              0
+            ]
+          },
+          {
+            "time": 2.9666666984558105,
+            "value": 0.07989025115966797,
+            "interpolation": "cubic",
+            "coefficients": [
+              -1080003.125,
+              0,
+              900.0008544921875
+            ]
+          },
+          {
+            "time": 2.9833333492279053,
+            "value": 10.079890251159668,
+            "interpolation": "cubic",
+            "coefficients": [
+              4320012.5,
+              -108000.203125,
+              0
+            ]
+          },
+          {
+            "time": 3,
+            "value": 0.07989025115966797,
+            "interpolation": "cubic",
+            "coefficients": [
+              -2160006.25,
+              54000.1015625,
+              0
+            ]
+          },
+          {
+            "time": 3.0166666507720947,
+            "value": 5.079890251159668,
+            "interpolation": "cubic",
+            "coefficients": [
+              2160006.25,
+              -54000.1015625,
+              0
+            ]
+          },
+          {
+            "time": 3.0333333015441895,
+            "value": 0.07989025115966797,
+            "interpolation": "cubic",
+            "coefficients": [
+              -7034068.5,
+              175851.546875,
+              0
+            ]
+          },
+          {
+            "time": 3.049999952316284,
+            "value": 16.362411499023438,
+            "interpolation": "cubic",
+            "coefficients": [
+              15078085,
+              -376951.75,
+              0
+            ]
+          },
+          {
+            "time": 3.066666603088379,
+            "value": -18.540462493896484,
+            "interpolation": "cubic",
+            "coefficients": [
+              -6342186,
+              189470.03125,
+              0
+            ]
+          },
+          {
+            "time": 3.0833332538604736,
+            "value": 4.728119850158691,
+            "interpolation": "cubic",
+            "coefficients": [
+              -1077553.75,
+              -3976.728759765625,
+              1030.5174560546875
+            ]
+          },
+          {
+            "time": 3.0999999046325684,
+            "value": 15.810087203979492,
+            "interpolation": "cubic",
+            "coefficients": [
+              323667.40625,
+              -28536.201171875,
+              0
+            ]
+          },
+          {
+            "time": 3.116666555404663,
+            "value": 9.3818359375,
+            "interpolation": "cubic",
+            "coefficients": [
+              4582861.5,
+              -94128.828125,
+              -681.4834594726562
+            ]
+          },
+          {
+            "time": 3.133333444595337,
+            "value": -6.906170845031738,
+            "interpolation": "cubic",
+            "coefficients": [
+              -8041644.5,
+              201040.921875,
+              0
+            ]
+          },
+          {
+            "time": 3.1500000953674316,
+            "value": 11.708694458007812,
+            "interpolation": "cubic",
+            "coefficients": [
+              5026028,
+              -125650.5703125,
+              0
+            ]
+          },
+          {
+            "time": 3.1666667461395264,
+            "value": 0.07440349459648132,
+            "interpolation": "step"
+          },
+          {
+            "time": 3.6500000953674316,
+            "value": 0.07440349459648132,
+            "interpolation": "cubic",
+            "coefficients": [
+              -243262.375,
+              8108.7373046875,
+              0
+            ]
+          },
+          {
+            "time": 3.6666667461395264,
+            "value": 1.2006150484085083,
+            "interpolation": "cubic",
+            "coefficients": [
+              -168331.5625,
+              11949.126953125,
+              67.57275390625
+            ]
+          },
+          {
+            "time": 3.7166666984558105,
+            "value": 13.410625457763672,
+            "interpolation": "cubic",
+            "coefficients": [
+              659342.4375,
+              -32967.08984375,
+              0
+            ]
+          },
+          {
+            "time": 3.75,
+            "value": 1.2006150484085083,
+            "interpolation": "cubic",
+            "coefficients": [
+              -164835.609375,
+              10989.0302734375,
+              0
+            ]
+          },
+          {
+            "time": 3.7833333015441895,
+            "value": 7.305620193481445,
+            "interpolation": "cubic",
+            "coefficients": [
+              -659342.4375,
+              10989.0302734375,
+              183.15032958984375
+            ]
+          },
+          {
+            "time": 3.799999952316284,
+            "value": 10.358122825622559,
+            "interpolation": "cubic",
+            "coefficients": [
+              164835.609375,
+              -8241.7724609375,
+              0
+            ]
+          },
+          {
+            "time": 3.8333332538604736,
+            "value": 7.305620193481445,
+            "interpolation": "cubic",
+            "coefficients": [
+              -82417.78125,
+              4120.88525390625,
+              0
+            ]
+          },
+          {
+            "time": 3.866666555404663,
+            "value": 8.831871032714844,
+            "interpolation": "cubic",
+            "coefficients": [
+              82416.015625,
+              -4120.826171875,
+              0
+            ]
+          },
+          {
+            "time": 3.9000000953674316,
+            "value": 7.305620193481445,
+            "interpolation": "cubic",
+            "coefficients": [
+              -82417.78125,
+              4120.88525390625,
+              0
+            ]
+          },
+          {
+            "time": 3.933333396911621,
+            "value": 8.831871032714844,
+            "interpolation": "cubic",
+            "coefficients": [
+              247253.375,
+              -12362.658203125,
+              0
+            ]
+          },
+          {
+            "time": 3.9666666984558105,
+            "value": 4.253117561340332,
+            "interpolation": "cubic",
+            "coefficients": [
+              -82417.8046875,
+              5494.51513671875,
+              0
+            ]
+          },
+          {
+            "time": 4,
+            "value": 7.305620193481445,
+            "interpolation": "cubic",
+            "coefficients": [
+              -86159.5078125,
+              2871.98095703125,
+              91.57516479492188
+            ]
+          },
+          {
+            "time": 4.0333333015441895,
+            "value": 10.358122825622559,
+            "interpolation": "cubic",
+            "coefficients": [
+              710276.125,
+              -20379.623046875,
+              -4.157442569732666
+            ]
+          },
+          {
+            "time": 4.050000190734863,
+            "value": 7.916120529174805,
+            "interpolation": "cubic",
+            "coefficients": [
+              32967.50390625,
+              -274.7514343261719,
+              -91.5747299194336
+            ]
+          },
+          {
+            "time": 4.083333492279053,
+            "value": 5.779368877410889,
+            "interpolation": "cubic",
+            "coefficients": [
+              -131868.484375,
+              6593.41748046875,
+              0
+            ]
+          },
+          {
+            "time": 4.116666793823242,
+            "value": 8.221370697021484,
+            "interpolation": "cubic",
+            "coefficients": [
+              379121.90625,
+              -18956.076171875,
+              0
+            ]
+          },
+          {
+            "time": 4.150000095367432,
+            "value": 1.2006150484085083,
+            "interpolation": "cubic",
+            "coefficients": [
+              -659342.4375,
+              32967.08984375,
+              0
+            ]
+          },
+          {
+            "time": 4.183333396911621,
+            "value": 13.410625457763672,
+            "interpolation": "cubic",
+            "coefficients": [
+              659342.4375,
+              -32967.08984375,
+              0
+            ]
+          },
+          {
+            "time": 4.2166666984558105,
+            "value": 1.2006150484085083,
+            "interpolation": "cubic",
+            "coefficients": [
+              -164836.40625,
+              10989.0556640625,
+              0
+            ]
+          },
+          {
+            "time": 4.25,
+            "value": 7.305620193481445,
+            "interpolation": "cubic",
+            "coefficients": [
+              -659307.875,
+              10988.5068359375,
+              183.1494598388672
+            ]
+          },
+          {
+            "time": 4.266666889190674,
+            "value": 10.358122825622559,
+            "interpolation": "cubic",
+            "coefficients": [
+              164835.609375,
+              -8241.7724609375,
+              0
+            ]
+          },
+          {
+            "time": 4.300000190734863,
+            "value": 7.305620193481445,
+            "interpolation": "cubic",
+            "coefficients": [
+              -82417.78125,
+              4120.88525390625,
+              0
+            ]
+          },
+          {
+            "time": 4.333333492279053,
+            "value": 8.831871032714844,
+            "interpolation": "cubic",
+            "coefficients": [
+              82417.78125,
+              -4120.88525390625,
+              0
+            ]
+          },
+          {
+            "time": 4.366666793823242,
+            "value": 7.305620193481445,
+            "interpolation": "cubic",
+            "coefficients": [
+              -82417.78125,
+              4120.88525390625,
+              0
+            ]
+          },
+          {
+            "time": 4.400000095367432,
+            "value": 8.831871032714844,
+            "interpolation": "cubic",
+            "coefficients": [
+              247253.375,
+              -12362.658203125,
+              0
+            ]
+          },
+          {
+            "time": 4.433333396911621,
+            "value": 4.253117561340332,
+            "interpolation": "cubic",
+            "coefficients": [
+              -82417.8046875,
+              5494.51513671875,
+              0
+            ]
+          },
+          {
+            "time": 4.4666666984558105,
+            "value": 7.305620193481445,
+            "interpolation": "cubic",
+            "coefficients": [
+              -86159.5078125,
+              2871.98095703125,
+              91.57516479492188
+            ]
+          },
+          {
+            "time": 4.5,
+            "value": 10.358122825622559,
+            "interpolation": "cubic",
+            "coefficients": [
+              710276.125,
+              -20379.623046875,
+              -4.157442569732666
+            ]
+          },
+          {
+            "time": 4.516666889190674,
+            "value": 7.916120529174805,
+            "interpolation": "cubic",
+            "coefficients": [
+              32967.50390625,
+              -274.7514343261719,
+              -91.5747299194336
+            ]
+          },
+          {
+            "time": 4.550000190734863,
+            "value": 5.779368877410889,
+            "interpolation": "cubic",
+            "coefficients": [
+              -131868.484375,
+              6593.41748046875,
+              0
+            ]
+          },
+          {
+            "time": 4.583333492279053,
+            "value": 8.221370697021484,
+            "interpolation": "cubic",
+            "coefficients": [
+              82417.78125,
+              -4120.88525390625,
+              0
+            ]
+          },
+          {
+            "time": 4.616666793823242,
+            "value": 6.695119857788086,
+            "interpolation": "step"
+          },
+          {
+            "time": 5.699999809265137,
+            "value": 6.695119857788086,
+            "interpolation": "cubic",
+            "coefficients": [
+              -372.8873596191406,
+              267.5101318359375,
+              0
+            ]
+          },
+          {
+            "time": 6.083333492279053,
+            "value": 25,
+            "interpolation": "cubic",
+            "coefficients": [
+              31.0340576171875,
+              -26.314788818359375,
+              40.709815979003906
+            ]
+          },
+          {
+            "time": 6.583333492279053,
+            "value": 42.65546798706055,
+            "interpolation": "cubic",
+            "coefficients": [
+              -350.63348388671875,
+              118.2990493774414,
+              37.670570373535156
+            ]
+          },
+          {
+            "time": 6.883333206176758,
+            "value": 55.136444091796875,
+            "interpolation": "cubic",
+            "coefficients": [
+              -1.254156470298767,
+              1.4466335773468018,
+              13.979066848754883
+            ]
+          },
+          {
+            "time": 9.233333587646484,
+            "value": 79.69999694824219,
+            "interpolation": "step"
+          }
+        ]
+      },
+      {
+        "kind": "scalar",
+        "target": {
+          "kind": "node",
+          "id": "CAB-58fee432e380d69d00587a254d700d06:4415792441868383293",
+          "property": "layout.anchoredPosition.x"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": 0.07989025115966797,
+            "interpolation": "step"
+          },
+          {
+            "time": 2.9166667461395264,
+            "value": 0.07989025115966797,
+            "interpolation": "cubic",
+            "coefficients": [
+              -4320012.5,
+              108000.203125,
+              0
+            ]
+          },
+          {
+            "time": 2.933333396911621,
+            "value": 10.079890251159668,
+            "interpolation": "step"
+          },
+          {
+            "time": 2.950000047683716,
+            "value": 10.079890251159668,
+            "interpolation": "cubic",
+            "coefficients": [
+              8640025,
+              -216000.40625,
+              0
+            ]
+          },
+          {
+            "time": 2.9666666984558105,
+            "value": -9.920109748840332,
+            "interpolation": "cubic",
+            "coefficients": [
+              -2160006.25,
+              72000.140625,
+              0
+            ]
+          },
+          {
+            "time": 2.9833333492279053,
+            "value": 0.07989025115966797,
+            "interpolation": "cubic",
+            "coefficients": [
+              -2160006.25,
+              36000.0703125,
+              600.0005493164062
+            ]
+          },
+          {
+            "time": 3,
+            "value": 10.079890251159668,
+            "interpolation": "cubic",
+            "coefficients": [
+              8640025,
+              -216000.40625,
+              0
+            ]
+          },
+          {
+            "time": 3.0166666507720947,
+            "value": -9.920109748840332,
+            "interpolation": "cubic",
+            "coefficients": [
+              -4320012.5,
+              108000.203125,
+              0
+            ]
+          },
+          {
+            "time": 3.0333333015441895,
+            "value": 0.07989025115966797,
+            "interpolation": "cubic",
+            "coefficients": [
+              111777.296875,
+              -8383.2890625,
+              0
+            ]
+          },
+          {
+            "time": 3.0833332538604736,
+            "value": -6.906170845031738,
+            "interpolation": "cubic",
+            "coefficients": [
+              -2513014,
+              83767.046875,
+              0
+            ]
+          },
+          {
+            "time": 3.0999999046325684,
+            "value": 4.728119850158691,
+            "interpolation": "cubic",
+            "coefficients": [
+              -2513014.25,
+              41883.53125,
+              698.05810546875
+            ]
+          },
+          {
+            "time": 3.116666555404663,
+            "value": 16.362411499023438,
+            "interpolation": "cubic",
+            "coefficients": [
+              6030975,
+              -150776.390625,
+              0
+            ]
+          },
+          {
+            "time": 3.133333444595337,
+            "value": 2.401261329650879,
+            "interpolation": "cubic",
+            "coefficients": [
+              -3015617,
+              75390.34375,
+              0
+            ]
+          },
+          {
+            "time": 3.1500000953674316,
+            "value": 9.3818359375,
+            "interpolation": "cubic",
+            "coefficients": [
+              2010411.125,
+              -50260.23046875,
+              0
+            ]
+          },
+          {
+            "time": 3.1666667461395264,
+            "value": 4.728119850158691,
+            "interpolation": "step"
+          },
+          {
+            "time": 3.6500000953674316,
+            "value": 4.728119850158691,
+            "interpolation": "cubic",
+            "coefficients": [
+              -809462.3125,
+              22770.044921875,
+              0
+            ]
+          },
+          {
+            "time": 3.6666667461395264,
+            "value": 7.305620193481445,
+            "interpolation": "cubic",
+            "coefficients": [
+              -15060.06640625,
+              285.0019226074219,
+              84.45012664794922
+            ]
+          },
+          {
+            "time": 3.7166666984558105,
+            "value": 10.358122825622559,
+            "interpolation": "step"
+          },
+          {
+            "time": 3.75,
+            "value": 10.358122825622559,
+            "interpolation": "cubic",
+            "coefficients": [
+              329671.21875,
+              -16483.544921875,
+              0
+            ]
+          },
+          {
+            "time": 3.7833333015441895,
+            "value": 4.253117561340332,
+            "interpolation": "cubic",
+            "coefficients": [
+              -879123.25,
+              25641.0703125,
+              0
+            ]
+          },
+          {
+            "time": 3.799999952316284,
+            "value": 7.305620193481445,
+            "interpolation": "cubic",
+            "coefficients": [
+              -54945.203125,
+              915.7525024414062,
+              122.1002197265625
+            ]
+          },
+          {
+            "time": 3.8333332538604736,
+            "value": 10.358122825622559,
+            "interpolation": "cubic",
+            "coefficients": [
+              329671.21875,
+              -16483.544921875,
+              0
+            ]
+          },
+          {
+            "time": 3.866666555404663,
+            "value": 4.253117561340332,
+            "interpolation": "cubic",
+            "coefficients": [
+              -82415.7578125,
+              5494.42724609375,
+              0
+            ]
+          },
+          {
+            "time": 3.9000000953674316,
+            "value": 7.305620193481445,
+            "interpolation": "cubic",
+            "coefficients": [
+              -82418.109375,
+              2747.27734375,
+              91.57483673095703
+            ]
+          },
+          {
+            "time": 3.933333396911621,
+            "value": 10.358122825622559,
+            "interpolation": "cubic",
+            "coefficients": [
+              20604.4765625,
+              -2060.444580078125,
+              0
+            ]
+          },
+          {
+            "time": 3.9666666984558105,
+            "value": 8.831871032714844,
+            "interpolation": "cubic",
+            "coefficients": [
+              68800.640625,
+              -2980.16650390625,
+              -68.6813735961914
+            ]
+          },
+          {
+            "time": 4,
+            "value": 5.779368877410889,
+            "interpolation": "cubic",
+            "coefficients": [
+              -61694.46484375,
+              4570.82763671875,
+              -38.02391815185547
+            ]
+          },
+          {
+            "time": 4.0333333015441895,
+            "value": 7.305620193481445,
+            "interpolation": "cubic",
+            "coefficients": [
+              -439540.5,
+              9157.189453125,
+              61.049808502197266
+            ]
+          },
+          {
+            "time": 4.050000190734863,
+            "value": 8.831871032714844,
+            "interpolation": "cubic",
+            "coefficients": [
+              98901.3671875,
+              -4945.0634765625,
+              0
+            ]
+          },
+          {
+            "time": 4.083333492279053,
+            "value": 7.000369548797607,
+            "interpolation": "cubic",
+            "coefficients": [
+              -49450.69140625,
+              2472.5322265625,
+              0
+            ]
+          },
+          {
+            "time": 4.116666793823242,
+            "value": 7.916120529174805,
+            "interpolation": "cubic",
+            "coefficients": [
+              32967.11328125,
+              -1648.35400390625,
+              0
+            ]
+          },
+          {
+            "time": 4.150000095367432,
+            "value": 7.305620193481445,
+            "interpolation": "cubic",
+            "coefficients": [
+              -164835.609375,
+              8241.7724609375,
+              0
+            ]
+          },
+          {
+            "time": 4.183333396911621,
+            "value": 10.358122825622559,
+            "interpolation": "step"
+          },
+          {
+            "time": 4.2166666984558105,
+            "value": 10.358122825622559,
+            "interpolation": "cubic",
+            "coefficients": [
+              329671.21875,
+              -16483.544921875,
+              0
+            ]
+          },
+          {
+            "time": 4.25,
+            "value": 4.253117561340332,
+            "interpolation": "cubic",
+            "coefficients": [
+              -879081.4375,
+              25640.267578125,
+              0
+            ]
+          },
+          {
+            "time": 4.266666889190674,
+            "value": 7.305620193481445,
+            "interpolation": "cubic",
+            "coefficients": [
+              -54945.734375,
+              915.7877197265625,
+              122.09963989257812
+            ]
+          },
+          {
+            "time": 4.300000190734863,
+            "value": 10.358122825622559,
+            "interpolation": "cubic",
+            "coefficients": [
+              329671.21875,
+              -16483.544921875,
+              0
+            ]
+          },
+          {
+            "time": 4.333333492279053,
+            "value": 4.253117561340332,
+            "interpolation": "cubic",
+            "coefficients": [
+              -82417.8046875,
+              5494.51513671875,
+              0
+            ]
+          },
+          {
+            "time": 4.366666793823242,
+            "value": 7.305620193481445,
+            "interpolation": "cubic",
+            "coefficients": [
+              -82417.8046875,
+              2747.257568359375,
+              91.57516479492188
+            ]
+          },
+          {
+            "time": 4.400000095367432,
+            "value": 10.358122825622559,
+            "interpolation": "cubic",
+            "coefficients": [
+              20604.4765625,
+              -2060.444580078125,
+              0
+            ]
+          },
+          {
+            "time": 4.433333396911621,
+            "value": 8.831871032714844,
+            "interpolation": "cubic",
+            "coefficients": [
+              68800.640625,
+              -2980.16650390625,
+              -68.6813735961914
+            ]
+          },
+          {
+            "time": 4.4666666984558105,
+            "value": 5.779368877410889,
+            "interpolation": "cubic",
+            "coefficients": [
+              -61694.46484375,
+              4570.82763671875,
+              -38.02391815185547
+            ]
+          },
+          {
+            "time": 4.5,
+            "value": 7.305620193481445,
+            "interpolation": "cubic",
+            "coefficients": [
+              -439540.5,
+              9157.189453125,
+              61.049808502197266
+            ]
+          },
+          {
+            "time": 4.516666889190674,
+            "value": 8.831871032714844,
+            "interpolation": "cubic",
+            "coefficients": [
+              98901.3671875,
+              -4945.0634765625,
+              0
+            ]
+          },
+          {
+            "time": 4.550000190734863,
+            "value": 7.000369548797607,
+            "interpolation": "cubic",
+            "coefficients": [
+              -49450.69140625,
+              2472.5322265625,
+              0
+            ]
+          },
+          {
+            "time": 4.583333492279053,
+            "value": 7.916120529174805,
+            "interpolation": "cubic",
+            "coefficients": [
+              32967.11328125,
+              -1648.35400390625,
+              0
+            ]
+          },
+          {
+            "time": 4.616666793823242,
+            "value": 7.305620193481445,
+            "interpolation": "step"
+          },
+          {
+            "time": 5.699999809265137,
+            "value": 7.305620193481445,
+            "interpolation": "step"
+          },
+          {
+            "time": 6.383333206176758,
+            "value": 7.305620193481445,
+            "interpolation": "cubic",
+            "coefficients": [
+              -594.4700927734375,
+              445.8525695800781,
+              0
+            ]
+          },
+          {
+            "time": 6.883333206176758,
+            "value": 44.459999084472656,
+            "interpolation": "step"
+          }
+        ]
+      },
+      {
+        "kind": "scalar",
+        "target": {
+          "kind": "node",
+          "id": "CAB-58fee432e380d69d00587a254d700d06:6929227537661654077",
+          "property": "layout.anchoredPosition.y"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": 301.91156005859375,
+            "interpolation": "cubic",
+            "coefficients": [
+              12.297883987426758,
+              29.785017013549805,
+              -169.53851318359375
+            ]
+          },
+          {
+            "time": 1.4833333492279053,
+            "value": 156.10191345214844,
+            "interpolation": "cubic",
+            "coefficients": [
+              -838.183349609375,
+              316.45208740234375,
+              0
+            ]
+          },
+          {
+            "time": 1.7333333492279053,
+            "value": 162.78355407714844,
+            "interpolation": "cubic",
+            "coefficients": [
+              173.874267578125,
+              -84.14213562011719,
+              1.0666664838790894
+            ]
+          },
+          {
+            "time": 2,
+            "value": 160.38172912597656,
+            "interpolation": "cubic",
+            "coefficients": [
+              1455.8033447265625,
+              -717.8275756835938,
+              -6.715964317321777
+            ]
+          },
+          {
+            "time": 2.3333332538604736,
+            "value": 132.3031005859375,
+            "interpolation": "cubic",
+            "coefficients": [
+              -329.3952331542969,
+              205.87203979492188,
+              0
+            ]
+          },
+          {
+            "time": 2.75,
+            "value": 144.2169952392578,
+            "interpolation": "cubic",
+            "coefficients": [
+              1887485.375,
+              -98886.1796875,
+              0
+            ]
+          },
+          {
+            "time": 2.7833333015441895,
+            "value": 104.25033569335938,
+            "interpolation": "cubic",
+            "coefficients": [
+              -478994.28125,
+              50155.38671875,
+              -300.7999572753906
+            ]
+          },
+          {
+            "time": 2.8499999046325684,
+            "value": 165.1855926513672,
+            "interpolation": "step"
+          },
+          {
+            "time": 3.616666555404663,
+            "value": 165.1855926513672,
+            "interpolation": "cubic",
+            "coefficients": [
+              1767867.625,
+              -134467.609375,
+              0
+            ]
+          },
+          {
+            "time": 3.6666667461395264,
+            "value": 50,
+            "interpolation": "cubic",
+            "coefficients": [
+              389.3734130859375,
+              -501.4813537597656,
+              -187.70326232910156
+            ]
+          },
+          {
+            "time": 4.683333396911621,
+            "value": -250,
+            "interpolation": "cubic",
+            "coefficients": [
+              495.2737731933594,
+              135.67381286621094,
+              0
+            ]
+          },
+          {
+            "time": 5.349999904632568,
+            "value": -42.95292282104492,
+            "interpolation": "cubic",
+            "coefficients": [
+              7128.095703125,
+              -4428.607421875,
+              841.2628784179688
+            ]
+          },
+          {
+            "time": 5.616666793823242,
+            "value": 1.6304855346679688,
+            "interpolation": "cubic",
+            "coefficients": [
+              109.20625305175781,
+              -182.92041015625,
+              0
+            ]
+          },
+          {
+            "time": 6.733333110809326,
+            "value": -74.4000015258789,
+            "interpolation": "step"
+          },
+          {
+            "time": 7.050000190734863,
+            "value": -74.4000015258789,
+            "interpolation": "cubic",
+            "coefficients": [
+              2092.7998046875,
+              -1569.599853515625,
+              0
+            ]
+          },
+          {
+            "time": 7.550000190734863,
+            "value": -205.1999969482422,
+            "interpolation": "cubic",
+            "coefficients": [
+              46401.83203125,
+              -5899.45458984375,
+              0
+            ]
+          },
+          {
+            "time": 7.699999809265137,
+            "value": -181.33206176757812,
+            "interpolation": "cubic",
+            "coefficients": [
+              2515.86865234375,
+              -3516.62548828125,
+              1362.2757568359375
+            ]
+          },
+          {
+            "time": 8.333333015441895,
+            "value": -89.99118041992188,
+            "interpolation": "cubic",
+            "coefficients": [
+              9253.8818359375,
+              -3819.383056640625,
+              -64.68827819824219
+            ]
+          },
+          {
+            "time": 8.600000381469727,
+            "value": -203.3610382080078,
+            "interpolation": "cubic",
+            "coefficients": [
+              -92.03286743164062,
+              188.10977172851562,
+              -127.52616882324219
+            ]
+          },
+          {
+            "time": 9.233333587646484,
+            "value": -232.054443359375,
+            "interpolation": "step"
+          }
+        ]
+      },
+      {
+        "kind": "scalar",
+        "target": {
+          "kind": "node",
+          "id": "CAB-58fee432e380d69d00587a254d700d06:6929227537661654077",
+          "property": "layout.anchoredPosition.x"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": 0,
+            "interpolation": "step"
+          },
+          {
+            "time": 2.75,
+            "value": 0,
+            "interpolation": "step"
+          },
+          {
+            "time": 3.6500000953674316,
+            "value": 0,
+            "interpolation": "cubic",
+            "coefficients": [
+              -86400248,
+              2160004,
+              0
+            ]
+          },
+          {
+            "time": 3.6666667461395264,
+            "value": 200,
+            "interpolation": "cubic",
+            "coefficients": [
+              1000.8841552734375,
+              -900.4421997070312,
+              0
+            ]
+          },
+          {
+            "time": 4.166666507720947,
+            "value": 100,
+            "interpolation": "cubic",
+            "coefficients": [
+              51.39939880371094,
+              30.04891586303711,
+              -149.77940368652344
+            ]
+          },
+          {
+            "time": 4.800000190734863,
+            "value": 30.25,
+            "interpolation": "cubic",
+            "coefficients": [
+              -74.3067626953125,
+              83.51896667480469,
+              -49.866729736328125
+            ]
+          },
+          {
+            "time": 5.366666793823242,
+            "value": 15.28997802734375,
+            "interpolation": "cubic",
+            "coefficients": [
+              40.159420013427734,
+              -92.3603286743164,
+              -26.794071197509766
+            ]
+          },
+          {
+            "time": 7.0333333015441895,
+            "value": -100,
+            "interpolation": "cubic",
+            "coefficients": [
+              -32.10819625854492,
+              50.47111511230469,
+              0
+            ]
+          },
+          {
+            "time": 8.333333015441895,
+            "value": -85.24551391601562,
+            "interpolation": "cubic",
+            "coefficients": [
+              1164.2447509765625,
+              -566.1383666992188,
+              -31.563610076904297
+            ]
+          },
+          {
+            "time": 8.683333396911621,
+            "value": -115.72772979736328,
+            "interpolation": "step"
+          },
+          {
+            "time": 9.233333587646484,
+            "value": -115.72772979736328,
+            "interpolation": "step"
+          }
+        ]
+      },
+      {
+        "kind": "scalar",
+        "target": {
+          "kind": "component",
+          "id": "CAB-58fee432e380d69d00587a254d700d06:-8853318843000851395",
+          "property": "color.a"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": 0.4000000059604645,
+            "interpolation": "step"
+          },
+          {
+            "time": 3.6500000953674316,
+            "value": 0.4000000059604645,
+            "interpolation": "cubic",
+            "coefficients": [
+              26724.78125,
+              -685.4130249023438,
+              0
+            ]
+          },
+          {
+            "time": 3.6666667461395264,
+            "value": 0.3333333432674408,
+            "interpolation": "cubic",
+            "coefficients": [
+              2.155005931854248,
+              -0.11341066658496857,
+              -0.5764707326889038
+            ]
+          },
+          {
+            "time": 3.9833333492279053,
+            "value": 0.2078431397676468,
+            "interpolation": "step"
+          },
+          {
+            "time": 7.633333206176758,
+            "value": 0.2078431397676468,
+            "interpolation": "cubic",
+            "coefficients": [
+              0.9224575161933899,
+              -1.0608258247375488,
+              0
+            ]
+          },
+          {
+            "time": 8.399999618530273,
+            "value": 0,
+            "interpolation": "step"
+          }
+        ]
+      },
+      {
+        "kind": "boolean",
+        "target": {
+          "kind": "node",
+          "id": "CAB-58fee432e380d69d00587a254d700d06:-4728806672986639299",
+          "property": "active"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": false
+          },
+          {
+            "time": 3.6500000953674316,
+            "value": false
+          },
+          {
+            "time": 3.6666667461395264,
+            "value": true
+          }
+        ]
+      },
+      {
+        "kind": "scalar",
+        "target": {
+          "kind": "node",
+          "id": "CAB-58fee432e380d69d00587a254d700d06:3774523099360031805",
+          "property": "layout.anchoredPosition.x"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": 100,
+            "interpolation": "step"
+          },
+          {
+            "time": 3.6666667461395264,
+            "value": 100,
+            "interpolation": "cubic",
+            "coefficients": [
+              0,
+              0,
+              -80.00001525878906
+            ]
+          },
+          {
+            "time": 4.566666603088379,
+            "value": 28,
+            "interpolation": "step"
+          }
+        ]
+      },
+      {
+        "kind": "scalar",
+        "target": {
+          "kind": "component",
+          "id": "CAB-58fee432e380d69d00587a254d700d06:8111410352834901053",
+          "property": "color.a"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": 0,
+            "interpolation": "step"
+          },
+          {
+            "time": 3.299999952316284,
+            "value": 0,
+            "interpolation": "cubic",
+            "coefficients": [
+              -40.57095718383789,
+              22.314035415649414,
+              0
+            ]
+          },
+          {
+            "time": 3.6666667461395264,
+            "value": 1,
+            "interpolation": "cubic",
+            "coefficients": [
+              196.6317138671875,
+              -63.905311584472656,
+              0
+            ]
+          },
+          {
+            "time": 3.883333444595337,
+            "value": 0,
+            "interpolation": "step"
+          },
+          {
+            "time": 9.199999809265137,
+            "value": 0,
+            "interpolation": "cubic",
+            "coefficients": [
+              -431.9975280761719,
+              107.99958801269531,
+              0
+            ]
+          },
+          {
+            "time": 9.366666793823242,
+            "value": 1,
+            "interpolation": "step"
+          }
+        ]
+      },
+      {
+        "kind": "scalar",
+        "target": {
+          "kind": "component",
+          "id": "CAB-58fee432e380d69d00587a254d700d06:7342472761622230077",
+          "property": "color.a"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": 0,
+            "interpolation": "step"
+          },
+          {
+            "time": 7.0333333015441895,
+            "value": 0,
+            "interpolation": "cubic",
+            "coefficients": [
+              -296.34613037109375,
+              51.86063003540039,
+              0
+            ]
+          },
+          {
+            "time": 7.150000095367432,
+            "value": 0.23529411852359772,
+            "interpolation": "cubic",
+            "coefficients": [
+              76.36886596679688,
+              -21.001445770263672,
+              0
+            ]
+          },
+          {
+            "time": 7.333333492279053,
+            "value": 0,
+            "interpolation": "cubic",
+            "coefficients": [
+              -180.34475708007812,
+              38.327178955078125,
+              0
+            ]
+          },
+          {
+            "time": 7.449999809265137,
+            "value": 0.23529411852359772,
+            "interpolation": "cubic",
+            "coefficients": [
+              -26.702611923217773,
+              4.0634307861328125,
+              1.57894766330719
+            ]
+          },
+          {
+            "time": 7.650000095367432,
+            "value": 0.5,
+            "interpolation": "cubic",
+            "coefficients": [
+              66.17666625976562,
+              -19.85297966003418,
+              0
+            ]
+          },
+          {
+            "time": 7.849999904632568,
+            "value": 0.23529411852359772,
+            "interpolation": "step"
+          }
+        ]
+      },
+      {
+        "kind": "scalar",
+        "target": {
+          "kind": "node",
+          "id": "CAB-58fee432e380d69d00587a254d700d06:6929227537661654077",
+          "property": "layout.anchorMin.y"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": 0.05000000074505806,
+            "interpolation": "cubic",
+            "coefficients": [
+              0.0005194531986489892,
+              0.007971617393195629,
+              0
+            ]
+          },
+          {
+            "time": 2.3333332538604736,
+            "value": 0.10000000149011612,
+            "interpolation": "cubic",
+            "coefficients": [
+              -0.18264929950237274,
+              0.23623041808605194,
+              0.04568528011441231
+            ]
+          },
+          {
+            "time": 3.2833333015441895,
+            "value": 0.20000000298023224,
+            "interpolation": "step"
+          },
+          {
+            "time": 3.6500000953674316,
+            "value": 0.20000000298023224,
+            "interpolation": "cubic",
+            "coefficients": [
+              -129600.375,
+              3240.00634765625,
+              0
+            ]
+          },
+          {
+            "time": 3.6666667461395264,
+            "value": 0.5,
+            "interpolation": "step"
+          }
+        ]
+      },
+      {
+        "kind": "scalar",
+        "target": {
+          "kind": "node",
+          "id": "CAB-58fee432e380d69d00587a254d700d06:6929227537661654077",
+          "property": "layout.sizeDelta.y"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": -720,
+            "interpolation": "step"
+          }
+        ]
+      },
+      {
+        "kind": "scalar",
+        "target": {
+          "kind": "node",
+          "id": "CAB-58fee432e380d69d00587a254d700d06:6929227537661654077",
+          "property": "layout.anchorMax.y"
+        },
+        "keys": [
+          {
+            "time": 0,
+            "value": 0.5,
+            "interpolation": "step"
+          }
+        ]
+      }
+    ],
+    "audioCues": [
+      {
+        "id": "CAB-58fee432e380d69d00587a254d700d06:-4774336293290265033:clip:0",
+        "mediaId": "scene-audio:0",
+        "start": 0,
+        "sourceWindowSeconds": 5,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "CAB-58fee432e380d69d00587a254d700d06:7028382440963618359:clip:0",
+        "mediaId": "scene-audio:1",
+        "start": 0,
+        "sourceWindowSeconds": 5,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "CAB-58fee432e380d69d00587a254d700d06:-7515215520921242057:clip:0",
+        "mediaId": "scene-audio:2",
+        "start": 3.6666667461395264,
+        "sourceWindowSeconds": 5,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      },
+      {
+        "id": "CAB-58fee432e380d69d00587a254d700d06:-3728722780047559113:clip:0",
+        "mediaId": "scene-audio:3",
+        "start": 8.066666666666666,
+        "sourceWindowSeconds": 1.1333333333333329,
+        "offsetSeconds": 0,
+        "gain": 1,
+        "clipEndPolicy": {
+          "mode": "let-finish"
+        }
+      }
+    ]
+  },
+  "coverage": {
+    "excluded": [
+      "Unity particles and postprocessing",
+      "Spine-generated subrenderer objects",
+      "Transparent raycast-only UI images",
+      "Terminal game cutscene notification",
+      "Z scale does not affect the validated flat hierarchy",
+      "No supported visual descendants",
+      "Control clips with no source object"
+    ],
+    "unresolved": [
+      "Native framing visual comparison and saved user layout",
+      "Native shader/material visual comparison",
+      "Cutscene audio and game event callbacks",
+      "Native director completion and end-to-end playback comparison"
+    ]
+  }
+}

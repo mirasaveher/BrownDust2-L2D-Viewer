@@ -1,4 +1,4 @@
-![BrownDust2 L2D Viewer](./header/header.png)
+![BrownDust2 L2D Viewer](https://raw.githubusercontent.com/mirasaveher/BrownDust2-L2D-Viewer/main/header/header.png?v=50fd8f774129354bc01e9ada297bee1d3b67fb7e)
 
 # BrownDust2 L2D Viewer
 
